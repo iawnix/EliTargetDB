@@ -18,6 +18,7 @@ data/processed/elitargetdb.sqlite
 data/processed/elitargetdb.sqlite-wal
 data/processed/elitargetdb.sqlite-shm
 data/processed/submissions.sqlite
+data/submissions/
 data/processed/candidate_targets_*.tsv
 data/processed/candidate_targets_*.tsv.gz
 data/processed/candidate_targets_*.fasta

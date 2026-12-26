@@ -56,13 +56,15 @@ python3 pipelines/08_enrich_annotations_and_release.py --export-only
 python3 pipelines/09_build_web_portal.py
 python3 pipelines/12_build_search_indexes.py
 
-# Launch full-stack FastAPI + Web Portal (open http://localhost:8000/web/ and /docs)
-PYTHONPATH=src .venv/bin/uvicorn elitargetdb.api.main:app --host 0.0.0.0 --port 8000
+# Option A (Recommended, No Docker): Native Linux deployment via systemd + Caddy/Nginx
+# See deploy/DEPLOY_NATIVE.md for full 3-minute production HTTPS setup
+./deploy/start_native.sh
+# Web Portal: http://localhost:8000/web/  |  Swagger API Docs: http://localhost:8000/docs
 
-# Or deploy via Docker / Podman Compose
+# Option B (Optional): Docker / Podman Compose
 docker compose up -d --build
 # (or: podman compose up -d --build)
 
-# Run all unit, release-consistency & REST API tests
+# Run all 35 unit, release-consistency, REST API & security tests
 PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
 ```

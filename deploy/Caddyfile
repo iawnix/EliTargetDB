@@ -1,0 +1,28 @@
+# Caddy v2 Reverse Proxy for EliTargetDB v2.0.1 (Automatic HTTPS via Let's Encrypt)
+# Replace `elitargetdb.example.org` with your real domain pointing to this server.
+# Install Caddy on Ubuntu/Debian/RHEL/Fedora, then:
+#   sudo cp deploy/Caddyfile /etc/caddy/Caddyfile
+#   sudo systemctl reload caddy
+
+elitargetdb.example.org {
+    encode zstd gzip
+
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "DENY"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        -Server
+    }
+
+    @immutable {
+        path /downloads/* /data/release_v1/* /web/assets/vendor/* /api/v1/structures/pdb/*
+    }
+    header @immutable Cache-Control "public, max-age=604800, immutable"
+
+    reverse_proxy 127.0.0.1:8000 {
+        header_up X-Real-IP {remote_host}
+        health_uri /api/v1/health
+        health_interval 30s
+    }
+}
