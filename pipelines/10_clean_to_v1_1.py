@@ -162,7 +162,7 @@ def export_processed_layer0_and_summary(conn: sqlite3.Connection, pdir: Path) ->
             n_full += 1
 
     final_summary = summarize_db(conn)
-    final_summary["version"] = "EliTargetDB v1.1"
+    final_summary["version"] = "EliTargetDB v1.2"
     final_summary["dta_quantitative_count"] = conn.execute(
         "SELECT COUNT(*) FROM interactions WHERE p_activity IS NOT NULL"
     ).fetchone()[0]

@@ -6,7 +6,7 @@
   "negative_regulator_brake_count": 1106,
   "with_alphafold_id": 49787,
   "with_pdb_id": 2484,
-  "overlap_with_layer1": 88,
+  "overlap_with_layer1": 93,
   "by_priority": {
     "Priority_4_Background_Proteome": 22745,
     "Priority_2_Druggable_Immune": 14222,
@@ -50,28 +50,28 @@
     "Hordeum vulgare": 323
   },
   "db_summary": {
-    "targets_count": 108,
+    "targets_count": 112,
     "elicitors_count": 217,
-    "interactions_count": 334,
-    "orthologs_count": 2189,
-    "ortholog_interactions_count": 3688,
+    "interactions_count": 336,
+    "orthologs_count": 2144,
+    "ortholog_interactions_count": 3537,
     "by_confidence_tier": {
-      "Tier1_Structural": 176,
-      "Tier1_Biophysical": 139,
-      "Tier2_GeneticBiochemical": 19
+      "Tier1_Structural": 169,
+      "Tier1_Biophysical": 142,
+      "Tier2_GeneticBiochemical": 25
     },
     "by_activity_label": {
-      "true_negative": 18,
-      "active": 316
+      "true_negative": 19,
+      "active": 317
     },
     "prodrug_elicitors": 6,
     "targets_by_species": {
-      "Arabidopsis thaliana": 68,
-      "Oryza sativa subsp. japonica": 10,
-      "Zea mays": 5,
-      "Sorghum bicolor": 4,
+      "Arabidopsis thaliana": 72,
+      "Oryza sativa subsp. japonica": 12,
+      "Zea mays": 4,
       "Medicago truncatula": 4,
       "Triticum aestivum": 3,
+      "Sorghum bicolor": 3,
       "Oryza sativa": 3,
       "Glycine max": 3,
       "Striga hermonthica": 2,

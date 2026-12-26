@@ -39,7 +39,6 @@ ETDB_I0048	cold_scaffold	train	FAM_OS03G0702000	PDB_Ligand_JDF
 ETDB_I0051	cold_scaffold	train	FAM_PYR	PDB_Ligand_A8S
 ETDB_I0052	cold_scaffold	test	FAM_GH3	Salicylate ester
 ETDB_I0055	cold_scaffold	train	FAM_UGT	PDB_Ligand_7WV
-ETDB_I0056	cold_scaffold	train	FAM_PYL	PDB_Ligand_BU2
 ETDB_I0061	cold_scaffold	train	FAM_GH3	PDB_Ligand_ISJ
 ETDB_I0062	cold_scaffold	train	FAM_PYL	PDB_Ligand_A8S
 ETDB_I0063	cold_scaffold	train	FAM_HAB1	PDB_Ligand_A8S
@@ -90,7 +89,6 @@ ETDB_I0164	cold_scaffold	train	FAM_SB03G046810	PDB_Ligand_IAC
 ETDB_I0166	cold_scaffold	train	FAM_D14	PDB_Ligand_BNY
 ETDB_I0172	cold_scaffold	train	FAM_OS03G0702000	PDB_Ligand_MPO
 ETDB_I0174	cold_scaffold	train	FAM_P10968	PDB_Ligand_NDG
-ETDB_I0178	cold_scaffold	train	FAM_A0A0M3PNA2	PDB_Ligand_EGC
 ETDB_I0179	cold_scaffold	train	FAM_A0A0M3PNA2	PDB_Ligand_FP6
 ETDB_I0180	cold_scaffold	train	FAM_A0A0M3PNA2	PDB_Ligand_HFJ
 ETDB_I0181	cold_scaffold	val	FAM_APX1	PDB_Ligand_SHA
@@ -98,12 +96,10 @@ ETDB_I0183	cold_scaffold	train	FAM_D14	PDB_Ligand_KAT
 ETDB_I0184	cold_scaffold	val	FAM_C5WNL8	PDB_Ligand_SIV
 ETDB_I0185	cold_scaffold	train	FAM_D14	PDB_Ligand_A1EBP
 ETDB_I0186	cold_scaffold	train	FAM_D14	PDB_Ligand_BEZ
-ETDB_I0188	cold_scaffold	train	FAM_D14	PDB_Ligand_BU1
 ETDB_I0192	cold_scaffold	val	FAM_PYR	PDB_Ligand_PYV
 ETDB_I0193	cold_scaffold	train	FAM_D14	PDB_Ligand_9GU
 ETDB_I0194	cold_scaffold	val	FAM_D14	PDB_Ligand_OPL
 ETDB_I0197	cold_scaffold	train	FAM_BGLU7	PDB_Ligand_G2F
-ETDB_I0199	cold_scaffold	val	FAM_CYP74A	PDB_Ligand_OCT
 ETDB_I0200	cold_scaffold	val	FAM_CYP74A	PDB_Ligand_T25
 ETDB_I0205	cold_scaffold	val	FAM_CYP74A	PDB_Ligand_T24
 ETDB_I0206	cold_scaffold	train	FAM_CYP74A	PDB_Ligand_243
@@ -119,12 +115,11 @@ ETDB_I0234	cold_scaffold	test	FAM_PYL	PDB_Ligand_ZLA
 ETDB_I0240	cold_scaffold	test	FAM_PYL	PDB_Ligand_ZLG
 ETDB_I0242	cold_scaffold	test	FAM_CKX4	PDB_Ligand_UZ3
 ETDB_I0251	cold_scaffold	train	FAM_PYL	PDB_Ligand_A8S
-ETDB_I0259	cold_scaffold	train	FAM_IAA7	PDB_Ligand_NLA
+ETDB_I0259	cold_scaffold	val	FAM_IAA7	PDB_Ligand_NLA
 ETDB_I0261	cold_scaffold	test	FAM_HAB1	PDB_Ligand_WI5
 ETDB_I0264	cold_scaffold	test	FAM_CKX8	PDB_Ligand_UZ3
 ETDB_I0266	cold_scaffold	train	FAM_PYL	PDB_Ligand_A8S
 ETDB_I0267	cold_scaffold	train	FAM_UFGT	PDB_Ligand_KMP
-ETDB_I0270	cold_scaffold	train	FAM_UFGT	PDB_Ligand_B3P
 ETDB_I0274	cold_scaffold	val	FAM_CKX4	PDB_Ligand_OHZ
 ETDB_I0275	cold_scaffold	val	FAM_A0A0R4J3C9	PDB_Ligand_PLG
 ETDB_I0276	cold_scaffold	train	FAM_GID1	PDB_Ligand_GA3
@@ -133,7 +128,6 @@ ETDB_I0278	cold_scaffold	train	FAM_IAA7	PDB_Ligand_IAC
 ETDB_I0279	cold_scaffold	train	FAM_OS03G0702000	PDB_Ligand_JC6
 ETDB_I0280	cold_scaffold	train	FAM_PYR	PDB_Ligand_8KP
 ETDB_I0281	cold_scaffold	test	FAM_CKX8	PDB_Ligand_UZX
-ETDB_I0282	cold_scaffold	train	FAM_A0A1B6PTZ0	PDB_Ligand_A3P
 ETDB_I0283	cold_scaffold	val	FAM_PYL	PDB_Ligand_P2M
 ETDB_I0287	cold_scaffold	val	FAM_A0A1D6QQD6	PDB_Ligand_OHZ
 ETDB_I0293	cold_scaffold	train	FAM_HAB1	PDB_Ligand_A1O
@@ -141,13 +135,12 @@ ETDB_I0294	cold_scaffold	train	FAM_PIOX	PDB_Ligand_DMU
 ETDB_I0298	cold_scaffold	train	FAM_DAO	PDB_Ligand_IAC
 ETDB_I0301	cold_scaffold	train	FAM_GST	PDB_Ligand_I3A
 ETDB_I0303	cold_scaffold	train	FAM_PYL	PDB_Ligand_L6V
-ETDB_I0306	cold_scaffold	test	FAM_A0A8K1ZRH3	PDB_Ligand_T83
+ETDB_I0306	cold_scaffold	val	FAM_A0A8K1ZRH3	PDB_Ligand_T83
 ETDB_I0309	cold_scaffold	test	FAM_CKX4	PDB_Ligand_ZME
 ETDB_I0310	cold_scaffold	train	FAM_CKX4	PDB_Ligand_FDZ
 ETDB_I0311	cold_scaffold	test	FAM_CKX4	PDB_Ligand_UZX
 ETDB_I0312	cold_scaffold	test	FAM_CKX4	PDB_Ligand_V2F
 ETDB_I0313	cold_scaffold	val	FAM_CKX4	PDB_Ligand_OJ2
-ETDB_I0314	cold_scaffold	train	FAM_CHIC	PDB_Ligand_FLC
 ETDB_I0317	cold_scaffold	train	FAM_CKX4	PDB_Ligand_EDZ
 ETDB_I0318	cold_scaffold	test	FAM_CKX4	PDB_Ligand_V1X
 ETDB_I0321	cold_scaffold	val	FAM_ABI2	PDB_Ligand_PYV
@@ -155,7 +148,6 @@ ETDB_I0322	cold_scaffold	val	FAM_UFGT	PDB_Ligand_QUE
 ETDB_I0327	cold_scaffold	train	FAM_UGT	PDB_Ligand_MYC
 ETDB_I0328	cold_scaffold	train	FAM_PYL	PDB_Ligand_A8S
 ETDB_I0329	cold_scaffold	train	FAM_A0A1B6PFV1	PDB_Ligand_8KZ
-ETDB_I0332	cold_scaffold	val	FAM_PIOX	PDB_Ligand_P33
 ETDB_I0335	cold_scaffold	train	FAM_BRI1	PDB_Ligand_A1JME
 ETDB_I0336	cold_scaffold	val	FAM_MTR_2G018290	PDB_Ligand_SEY
 ETDB_I0337	cold_scaffold	val	FAM_ABI1	PDB_Ligand_PYV
@@ -208,8 +200,6 @@ ETDB_I0428	cold_scaffold	train	FAM_PAD4	PDB_Ligand_A1D8A
 ETDB_I0430	cold_scaffold	train	FAM_AT5G66900	PDB_Ligand_APR
 ETDB_I0431	cold_scaffold	test	FAM_AT5G66900	Purine nucleotide
 ETDB_I0435	cold_scaffold	train	FAM_HAB1	PDB_Ligand_1W7
-ETDB_I0436	cold_scaffold	train	FAM_VP14	PDB_Ligand_DIO
-ETDB_I0437	cold_scaffold	train	FAM_SKP1A	PDB_Ligand_6OM
 ETDB_I0442	cold_scaffold	train	FAM_WRKY	Benzothiadiazole
 ETDB_I0443	cold_scaffold	test	FAM_WRKY	Thiadiazole carboxamide
 ETDB_I0444	cold_scaffold	train	FAM_WRKY	Benzisothiazole
@@ -299,11 +289,6 @@ ETDB_I0672	cold_scaffold	train	FAM_CKX2	ChEMBL_SAR_Compound
 ETDB_I0673	cold_scaffold	train	FAM_CKX2	ChEMBL_SAR_Compound
 ETDB_I0674	cold_scaffold	train	FAM_CKX2	ChEMBL_SAR_Compound
 ETDB_I0675	cold_scaffold	train	FAM_CKX2	ChEMBL_SAR_Compound
-ETDB_I0728	cold_scaffold	train	FAM_KCS20	ChEMBL_SAR_Compound
-ETDB_I0729	cold_scaffold	train	FAM_KCS20	ChEMBL_SAR_Compound
-ETDB_I0730	cold_scaffold	train	FAM_FAE1	ChEMBL_SAR_Compound
-ETDB_I0731	cold_scaffold	train	FAM_FAE1	ChEMBL_SAR_Compound
-ETDB_I0732	cold_scaffold	train	FAM_FAE1	ChEMBL_SAR_Compound
 ETDB_I0775	cold_scaffold	train	FAM_ACS5	ChEMBL_SAR_Compound
 ETDB_I0776	cold_scaffold	train	FAM_ACS5	ChEMBL_SAR_Compound
 ETDB_I0777	cold_scaffold	train	FAM_ACS5	ChEMBL_SAR_Compound
@@ -333,16 +318,33 @@ ETDB_I0926	cold_scaffold	train	FAM_COP1	Literature_Mined_SmallMolecule
 ETDB_I0927	cold_scaffold	test	FAM_AT3G45430	Purine nucleotide
 ETDB_I0928	cold_scaffold	train	FAM_AT1G56145	Literature_Mined_SmallMolecule
 ETDB_I0929	cold_scaffold	train	FAM_AT1G56145	Literature_Mined_SmallMolecule
+ETDB_I0930	cold_scaffold	train	FAM_LORE	Medium-chain 3-hydroxy fatty acid
+ETDB_I0931	cold_scaffold	train	FAM_LORE	Medium-chain 3-hydroxy fatty acid
+ETDB_I0932	cold_scaffold	train	FAM_LORE	Medium-chain fatty acid
+ETDB_I0933	cold_scaffold	train	FAM_CERK1	Chitooligosaccharide
+ETDB_I0934	cold_scaffold	train	FAM_CERK1	Chitooligosaccharide
+ETDB_I0935	cold_scaffold	train	FAM_OSCEBIP	Chitooligosaccharide
+ETDB_I0936	cold_scaffold	train	FAM_OSCEBIP	Chitooligosaccharide
+ETDB_I0937	cold_scaffold	train	FAM_OSCERK1	Chitooligosaccharide
+ETDB_I0938	cold_scaffold	train	FAM_GLR3.3	Amino acid DAMP
+ETDB_I0939	cold_scaffold	train	FAM_NPR	Anthranilic acid derivative
+ETDB_I0940	cold_scaffold	train	FAM_AZI1	Dicarboxylic acid
+ETDB_I0941	cold_scaffold	test	FAM_DIR1	Sugar phosphate
+ETDB_I0942	cold_scaffold	train	FAM_IBI1	Beta-amino acid
+ETDB_I0943	cold_scaffold	test	FAM_BCA1	Salicylate
+ETDB_I0944	cold_scaffold	train	FAM_PMTR1	Indolamine
+ETDB_I0945	cold_scaffold	test	FAM_UGT	Salicylate
+ETDB_I0946	cold_scaffold	train	FAM_NPR	Benzothiazole plant activator
 ETDB_I0001	cold_target	val	FAM_NPR	Salicylate
 ETDB_I0002	cold_target	val	FAM_NPR	Benzothiadiazole
 ETDB_I0003	cold_target	val	FAM_NPR	Pyridine carboxylic acid
 ETDB_I0004	cold_target	val	FAM_NPR	Hydroxybenzoic acid
 ETDB_I0005	cold_target	val	FAM_NPR	Salicylate
 ETDB_I0006	cold_target	val	FAM_NPR	Salicylate
-ETDB_I0007	cold_target	val	FAM_SABP2	Salicylate
-ETDB_I0008	cold_target	val	FAM_SABP2	Salicylate ester
-ETDB_I0009	cold_target	val	FAM_SABP2	Benzothiadiazole
-ETDB_I0010	cold_target	val	FAM_SABP2	Hydroxybenzoic acid
+ETDB_I0007	cold_target	test	FAM_SABP2	Salicylate
+ETDB_I0008	cold_target	test	FAM_SABP2	Salicylate ester
+ETDB_I0009	cold_target	test	FAM_SABP2	Benzothiadiazole
+ETDB_I0010	cold_target	test	FAM_SABP2	Hydroxybenzoic acid
 ETDB_I0011	cold_target	train	FAM_IBI1	Beta-amino acid
 ETDB_I0012	cold_target	train	FAM_IBI1	Beta-amino acid
 ETDB_I0013	cold_target	train	FAM_COI1	Jasmonate amino acid conjugate
@@ -373,11 +375,10 @@ ETDB_I0048	cold_target	val	FAM_OS03G0702000	PDB_Ligand_JDF
 ETDB_I0051	cold_target	val	FAM_PYR	PDB_Ligand_A8S
 ETDB_I0052	cold_target	train	FAM_GH3	Salicylate ester
 ETDB_I0055	cold_target	test	FAM_UGT	PDB_Ligand_7WV
-ETDB_I0056	cold_target	val	FAM_PYL	PDB_Ligand_BU2
 ETDB_I0061	cold_target	train	FAM_GH3	PDB_Ligand_ISJ
 ETDB_I0062	cold_target	val	FAM_PYL	PDB_Ligand_A8S
 ETDB_I0063	cold_target	train	FAM_HAB1	PDB_Ligand_A8S
-ETDB_I0065	cold_target	val	FAM_SABP2	PDB_Ligand_STH
+ETDB_I0065	cold_target	test	FAM_SABP2	PDB_Ligand_STH
 ETDB_I0066	cold_target	test	FAM_UGT	Salicylate ester
 ETDB_I0068	cold_target	train	FAM_JAR1	PDB_Ligand_JAI
 ETDB_I0077	cold_target	train	FAM_ICS1	PDB_Ligand_ISJ
@@ -396,7 +397,7 @@ ETDB_I0126	cold_target	test	FAM_TIR1	PDB_Ligand_2S3
 ETDB_I0127	cold_target	test	FAM_SAG101	PDB_Ligand_APR
 ETDB_I0128	cold_target	test	FAM_SAG101	Purine nucleotide
 ETDB_I0130	cold_target	train	FAM_GH3	PDB_Ligand_APC
-ETDB_I0132	cold_target	val	FAM_LOC_OS12G39620	PDB_Ligand_A1D8A
+ETDB_I0132	cold_target	train	FAM_LOC_OS12G39620	PDB_Ligand_A1D8A
 ETDB_I0134	cold_target	test	FAM_SAMT	Salicylate ester
 ETDB_I0137	cold_target	train	FAM_ADR1	PDB_Ligand_A1D8A
 ETDB_I0138	cold_target	train	FAM_EDS1	PDB_Ligand_APR
@@ -404,8 +405,8 @@ ETDB_I0139	cold_target	train	FAM_EDS1	Purine nucleotide
 ETDB_I0140	cold_target	train	FAM_AT5G66890	PDB_Ligand_A1L15
 ETDB_I0141	cold_target	train	FAM_AT5G66900	PDB_Ligand_A1L15
 ETDB_I0143	cold_target	val	FAM_MED15A	Salicylate ester
-ETDB_I0144	cold_target	val	FAM_RPP13L4	PDB_Ligand_U5P
-ETDB_I0145	cold_target	val	FAM_RPP13L4	PDB_Ligand_DTP
+ETDB_I0144	cold_target	test	FAM_RPP13L4	PDB_Ligand_U5P
+ETDB_I0145	cold_target	test	FAM_RPP13L4	PDB_Ligand_DTP
 ETDB_I0146	cold_target	val	FAM_PAD4	PDB_Ligand_RIA
 ETDB_I0147	cold_target	train	FAM_BAK1	PDB_Ligand_BLD
 ETDB_I0149	cold_target	train	FAM_COI1	Polyketide amino acid conjugate
@@ -424,7 +425,6 @@ ETDB_I0164	cold_target	test	FAM_SB03G046810	PDB_Ligand_IAC
 ETDB_I0166	cold_target	train	FAM_D14	PDB_Ligand_BNY
 ETDB_I0172	cold_target	val	FAM_OS03G0702000	PDB_Ligand_MPO
 ETDB_I0174	cold_target	val	FAM_P10968	PDB_Ligand_NDG
-ETDB_I0178	cold_target	train	FAM_A0A0M3PNA2	PDB_Ligand_EGC
 ETDB_I0179	cold_target	train	FAM_A0A0M3PNA2	PDB_Ligand_FP6
 ETDB_I0180	cold_target	train	FAM_A0A0M3PNA2	PDB_Ligand_HFJ
 ETDB_I0181	cold_target	train	FAM_APX1	PDB_Ligand_SHA
@@ -432,12 +432,10 @@ ETDB_I0183	cold_target	train	FAM_D14	PDB_Ligand_KAT
 ETDB_I0184	cold_target	train	FAM_C5WNL8	PDB_Ligand_SIV
 ETDB_I0185	cold_target	train	FAM_D14	PDB_Ligand_A1EBP
 ETDB_I0186	cold_target	train	FAM_D14	PDB_Ligand_BEZ
-ETDB_I0188	cold_target	train	FAM_D14	PDB_Ligand_BU1
 ETDB_I0192	cold_target	val	FAM_PYR	PDB_Ligand_PYV
 ETDB_I0193	cold_target	train	FAM_D14	PDB_Ligand_9GU
 ETDB_I0194	cold_target	train	FAM_D14	PDB_Ligand_OPL
 ETDB_I0197	cold_target	train	FAM_BGLU7	PDB_Ligand_G2F
-ETDB_I0199	cold_target	train	FAM_CYP74A	PDB_Ligand_OCT
 ETDB_I0200	cold_target	train	FAM_CYP74A	PDB_Ligand_T25
 ETDB_I0205	cold_target	train	FAM_CYP74A	PDB_Ligand_T24
 ETDB_I0206	cold_target	train	FAM_CYP74A	PDB_Ligand_243
@@ -458,7 +456,6 @@ ETDB_I0261	cold_target	train	FAM_HAB1	PDB_Ligand_WI5
 ETDB_I0264	cold_target	train	FAM_CKX8	PDB_Ligand_UZ3
 ETDB_I0266	cold_target	val	FAM_PYL	PDB_Ligand_A8S
 ETDB_I0267	cold_target	test	FAM_UFGT	PDB_Ligand_KMP
-ETDB_I0270	cold_target	test	FAM_UFGT	PDB_Ligand_B3P
 ETDB_I0274	cold_target	train	FAM_CKX4	PDB_Ligand_OHZ
 ETDB_I0275	cold_target	train	FAM_A0A0R4J3C9	PDB_Ligand_PLG
 ETDB_I0276	cold_target	train	FAM_GID1	PDB_Ligand_GA3
@@ -467,7 +464,6 @@ ETDB_I0278	cold_target	train	FAM_IAA7	PDB_Ligand_IAC
 ETDB_I0279	cold_target	val	FAM_OS03G0702000	PDB_Ligand_JC6
 ETDB_I0280	cold_target	val	FAM_PYR	PDB_Ligand_8KP
 ETDB_I0281	cold_target	train	FAM_CKX8	PDB_Ligand_UZX
-ETDB_I0282	cold_target	train	FAM_A0A1B6PTZ0	PDB_Ligand_A3P
 ETDB_I0283	cold_target	val	FAM_PYL	PDB_Ligand_P2M
 ETDB_I0287	cold_target	train	FAM_A0A1D6QQD6	PDB_Ligand_OHZ
 ETDB_I0293	cold_target	train	FAM_HAB1	PDB_Ligand_A1O
@@ -481,7 +477,6 @@ ETDB_I0310	cold_target	train	FAM_CKX4	PDB_Ligand_FDZ
 ETDB_I0311	cold_target	train	FAM_CKX4	PDB_Ligand_UZX
 ETDB_I0312	cold_target	train	FAM_CKX4	PDB_Ligand_V2F
 ETDB_I0313	cold_target	train	FAM_CKX4	PDB_Ligand_OJ2
-ETDB_I0314	cold_target	train	FAM_CHIC	PDB_Ligand_FLC
 ETDB_I0317	cold_target	train	FAM_CKX4	PDB_Ligand_EDZ
 ETDB_I0318	cold_target	train	FAM_CKX4	PDB_Ligand_V1X
 ETDB_I0321	cold_target	train	FAM_ABI2	PDB_Ligand_PYV
@@ -489,7 +484,6 @@ ETDB_I0322	cold_target	test	FAM_UFGT	PDB_Ligand_QUE
 ETDB_I0327	cold_target	test	FAM_UGT	PDB_Ligand_MYC
 ETDB_I0328	cold_target	val	FAM_PYL	PDB_Ligand_A8S
 ETDB_I0329	cold_target	train	FAM_A0A1B6PFV1	PDB_Ligand_8KZ
-ETDB_I0332	cold_target	val	FAM_PIOX	PDB_Ligand_P33
 ETDB_I0335	cold_target	train	FAM_BRI1	PDB_Ligand_A1JME
 ETDB_I0336	cold_target	val	FAM_MTR_2G018290	PDB_Ligand_SEY
 ETDB_I0337	cold_target	train	FAM_ABI1	PDB_Ligand_PYV
@@ -537,13 +531,11 @@ ETDB_I0417	cold_target	train	FAM_GST	PDB_Ligand_7WB
 ETDB_I0418	cold_target	test	FAM_SKP1B	PDB_Ligand_GA3
 ETDB_I0420	cold_target	train	FAM_HAB1	PDB_Ligand_9J7
 ETDB_I0423	cold_target	test	FAM_SMAX1	PDB_Ligand_GR2
-ETDB_I0426	cold_target	val	FAM_LOC_OS11G09010	PDB_Ligand_A1D8A
+ETDB_I0426	cold_target	train	FAM_LOC_OS11G09010	PDB_Ligand_A1D8A
 ETDB_I0428	cold_target	val	FAM_PAD4	PDB_Ligand_A1D8A
 ETDB_I0430	cold_target	train	FAM_AT5G66900	PDB_Ligand_APR
 ETDB_I0431	cold_target	train	FAM_AT5G66900	Purine nucleotide
 ETDB_I0435	cold_target	train	FAM_HAB1	PDB_Ligand_1W7
-ETDB_I0436	cold_target	test	FAM_VP14	PDB_Ligand_DIO
-ETDB_I0437	cold_target	test	FAM_SKP1A	PDB_Ligand_6OM
 ETDB_I0442	cold_target	test	FAM_WRKY	Benzothiadiazole
 ETDB_I0443	cold_target	test	FAM_WRKY	Thiadiazole carboxamide
 ETDB_I0444	cold_target	test	FAM_WRKY	Benzisothiazole
@@ -551,13 +543,13 @@ ETDB_I0445	cold_target	val	FAM_NPR	Benzisothiazole
 ETDB_I0446	cold_target	train	FAM_HCT	Benzothiadiazole
 ETDB_I0447	cold_target	train	FAM_JAZ5	Alpha-aminophosphonate
 ETDB_I0448	cold_target	val	FAM_NPR	Piperidine carboxylic acid
-ETDB_I0449	cold_target	val	FAM_SABP2	Benzothiadiazole
+ETDB_I0449	cold_target	test	FAM_SABP2	Benzothiadiazole
 ETDB_I0450	cold_target	train	FAM_IBI1	Beta-amino acid
 ETDB_I0451	cold_target	val	FAM_NPR	Literature_Mined_SmallMolecule
 ETDB_I0452	cold_target	train	FAM_IBI1	Beta-amino acid
 ETDB_I0453	cold_target	val	FAM_NPR	Benzothiadiazole
-ETDB_I0454	cold_target	val	FAM_SABP2	Benzothiadiazole
-ETDB_I0455	cold_target	val	FAM_SABP2	Literature_Mined_SmallMolecule
+ETDB_I0454	cold_target	test	FAM_SABP2	Benzothiadiazole
+ETDB_I0455	cold_target	test	FAM_SABP2	Literature_Mined_SmallMolecule
 ETDB_I0456	cold_target	train	FAM_LECRK	Beta-amino acid
 ETDB_I0457	cold_target	train	FAM_IOS1	Beta-amino acid
 ETDB_I0458	cold_target	val	FAM_NPR	Benzothiadiazole
@@ -633,11 +625,6 @@ ETDB_I0672	cold_target	train	FAM_CKX2	ChEMBL_SAR_Compound
 ETDB_I0673	cold_target	train	FAM_CKX2	ChEMBL_SAR_Compound
 ETDB_I0674	cold_target	train	FAM_CKX2	ChEMBL_SAR_Compound
 ETDB_I0675	cold_target	train	FAM_CKX2	ChEMBL_SAR_Compound
-ETDB_I0728	cold_target	train	FAM_KCS20	ChEMBL_SAR_Compound
-ETDB_I0729	cold_target	train	FAM_KCS20	ChEMBL_SAR_Compound
-ETDB_I0730	cold_target	train	FAM_FAE1	ChEMBL_SAR_Compound
-ETDB_I0731	cold_target	train	FAM_FAE1	ChEMBL_SAR_Compound
-ETDB_I0732	cold_target	train	FAM_FAE1	ChEMBL_SAR_Compound
 ETDB_I0775	cold_target	train	FAM_ACS5	ChEMBL_SAR_Compound
 ETDB_I0776	cold_target	train	FAM_ACS5	ChEMBL_SAR_Compound
 ETDB_I0777	cold_target	train	FAM_ACS5	ChEMBL_SAR_Compound
@@ -667,3 +654,20 @@ ETDB_I0926	cold_target	train	FAM_COP1	Literature_Mined_SmallMolecule
 ETDB_I0927	cold_target	train	FAM_AT3G45430	Purine nucleotide
 ETDB_I0928	cold_target	train	FAM_AT1G56145	Literature_Mined_SmallMolecule
 ETDB_I0929	cold_target	train	FAM_AT1G56145	Literature_Mined_SmallMolecule
+ETDB_I0930	cold_target	val	FAM_LORE	Medium-chain 3-hydroxy fatty acid
+ETDB_I0931	cold_target	val	FAM_LORE	Medium-chain 3-hydroxy fatty acid
+ETDB_I0932	cold_target	val	FAM_LORE	Medium-chain fatty acid
+ETDB_I0933	cold_target	train	FAM_CERK1	Chitooligosaccharide
+ETDB_I0934	cold_target	train	FAM_CERK1	Chitooligosaccharide
+ETDB_I0935	cold_target	val	FAM_OSCEBIP	Chitooligosaccharide
+ETDB_I0936	cold_target	val	FAM_OSCEBIP	Chitooligosaccharide
+ETDB_I0937	cold_target	val	FAM_OSCERK1	Chitooligosaccharide
+ETDB_I0938	cold_target	train	FAM_GLR3.3	Amino acid DAMP
+ETDB_I0939	cold_target	val	FAM_NPR	Anthranilic acid derivative
+ETDB_I0940	cold_target	train	FAM_AZI1	Dicarboxylic acid
+ETDB_I0941	cold_target	train	FAM_DIR1	Sugar phosphate
+ETDB_I0942	cold_target	train	FAM_IBI1	Beta-amino acid
+ETDB_I0943	cold_target	train	FAM_BCA1	Salicylate
+ETDB_I0944	cold_target	val	FAM_PMTR1	Indolamine
+ETDB_I0945	cold_target	test	FAM_UGT	Salicylate
+ETDB_I0946	cold_target	val	FAM_NPR	Benzothiazole plant activator

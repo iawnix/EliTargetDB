@@ -496,7 +496,7 @@ def build_release_v1(conn: sqlite3.Connection) -> dict[str, Any]:
     t_rows = conn.execute(
         """
         SELECT target_id, gene_symbol, gene_id, uniprot_id, protein_name, species_name, taxon_id,
-               target_class, immune_pathway, subcellular_location, docking_ph, growth_defense_tradeoff,
+               target_class, immune_pathway, sub_pathway, subcellular_location, docking_ph, growth_defense_tradeoff,
                oligomer_state, required_cofactors, partner_proteins,
                pfam_domains, interpro_domains, go_biological_process, go_molecular_function, keywords,
                pdb_id, pdb_ligand_id, alphafold_id, structure_source, pocket_source,
@@ -550,10 +550,10 @@ def build_release_v1(conn: sqlite3.Connection) -> dict[str, Any]:
     i_rows = conn.execute(
         """
         SELECT i.interaction_id, i.target_id, t.uniprot_id, t.gene_symbol, t.species_name, t.taxon_id,
-               t.target_class, t.immune_pathway, t.docking_ph,
-               i.elicitor_id, e.name AS elicitor_name, e.frac_group, e.is_prodrug,
+               t.target_class, t.immune_pathway, t.sub_pathway, t.docking_ph,
+               i.elicitor_id, e.name AS elicitor_name, e.frac_group, e.cas_number, e.is_prodrug,
                COALESCE(e.canonical_smiles, e.active_smiles) AS active_smiles, e.inchikey, e.pubchem_cid,
-               i.interaction_type, i.mode_of_action, i.activity_label, i.confidence_tier,
+               i.elicitor_scope, i.interaction_type, i.mode_of_action, i.activity_label, i.confidence_tier,
                i.assay_type, i.metric_type, i.metric_relation, i.metric_value, i.metric_unit, i.p_activity,
                i.mutagenesis_validated, i.mutagenesis_notes, i.immune_phenotype, i.host_pathogen_system,
                i.data_source, i.curation_status, i.pmid, i.doi, i.publication_year, i.citation_short, i.evidence_quote
@@ -715,9 +715,9 @@ def build_release_v1(conn: sqlite3.Connection) -> dict[str, Any]:
     _record(sp_tsv, len(sp_rows), "Leakage-free cold_target (family-clustered) and cold_scaffold train/val/test splits for Layer 1.")
 
     # Write Data Dictionary README
-    readme = f"""# EliTargetDB v1.1 Release Package (Sequences, SMILES, Provenance & Annotations)
+    readme = f"""# EliTargetDB v1.2 Release Package (Sequences, SMILES, Provenance & Annotations)
 
-This directory (`data/release_v1/`) contains the clean, self-contained, fully provenance-annotated sequence and chemical dataset of **EliTargetDB v1.1** (purified via `pipelines/10_clean_to_v1_1.py`; 3D structures can be attached downstream using the `pdb_id` and `alphafold_id` columns).
+This directory (`data/release_v1/`) contains the clean, self-contained, fully provenance-annotated sequence and chemical dataset of **EliTargetDB v1.2** (purified & standardized via `pipelines/10_clean_to_v1_1.py` + `pipelines/11_curate_v1_2.py`; 3D structures can be attached downstream using the `pdb_id` and `alphafold_id` columns).
 
 ## File Inventory
 
@@ -742,7 +742,7 @@ This directory (`data/release_v1/`) contains the clean, self-contained, fully pr
     (rel / "README_DATA_DICTIONARY.md").write_text(readme, encoding="utf-8")
 
     manifest = {
-        "release": "EliTargetDB_v1.1",
+        "release": "EliTargetDB_v1.2",
         "files": manifest_files,
     }
     (rel / "release_manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -797,7 +797,7 @@ def main() -> int:
     (ROOT / "data" / "processed" / "pipeline08_release_report.json").write_text(
         json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
-    print("\n=== Pipeline 08 Provenance & Release v1.1 Report ===")
+    print("\n=== Pipeline 08 Provenance & Release v1.2 Report ===")
     print(json.dumps(report, indent=2, ensure_ascii=False))
     conn.close()
     return 0

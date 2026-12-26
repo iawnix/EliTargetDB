@@ -1,26 +1,26 @@
 {
-  "targets_count": 108,
+  "targets_count": 112,
   "elicitors_count": 217,
-  "interactions_count": 334,
-  "orthologs_count": 2189,
-  "ortholog_interactions_count": 3688,
+  "interactions_count": 336,
+  "orthologs_count": 2144,
+  "ortholog_interactions_count": 3537,
   "by_confidence_tier": {
-    "Tier1_Structural": 176,
-    "Tier1_Biophysical": 139,
-    "Tier2_GeneticBiochemical": 19
+    "Tier1_Structural": 169,
+    "Tier1_Biophysical": 142,
+    "Tier2_GeneticBiochemical": 25
   },
   "by_activity_label": {
-    "true_negative": 18,
-    "active": 316
+    "true_negative": 19,
+    "active": 317
   },
   "prodrug_elicitors": 6,
   "targets_by_species": {
-    "Arabidopsis thaliana": 68,
-    "Oryza sativa subsp. japonica": 10,
-    "Zea mays": 5,
-    "Sorghum bicolor": 4,
+    "Arabidopsis thaliana": 72,
+    "Oryza sativa subsp. japonica": 12,
+    "Zea mays": 4,
     "Medicago truncatula": 4,
     "Triticum aestivum": 3,
+    "Sorghum bicolor": 3,
     "Oryza sativa": 3,
     "Glycine max": 3,
     "Striga hermonthica": 2,
@@ -30,11 +30,11 @@
     "Nicotiana benthamiana": 1,
     "Clarkia breweri": 1
   },
-  "version": "EliTargetDB v1.1",
-  "dta_quantitative_count": 109,
+  "version": "EliTargetDB v1.2",
+  "dta_quantitative_count": 111,
   "layer2_by_label": {
     "true_negative": 76,
-    "active": 3612
+    "active": 3461
   },
   "candidate_targets_total": 51593,
   "candidate_targets_priority1": 2094,

@@ -86,6 +86,9 @@ def main() -> int:
         "layer1_dta_quantitative": conn.execute("SELECT COUNT(*) FROM interactions WHERE p_activity IS NOT NULL").fetchone()[0],
         "layer1_true_negatives": conn.execute("SELECT COUNT(*) FROM interactions WHERE activity_label=0").fetchone()[0],
         "layer1_with_pmid": conn.execute("SELECT COUNT(*) FROM interactions WHERE pmid IS NOT NULL").fetchone()[0],
+        "layer1_expert_verified": conn.execute("SELECT COUNT(*) FROM interactions WHERE curation_status='expert_verified'").fetchone()[0],
+        "layer1_core_scope": conn.execute("SELECT COUNT(*) FROM interactions WHERE elicitor_scope='Core_Immune_Elicitor'").fetchone()[0],
+        "layer1_cas_filled": conn.execute("SELECT COUNT(*) FROM elicitors WHERE cas_number IS NOT NULL AND cas_number != ''").fetchone()[0],
         "layer2_orthologs_conserved": conn.execute(
             "SELECT COUNT(*) FROM orthologs WHERE transfer_confidence IN ('High','Medium')"
         ).fetchone()[0],
@@ -174,7 +177,7 @@ def main() -> int:
     manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {"files": []}
 
     summary_payload = {
-        "version": "EliTargetDB v1.1",
+        "version": "EliTargetDB v1.2",
         "kpis": kpis,
         "charts": {
             "druggable_families": by_family,
@@ -198,7 +201,7 @@ def main() -> int:
     for r in conn.execute(
         """
         SELECT target_id, gene_symbol, gene_id, uniprot_id, protein_name, species_name, taxon_id,
-               target_class, immune_pathway, subcellular_location, docking_ph, growth_defense_tradeoff,
+               target_class, immune_pathway, sub_pathway, subcellular_location, docking_ph, growth_defense_tradeoff,
                oligomer_state, required_cofactors, partner_proteins,
                pfam_domains, interpro_domains, go_biological_process, go_molecular_function,
                pdb_id, pdb_ligand_id, alphafold_id, structure_source, pocket_source,
@@ -217,6 +220,7 @@ def main() -> int:
             "taxon": r["taxon_id"],
             "tclass": r["target_class"],
             "pathway": r["immune_pathway"],
+            "sub_pathway": r["sub_pathway"],
             "subloc": r["subcellular_location"],
             "ph": r["docking_ph"],
             "tradeoff": r["growth_defense_tradeoff"],
@@ -245,7 +249,7 @@ def main() -> int:
         SELECT elicitor_id, name, synonyms, frac_group, chemical_class, source_type,
                commercial_status, is_prodrug, active_metabolite_id, parent_smiles, active_smiles,
                COALESCE(canonical_smiles, active_smiles) AS canonical_smiles, inchikey,
-               pubchem_cid, chembl_id, molecular_formula, molecular_weight, xlogp,
+               pubchem_cid, chembl_id, cas_number, molecular_formula, molecular_weight, xlogp,
                hbd, hba, tpsa, rotatable_bonds, iupac_name, stereochemistry_note, notes
         FROM elicitors ORDER BY elicitor_id
         """
@@ -265,6 +269,7 @@ def main() -> int:
             "inchikey": r["inchikey"],
             "cid": r["pubchem_cid"],
             "chembl": r["chembl_id"],
+            "cas": r["cas_number"],
             "formula": r["molecular_formula"],
             "mw": r["molecular_weight"],
             "logp": r["xlogp"],
@@ -284,7 +289,7 @@ def main() -> int:
                activity_label, confidence_tier, assay_type, metric_type, metric_relation,
                metric_value, metric_unit, p_activity, mutagenesis_validated, mutagenesis_notes,
                immune_phenotype, host_pathogen_system, pmid, doi, publication_year,
-               citation_short, evidence_quote, data_source, curation_status
+               citation_short, evidence_quote, data_source, curation_status, elicitor_scope
         FROM interactions ORDER BY
           CASE WHEN p_activity IS NOT NULL THEN 0 ELSE 1 END,
           CASE confidence_tier WHEN 'Tier1_Structural' THEN 1 WHEN 'Tier1_Biophysical' THEN 2 ELSE 3 END,
@@ -317,6 +322,7 @@ def main() -> int:
                 "quote": r["evidence_quote"],
                 "source": r["data_source"],
                 "status": r["curation_status"],
+                "scope": r["elicitor_scope"],
                 "url": make_source_url(r["data_source"], r["pmid"], r["doi"], r["citation_short"]),
             }
         )

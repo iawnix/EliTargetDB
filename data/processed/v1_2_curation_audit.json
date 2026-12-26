@@ -1,0 +1,113 @@
+{
+  "version": "EliTargetDB_v1.2",
+  "before": {
+    "targets_count": 108,
+    "elicitors_count": 217,
+    "interactions_count": 334,
+    "orthologs_count": 2189,
+    "ortholog_interactions_count": 3688,
+    "by_confidence_tier": {
+      "Tier1_Structural": 176,
+      "Tier1_Biophysical": 139,
+      "Tier2_GeneticBiochemical": 19
+    },
+    "by_activity_label": {
+      "true_negative": 18,
+      "active": 316
+    },
+    "prodrug_elicitors": 6,
+    "targets_by_species": {
+      "Arabidopsis thaliana": 68,
+      "Oryza sativa subsp. japonica": 10,
+      "Zea mays": 5,
+      "Sorghum bicolor": 4,
+      "Medicago truncatula": 4,
+      "Triticum aestivum": 3,
+      "Oryza sativa": 3,
+      "Glycine max": 3,
+      "Striga hermonthica": 2,
+      "Nicotiana tabacum": 2,
+      "Vitis vinifera": 1,
+      "Oryza sativa subsp. indica": 1,
+      "Nicotiana benthamiana": 1,
+      "Clarkia breweri": 1
+    },
+    "dta_quantitative": 109,
+    "cas_filled": 0,
+    "expert_verified": 296,
+    "targets_class_other": 9,
+    "distinct_pathways": 24
+  },
+  "actions": {
+    "pdb_solvents_buffers_purged": 10,
+    "non_immune_wax_elongase_interactions_purged": 5,
+    "orphan_targets_pruned": 5,
+    "orphan_elicitors_pruned": 13,
+    "canonical_names_cleaned": 11,
+    "cas_numbers_backfilled": 104,
+    "synonyms_backfilled": 65,
+    "seed_citations_backfilled": 3,
+    "pdb_years_citations_backfilled": 7,
+    "llm_records_verified_and_upgraded": 34,
+    "target_class_other_resolved": 9,
+    "targets_pathway_standardized": 103,
+    "new_landmark_targets_added": 9,
+    "new_landmark_elicitors_added": 13,
+    "new_landmark_interactions_added": 17,
+    "elicitor_scope_breakdown": {
+      "Core_Immune_Elicitor": 102,
+      "Defense_Phytohormone_Modulator": 34,
+      "Structural_Pocket_Analog": 200
+    }
+  },
+  "after": {
+    "targets_count": 112,
+    "elicitors_count": 217,
+    "interactions_count": 336,
+    "orthologs_count": 2144,
+    "ortholog_interactions_count": 3537,
+    "by_confidence_tier": {
+      "Tier1_Structural": 169,
+      "Tier1_Biophysical": 142,
+      "Tier2_GeneticBiochemical": 25
+    },
+    "by_activity_label": {
+      "true_negative": 19,
+      "active": 317
+    },
+    "prodrug_elicitors": 6,
+    "targets_by_species": {
+      "Arabidopsis thaliana": 72,
+      "Oryza sativa subsp. japonica": 12,
+      "Zea mays": 4,
+      "Medicago truncatula": 4,
+      "Triticum aestivum": 3,
+      "Sorghum bicolor": 3,
+      "Oryza sativa": 3,
+      "Glycine max": 3,
+      "Striga hermonthica": 2,
+      "Nicotiana tabacum": 2,
+      "Vitis vinifera": 1,
+      "Oryza sativa subsp. indica": 1,
+      "Nicotiana benthamiana": 1,
+      "Clarkia breweri": 1
+    },
+    "dta_quantitative": 111,
+    "cas_filled": 117,
+    "expert_verified": 335,
+    "targets_class_other": 0,
+    "distinct_pathways": 10,
+    "pathways_distribution": {
+      "Hormone_Crosstalk": 27,
+      "SA_SAR": 22,
+      "PTI_DAMP": 17,
+      "ABA_Stomatal_Immunity": 14,
+      "ETI_SecondMessenger": 10,
+      "Secondary_Metabolism_Defense": 8,
+      "JA_ISR": 6,
+      "Redox_ROS_Defense": 5,
+      "Defense_Priming": 2,
+      "ET_Defense": 1
+    }
+  }
+}

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EliTargetDB v1.1 — 植物免疫诱抗小分子靶标数据库</title>
+  <title>EliTargetDB v1.2 — 植物免疫诱抗小分子靶标数据库</title>
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
@@ -18,7 +18,7 @@
           </svg>
         </div>
         <div>
-          <div class="brand-title">EliTargetDB <span class="version-pill">v1.1</span></div>
+          <div class="brand-title">EliTargetDB <span class="version-pill">v1.2</span></div>
           <div class="brand-sub">植物免疫诱抗小分子靶标与全植物潜在靶点库</div>
         </div>
       </div>
@@ -94,16 +94,16 @@
         <article class="layer-card" data-jump="layer1">
           <div class="layer-tag tag-l1">Layer 1 · 实验金标准</div>
           <h3>验证靶标-诱抗剂核心集</h3>
-          <div class="layer-metric" id="arch-l1-num">334 互作</div>
-          <p><span id="dyn-l1-targets">108</span> 个纯植物靶标 × <span id="dyn-l1-elicitors">217</span> 个小分子（含 <span id="dyn-l1-prodrugs">6</span> 组前药→活性代谢物映射），严格分为 <code>Tier1_Structural</code>、<code>Tier1_Biophysical</code>（<span id="dyn-l1-dta">109</span> 定量 pActivity）与 <code>Tier2</code>。</p>
+          <div class="layer-metric" id="arch-l1-num">336 互作</div>
+          <p><span id="dyn-l1-targets">112</span> 个纯植物靶标 × <span id="dyn-l1-elicitors">217</span> 个小分子（含 <span id="dyn-l1-prodrugs">6</span> 组前药→活性代谢物映射），严格分为 <code>Tier1_Structural</code>、<code>Tier1_Biophysical</code>（<span id="dyn-l1-dta">111</span> 定量 pActivity）与 <code>Tier2</code>。</p>
           <div class="layer-foot">用于：DTI/DTA 训练评估 &amp; 分子对接金标准 →</div>
         </article>
 
         <article class="layer-card" data-jump="orthologs">
           <div class="layer-tag tag-l2">Layer 2 · 跨作物扩展</div>
           <h3><span id="dyn-l2-crops-title">16</span> 作物口袋保守同源集</h3>
-          <div class="layer-metric" id="arch-l2-num">3,688 对</div>
-          <p>经 Ensembl Plants Compara 映射至油菜、小麦、大豆、玉米、水稻、马铃薯等 <span id="dyn-l2-crops-desc">16</span> 种作物，仅保留口袋与关键残基保守的 <span id="dyn-l2-orthologs">1,226</span> 个同源体。</p>
+          <div class="layer-metric" id="arch-l2-num">3,537 对</div>
+          <p>经 Ensembl Plants Compara 映射至油菜、小麦、大豆、玉米、水稻、马铃薯等 <span id="dyn-l2-crops-desc">16</span> 种作物，仅保留口袋与关键残基保守的 <span id="dyn-l2-orthologs">1,191</span> 个同源体。</p>
           <div class="layer-foot">用于：跨作物迁移筛选 &amp; 数据增强 →</div>
         </article>
 
@@ -311,7 +311,7 @@
     <section id="tab-downloads" class="tab-panel">
       <div class="section-header">
         <div>
-          <h2>数据下载中心与溯源规范（EliTargetDB v1.1）</h2>
+          <h2>数据下载中心与溯源规范（EliTargetDB v1.2）</h2>
           <p class="muted">所有文件位于 <code>data/release_v1/</code>，已附精确行数、字节大小与 SHA256 哈希，可直接用于 AI 训练、反向找靶或数据归档。</p>
         </div>
       </div>
@@ -364,7 +364,7 @@ python3 -m http.server 8080</code></pre>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span><strong>EliTargetDB v1.1</strong> · Plant Immune Elicitor Small-Molecule Target Resource</span>
+      <span><strong>EliTargetDB v1.2</strong> · Plant Immune Elicitor Small-Molecule Target Resource</span>
       <span>数据来源：UniProtKB · PubChem · RCSB PDB · ChEMBL · Ensembl Plants · NCBI PubMed</span>
     </div>
   </footer>

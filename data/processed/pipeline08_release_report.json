@@ -3,21 +3,21 @@
   "elicitor_enrichment": {},
   "seed_pmid_resolution": {},
   "provenance_completeness_audit": {
-    "targets_total": 108,
-    "targets_with_seq": 108,
-    "targets_with_pfam": 108,
-    "targets_with_go": 108,
-    "targets_class_other": 9,
+    "targets_total": 112,
+    "targets_with_seq": 112,
+    "targets_with_pfam": 112,
+    "targets_with_go": 112,
+    "targets_class_other": 0,
     "elicitors_total": 217,
     "elicitors_with_canonical_smiles": 217,
     "elicitors_with_inchikey": 217,
     "elicitors_with_pubchem_cid": 216,
     "elicitors_with_mw": 217,
     "elicitors_with_formula": 216,
-    "interactions_total": 334,
-    "interactions_with_pmid": 296,
-    "interactions_with_doi": 298,
-    "interactions_with_quote": 334
+    "interactions_total": 336,
+    "interactions_with_pmid": 303,
+    "interactions_with_doi": 305,
+    "interactions_with_quote": 336
   },
   "release_files_count": 14
 }

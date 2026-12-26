@@ -103,6 +103,36 @@ class TestReleaseConsistency(unittest.TestCase):
             self.assertIsNotNone(p["active_metabolite_id"])
             self.assertIsNotNone(p["inchikey"])
 
+    def test_v1_2_curation_and_ontology_invariants(self) -> None:
+        cur = self.conn.cursor()
+        # 0 unclassified 'Other' targets
+        self.assertEqual(cur.execute("SELECT COUNT(*) FROM targets WHERE target_class='Other'").fetchone()[0], 0)
+        # Controlled 10-class immune_pathway vocabulary
+        allowed_pathways = {
+            "SA_SAR", "JA_ISR", "PTI_DAMP", "ETI_SecondMessenger", "Defense_Priming",
+            "ABA_Stomatal_Immunity", "ET_Defense", "Hormone_Crosstalk", "Redox_ROS_Defense",
+            "Secondary_Metabolism_Defense",
+        }
+        actual_pathways = {r[0] for r in cur.execute("SELECT DISTINCT immune_pathway FROM targets")}
+        self.assertTrue(actual_pathways.issubset(allowed_pathways), f"Unexpected pathways: {actual_pathways - allowed_pathways}")
+        # Every interaction has a valid elicitor_scope
+        self.assertEqual(
+            cur.execute(
+                "SELECT COUNT(*) FROM interactions WHERE elicitor_scope NOT IN ('Core_Immune_Elicitor','Defense_Phytohormone_Modulator','Structural_Pocket_Analog') OR elicitor_scope IS NULL"
+            ).fetchone()[0],
+            0,
+        )
+        # No residual PDB crystallization solvents/buffers
+        for banned in ("1,3-BUTANEDIOL", "1,4-BUTANEDIOL", "1,4-DIETHYLENE DIOXIDE", "N-OCTANE", "CITRATE ANION"):
+            self.assertEqual(
+                cur.execute("SELECT COUNT(*) FROM elicitors WHERE UPPER(name)=?", (banned,)).fetchone()[0],
+                0,
+                f"Banned crystallization artifact still present: {banned}",
+            )
+        # CAS numbers backfilled and LLM records expert-verified
+        self.assertGreaterEqual(cur.execute("SELECT COUNT(*) FROM elicitors WHERE cas_number IS NOT NULL AND cas_number!=''").fetchone()[0], 110)
+        self.assertEqual(cur.execute("SELECT COUNT(*) FROM interactions WHERE curation_status='auto_mined_unverified'").fetchone()[0], 0)
+
     def test_benchmark_splits_have_zero_leakage(self) -> None:
         cur = self.conn.cursor()
         n_inter = cur.execute("SELECT COUNT(*) FROM interactions").fetchone()[0]
@@ -143,7 +173,7 @@ class TestReleaseConsistency(unittest.TestCase):
         manifest_path = REL_DIR / "release_manifest.json"
         self.assertTrue(manifest_path.exists())
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        self.assertEqual(manifest["release"], "EliTargetDB_v1.1")
+        self.assertEqual(manifest["release"], "EliTargetDB_v1.2")
         self.assertEqual(len(manifest["files"]), 14)
 
         cur = self.conn.cursor()
@@ -171,7 +201,7 @@ class TestReleaseConsistency(unittest.TestCase):
         cur = self.conn.cursor()
         pdir = ROOT / "data" / "processed"
         summary = json.loads((pdir / "final_database_summary.json").read_text(encoding="utf-8"))
-        self.assertEqual(summary["version"], "EliTargetDB v1.1")
+        self.assertEqual(summary["version"], "EliTargetDB v1.2")
         self.assertEqual(summary["targets_count"], cur.execute("SELECT COUNT(*) FROM targets").fetchone()[0])
         self.assertEqual(summary["elicitors_count"], cur.execute("SELECT COUNT(*) FROM elicitors").fetchone()[0])
         self.assertEqual(summary["interactions_count"], cur.execute("SELECT COUNT(*) FROM interactions").fetchone()[0])
@@ -188,7 +218,7 @@ class TestReleaseConsistency(unittest.TestCase):
     def test_web_portal_json_and_html_consistency(self) -> None:
         cur = self.conn.cursor()
         summary = json.loads((WEB_DIR / "data" / "summary.json").read_text(encoding="utf-8"))
-        self.assertEqual(summary["version"], "EliTargetDB v1.1")
+        self.assertEqual(summary["version"], "EliTargetDB v1.2")
         kpis = summary["kpis"]
         self.assertEqual(kpis["layer1_targets"], cur.execute("SELECT COUNT(*) FROM targets").fetchone()[0])
         self.assertEqual(kpis["layer1_elicitors"], cur.execute("SELECT COUNT(*) FROM elicitors").fetchone()[0])
@@ -197,9 +227,9 @@ class TestReleaseConsistency(unittest.TestCase):
         self.assertEqual(kpis["layer2_pairs"], cur.execute("SELECT COUNT(*) FROM ortholog_interactions").fetchone()[0])
 
         html = (WEB_DIR / "index.html").read_text(encoding="utf-8")
-        self.assertIn("EliTargetDB v1.1", html)
-        for stale in ("54,995", "42,110", "14,374", "1,120", "628", "4,859", "1,437", "2,122", "16,742", "EliTargetDB v1.0"):
-            self.assertNotIn(stale, html, f"Stale pre-v1.1 string found in web/index.html: {stale}")
+        self.assertIn("EliTargetDB v1.2", html)
+        for stale in ("54,995", "42,110", "14,374", "1,120", "628", "4,859", "1,437", "2,122", "16,742", "EliTargetDB v1.0", "EliTargetDB v1.1"):
+            self.assertNotIn(stale, html, f"Stale pre-v1.2 string found in web/index.html: {stale}")
 
 
 if __name__ == "__main__":

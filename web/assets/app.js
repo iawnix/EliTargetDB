@@ -1,4 +1,4 @@
-// EliTargetDB v1.1 Static Interactive Web Portal (Zero-dependency ES Module)
+// EliTargetDB v1.2 Static Interactive Web Portal (Zero-dependency ES Module)
 
 const state = {
   summary: null,

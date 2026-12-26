@@ -1,4 +1,4 @@
-# EliTargetDB (v1.1)
+# EliTargetDB (v1.2)
 
 **EliTargetDB** is a structured multi-layer database and automated pipeline toolkit for **small-molecule plant immune elicitors, defense priming agents, and their plant molecular targets**, built for:
 
@@ -6,11 +6,11 @@
 2. **Structure-Based Virtual Screening & Reverse Docking (SBVS)** with prodrug-to-active-metabolite resolution, compartment-aware pH protonation, Holo PDB receptors, and exact 3D binding pocket boxes.
 3. **Novel Elicitor Target Discovery** via a **51,593-protein Plant Potential Immune Targetome (`candidate_targets`)** covering the reviewed *Viridiplantae* Swiss-Prot proteome plus 7 major crop defense proteomes, annotated with druggable families, negative-regulator "immune brake" flags, and AlphaFold DB IDs.
 
-## Four-Layer Architecture (v1.1 Purified Release)
+## Four-Layer Architecture (v1.2 Publication-Grade Release)
 
 - **Layer 0 (`candidate_targets`)**: 51,593 non-fragment, unambiguous *Viridiplantae* Swiss-Prot + 7-crop immune/hormone proteins (2,094 Priority 1, 16,316 Priority 1+2, 1,106 immune brakes) for reverse target prediction and off-target profiling.
-- **Layer 1 (`targets`, `elicitors`, `interactions`)**: 108 experimentally validated plant targets × 217 small-molecule elicitors/ligands → 334 core interactions (`Tier1_Structural`: 176, `Tier1_Biophysical`: 139 with 109 quantitative $K_d$/$K_i$/$IC_{50}$/$EC_{50}$ `p_activity` values and 18 SAR true negatives, `Tier2_GeneticBiochemical`: 19).
-- **Layer 2 (`orthologs`, `ortholog_interactions`)**: 1,226 pocket-conserved crop orthologs across 16 major agricultural crops via Ensembl Plants Compara → 3,688 cross-crop interaction pairs.
+- **Layer 1 (`targets`, `elicitors`, `interactions`)**: 112 experimentally validated plant targets (10-class controlled immune pathway vocabulary, 0 `Other` target classes) × 217 small-molecule elicitors/ligands (100% canonical SMILES/InChIKey/MW, 117 CAS numbers) → 336 core interactions (99.7% `expert_verified`, explicit `elicitor_scope`: 102 `Core_Immune_Elicitor`, 34 `Defense_Phytohormone_Modulator`, 200 `Structural_Pocket_Analog`; `Tier1_Structural`: 169, `Tier1_Biophysical`: 142 with 111 quantitative `p_activity` values and 19 true negatives, `Tier2_GeneticBiochemical`: 25).
+- **Layer 2 (`orthologs`, `ortholog_interactions`)**: 1,191 pocket-conserved crop orthologs across 16 major agricultural crops via Ensembl Plants Compara → 3,537 cross-crop interaction pairs.
 - **Layer 3 (`benchmark_splits`)**: Leakage-free `cold_target` and `cold_scaffold` benchmark splits (0 cross-fold cluster/scaffold leakage).
 
 ## End-to-End Pipeline Execution
@@ -42,6 +42,11 @@ python3 pipelines/07_harvest_plant_targetome.py
 
 # 10. Apply v1.1 scientific purification (remove non-core species, cofactors/ions, surrogate assays, duplicates, fragments)
 python3 pipelines/10_clean_to_v1_1.py
+
+# 11. Apply v1.2 publication-grade curation (controlled ontology, CAS/PMID backfill, landmark elicitor expansion)
+python3 pipelines/11a_fetch_v1_2_enrichment.py
+python3 pipelines/11_curate_v1_2.py
+python3 pipelines/03_expand_crop_orthologs.py --skip-orthologs
 
 # 8. Enrich annotations and export self-contained data/release_v1/ package with SHA-256 manifest
 python3 pipelines/08_enrich_annotations_and_release.py --export-only
