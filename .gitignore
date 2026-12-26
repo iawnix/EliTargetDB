@@ -15,6 +15,9 @@ data/structures/ligands/
 
 # Large regenerable SQLite DB & Layer 0 proteome dumps (rebuild via pipelines/07, 08, 10)
 data/processed/elitargetdb.sqlite
+data/processed/elitargetdb.sqlite-wal
+data/processed/elitargetdb.sqlite-shm
+data/processed/submissions.sqlite
 data/processed/candidate_targets_*.tsv
 data/processed/candidate_targets_*.tsv.gz
 data/processed/candidate_targets_*.fasta
