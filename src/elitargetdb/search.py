@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import os
 import re
 import sqlite3
+import threading
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from typing import Any
@@ -55,11 +57,20 @@ def _align_metrics(query: str, target: str) -> tuple[float, float, int]:
     return round(identity, 4), round(q_cov, 4), matched
 
 
+def _ro_uri(db_path: str) -> str:
+    imm = os.environ.get("ELITARGETDB_IMMUTABLE", "0").strip().lower() in ("1", "true", "yes")
+    return f"file:{db_path}?mode=ro&immutable=1" if imm else f"file:{db_path}?mode=ro"
+
+
 class SequenceSearchEngine:
-    """In-memory 4-mer inverted index over Layer 1, Layer 2, and Layer 0 sequences."""
+    """Thread-safe in-memory 4-mer/5-mer inverted index over Layer 1, Layer 2, and Layer 0 sequences."""
+
+    MAX_QUERY_AA = 3000
+    MAX_TARGET_ALIGN_AA = 3500
 
     def __init__(self, db_path: str) -> None:
         self.db_path = db_path
+        self._lock = threading.Lock()
         self._loaded: set[str] = set()
         self._records: dict[str, list[dict[str, Any]]] = {}
         self._index: dict[str, dict[str, list[int]]] = {}
@@ -90,121 +101,125 @@ class SequenceSearchEngine:
     def _load_scope(self, scope: str) -> None:
         if scope in self._loaded:
             return
-        conn = sqlite3.connect(f"file:{self.db_path}?mode=ro", uri=True)
-        conn.row_factory = sqlite3.Row
-        self._ensure_l1_elicitors(conn)
+        with self._lock:
+            if scope in self._loaded:
+                return
+            conn = sqlite3.connect(_ro_uri(self.db_path), uri=True, timeout=5.0)
+            conn.row_factory = sqlite3.Row
+            self._ensure_l1_elicitors(conn)
 
-        recs: list[dict[str, Any]] = []
-        inv: dict[str, list[int]] = defaultdict(list)
+            recs: list[dict[str, Any]] = []
+            inv: dict[str, list[int]] = defaultdict(list)
 
-        if scope == "layer1":
-            rows = conn.execute(
-                """
-                SELECT target_id, gene_symbol, protein_name, species_name, uniprot_id,
-                       target_class, immune_pathway, pdb_id, alphafold_id, sequence
-                FROM targets WHERE sequence IS NOT NULL AND sequence != ''
-                """
-            ).fetchall()
-            for r in rows:
-                seq = r["sequence"].upper()
-                idx = len(recs)
-                recs.append(
-                    {
-                        "layer": "Layer 1",
-                        "record_id": r["target_id"],
-                        "uniprot_id": r["uniprot_id"],
-                        "gene_symbol": r["gene_symbol"],
-                        "protein_name": r["protein_name"],
-                        "species_name": r["species_name"],
-                        "pathway_or_family": r["immune_pathway"],
-                        "seq_length": len(seq),
-                        "sequence": seq,
-                        "known_elicitors": self._l1_elicitors.get(r["target_id"], [])[:8],
-                    }
+            if scope == "layer1":
+                rows = conn.execute(
+                    """
+                    SELECT target_id, gene_symbol, protein_name, species_name, uniprot_id,
+                           target_class, immune_pathway, pdb_id, alphafold_id, sequence
+                    FROM targets WHERE sequence IS NOT NULL AND sequence != ''
+                    """
+                ).fetchall()
+                for r in rows:
+                    seq = r["sequence"].upper()
+                    idx = len(recs)
+                    recs.append(
+                        {
+                            "layer": "Layer 1",
+                            "record_id": r["target_id"],
+                            "uniprot_id": r["uniprot_id"],
+                            "gene_symbol": r["gene_symbol"],
+                            "protein_name": r["protein_name"],
+                            "species_name": r["species_name"],
+                            "pathway_or_family": r["immune_pathway"],
+                            "seq_length": len(seq),
+                            "sequence": seq,
+                            "known_elicitors": self._l1_elicitors.get(r["target_id"], [])[:8],
+                        }
+                    )
+                    for km in _kmers(seq, 4):
+                        inv[km].append(idx)
+
+            elif scope == "layer2":
+                rows = conn.execute(
+                    """
+                    SELECT o.ortholog_id, o.source_target_id, t.gene_symbol AS src_gene,
+                           o.species_name, o.gene_id, o.transfer_confidence, o.global_seq_identity,
+                           o.sequence, t.immune_pathway
+                    FROM orthologs o
+                    JOIN targets t ON o.source_target_id = t.target_id
+                    WHERE o.transfer_confidence IN ('High', 'Medium')
+                      AND o.sequence IS NOT NULL AND o.sequence != ''
+                    """
+                ).fetchall()
+                for r in rows:
+                    seq = r["sequence"].upper()
+                    idx = len(recs)
+                    recs.append(
+                        {
+                            "layer": "Layer 2",
+                            "record_id": r["ortholog_id"],
+                            "source_target_id": r["source_target_id"],
+                            "uniprot_id": r["gene_id"],
+                            "gene_symbol": f"{r['src_gene']} ortholog ({r['gene_id']})",
+                            "protein_name": f"{r['src_gene']} conserved crop ortholog ({r['transfer_confidence']})",
+                            "species_name": r["species_name"],
+                            "pathway_or_family": r["immune_pathway"],
+                            "seq_length": len(seq),
+                            "sequence": seq,
+                            "known_elicitors": self._l1_elicitors.get(r["source_target_id"], [])[:6],
+                        }
+                    )
+                    for km in _kmers(seq, 4):
+                        inv[km].append(idx)
+
+            elif scope in ("layer0_priority", "layer0_all"):
+                where = (
+                    "WHERE elicitor_target_priority IN ('Priority_1_HighPotential','Priority_2_Druggable_Immune')"
+                    if scope == "layer0_priority"
+                    else ""
                 )
-                for km in _kmers(seq, 4):
-                    inv[km].append(idx)
+                rows = conn.execute(
+                    f"""
+                    SELECT uniprot_id, gene_symbol, protein_name, species_name, druggable_family,
+                           elicitor_target_priority, priority_score, is_negative_regulator_brake, sequence
+                    FROM candidate_targets {where}
+                    """
+                ).fetchall()
+                for r in rows:
+                    seq = r["sequence"].upper()
+                    idx = len(recs)
+                    recs.append(
+                        {
+                            "layer": "Layer 0",
+                            "record_id": r["uniprot_id"],
+                            "uniprot_id": r["uniprot_id"],
+                            "gene_symbol": r["gene_symbol"] or r["uniprot_id"],
+                            "protein_name": r["protein_name"],
+                            "species_name": r["species_name"],
+                            "pathway_or_family": r["druggable_family"],
+                            "priority_tier": r["elicitor_target_priority"],
+                            "priority_score": r["priority_score"],
+                            "is_brake": bool(r["is_negative_regulator_brake"]),
+                            "seq_length": len(seq),
+                            "sequence": seq,
+                            "known_elicitors": [],
+                        }
+                    )
+                    k = 5 if scope == "layer0_all" else 4
+                    for km in _kmers(seq, k):
+                        inv[km].append(idx)
 
-        elif scope == "layer2":
-            rows = conn.execute(
-                """
-                SELECT o.ortholog_id, o.source_target_id, t.gene_symbol AS src_gene,
-                       o.species_name, o.gene_id, o.transfer_confidence, o.global_seq_identity,
-                       o.sequence, t.immune_pathway
-                FROM orthologs o
-                JOIN targets t ON o.source_target_id = t.target_id
-                WHERE o.transfer_confidence IN ('High', 'Medium')
-                  AND o.sequence IS NOT NULL AND o.sequence != ''
-                """
-            ).fetchall()
-            for r in rows:
-                seq = r["sequence"].upper()
-                idx = len(recs)
-                recs.append(
-                    {
-                        "layer": "Layer 2",
-                        "record_id": r["ortholog_id"],
-                        "source_target_id": r["source_target_id"],
-                        "uniprot_id": r["gene_id"],
-                        "gene_symbol": f"{r['src_gene']} ortholog ({r['gene_id']})",
-                        "protein_name": f"{r['src_gene']} conserved crop ortholog ({r['transfer_confidence']})",
-                        "species_name": r["species_name"],
-                        "pathway_or_family": r["immune_pathway"],
-                        "seq_length": len(seq),
-                        "sequence": seq,
-                        "known_elicitors": self._l1_elicitors.get(r["source_target_id"], [])[:6],
-                    }
-                )
-                for km in _kmers(seq, 4):
-                    inv[km].append(idx)
-
-        elif scope in ("layer0_priority", "layer0_all"):
-            where = (
-                "WHERE elicitor_target_priority IN ('Priority_1_HighPotential','Priority_2_Druggable_Immune')"
-                if scope == "layer0_priority"
-                else ""
-            )
-            rows = conn.execute(
-                f"""
-                SELECT uniprot_id, gene_symbol, protein_name, species_name, druggable_family,
-                       elicitor_target_priority, priority_score, is_negative_regulator_brake, sequence
-                FROM candidate_targets {where}
-                """
-            ).fetchall()
-            for r in rows:
-                seq = r["sequence"].upper()
-                idx = len(recs)
-                recs.append(
-                    {
-                        "layer": "Layer 0",
-                        "record_id": r["uniprot_id"],
-                        "uniprot_id": r["uniprot_id"],
-                        "gene_symbol": r["gene_symbol"] or r["uniprot_id"],
-                        "protein_name": r["protein_name"],
-                        "species_name": r["species_name"],
-                        "pathway_or_family": r["druggable_family"],
-                        "priority_tier": r["elicitor_target_priority"],
-                        "priority_score": r["priority_score"],
-                        "is_brake": bool(r["is_negative_regulator_brake"]),
-                        "seq_length": len(seq),
-                        "sequence": seq,
-                        "known_elicitors": [],
-                    }
-                )
-                # Use 5-mers for large Layer 0 pools for ultra-fast memory-lean lookup
-                k = 5 if scope == "layer0_all" else 4
-                for km in _kmers(seq, k):
-                    inv[km].append(idx)
-
-        conn.close()
-        self._records[scope] = recs
-        self._index[scope] = dict(inv)
-        self._loaded.add(scope)
+            conn.close()
+            self._records[scope] = recs
+            self._index[scope] = dict(inv)
+            self._loaded.add(scope)
 
     def search(self, query_raw: str, scope: str = "layer1", top_k: int = 20, min_identity: float = 0.25) -> dict[str, Any]:
         query = parse_fasta_sequence(query_raw)
         if len(query) < 12:
             raise ValueError("Query sequence must contain at least 12 valid standard amino acids.")
+        if len(query) > self.MAX_QUERY_AA:
+            raise ValueError(f"Query sequence exceeds maximum allowed length of {self.MAX_QUERY_AA} amino acids.")
 
         valid_scopes = {"layer1", "layer2", "layer0_priority", "layer0_all"}
         if scope not in valid_scopes:
@@ -220,22 +235,21 @@ class SequenceSearchEngine:
         for km in q_kmers:
             postings = inv.get(km)
             if postings:
-                # Skip ultra-frequent low-complexity k-mers in 51k pool
                 if scope == "layer0_all" and len(postings) > 800:
                     continue
                 for idx in postings:
                     votes[idx] += 1
 
-        # Evaluate top prefiltered candidates with exact alignment metrics
-        cand_indices = [idx for idx, _ in votes.most_common(max(40, top_k * 3))]
-        # For small Layer 1 (112 proteins), if k-mer hits are sparse, scan all for sensitivity
+        # Cap candidates evaluated with exact alignment to keep latency bounded under load
+        cand_indices = [idx for idx, _ in votes.most_common(min(50, max(30, top_k * 2)))]
         if scope == "layer1" and len(cand_indices) < 20:
             cand_indices = list(range(len(recs)))
 
         hits: list[dict[str, Any]] = []
         for idx in cand_indices:
             rec = recs[idx]
-            ident, q_cov, matched = _align_metrics(query, rec["sequence"])
+            target_seq = rec["sequence"][: self.MAX_TARGET_ALIGN_AA]
+            ident, q_cov, matched = _align_metrics(query, target_seq)
             if ident < min_identity:
                 continue
             kmer_jaccard = round(votes.get(idx, 0) / max(1, len(q_kmers)), 4)
@@ -307,78 +321,84 @@ def _smiles_feature_set(smi: str) -> set[str]:
 
 
 class ChemicalSearchEngine:
-    """SMILES similarity search over all Layer 1 small-molecule elicitors."""
+    """Thread-safe SMILES similarity search over all Layer 1 small-molecule elicitors."""
 
     def __init__(self, db_path: str) -> None:
         self.db_path = db_path
+        self._lock = threading.Lock()
         self._loaded = False
         self._elicitors: list[dict[str, Any]] = []
 
     def _load(self) -> None:
         if self._loaded:
             return
-        conn = sqlite3.connect(f"file:{self.db_path}?mode=ro", uri=True)
-        conn.row_factory = sqlite3.Row
+        with self._lock:
+            if self._loaded:
+                return
+            conn = sqlite3.connect(_ro_uri(self.db_path), uri=True, timeout=5.0)
+            conn.row_factory = sqlite3.Row
 
-        targets_by_eid: dict[str, list[dict[str, Any]]] = defaultdict(list)
-        for r in conn.execute(
-            """
-            SELECT DISTINCT i.elicitor_id, t.target_id, t.gene_symbol, t.species_name,
-                            t.immune_pathway, i.activity_label, i.confidence_tier, i.p_activity
-            FROM interactions i
-            JOIN targets t ON i.target_id = t.target_id
-            ORDER BY i.activity_label DESC, i.p_activity DESC
-            """
-        ):
-            targets_by_eid[r["elicitor_id"]].append(
-                {
-                    "target_id": r["target_id"],
-                    "gene_symbol": r["gene_symbol"],
-                    "species_name": r["species_name"],
-                    "immune_pathway": r["immune_pathway"],
-                    "activity_label": r["activity_label"],
-                    "confidence_tier": r["confidence_tier"],
-                    "p_activity": r["p_activity"],
+            targets_by_eid: dict[str, list[dict[str, Any]]] = defaultdict(list)
+            for r in conn.execute(
+                """
+                SELECT DISTINCT i.elicitor_id, t.target_id, t.gene_symbol, t.species_name,
+                                t.immune_pathway, i.activity_label, i.confidence_tier, i.p_activity
+                FROM interactions i
+                JOIN targets t ON i.target_id = t.target_id
+                ORDER BY i.activity_label DESC, i.p_activity DESC
+                """
+            ):
+                targets_by_eid[r["elicitor_id"]].append(
+                    {
+                        "target_id": r["target_id"],
+                        "gene_symbol": r["gene_symbol"],
+                        "species_name": r["species_name"],
+                        "immune_pathway": r["immune_pathway"],
+                        "activity_label": r["activity_label"],
+                        "confidence_tier": r["confidence_tier"],
+                        "p_activity": r["p_activity"],
+                    }
+                )
+
+            loaded_list: list[dict[str, Any]] = []
+            for r in conn.execute(
+                """
+                SELECT elicitor_id, name, active_smiles,
+                       COALESCE(canonical_smiles, active_smiles) AS smi,
+                       inchikey, cas_number, frac_group, chemical_class, source_type,
+                       commercial_status, is_prodrug, molecular_weight, pubchem_cid
+                FROM elicitors WHERE COALESCE(canonical_smiles, active_smiles) IS NOT NULL
+                ORDER BY elicitor_id
+                """
+            ):
+                smi = r["smi"]
+                act_smi = r["active_smiles"] or smi
+                rec: dict[str, Any] = {
+                    "elicitor_id": r["elicitor_id"],
+                    "name": r["name"],
+                    "smiles": smi,
+                    "_active_smiles": act_smi,
+                    "inchikey": r["inchikey"],
+                    "cas_number": r["cas_number"],
+                    "frac_group": r["frac_group"],
+                    "chemical_class": r["chemical_class"],
+                    "commercial_status": r["commercial_status"],
+                    "is_prodrug": bool(r["is_prodrug"]),
+                    "molecular_weight": r["molecular_weight"],
+                    "pubchem_cid": r["pubchem_cid"],
+                    "known_targets": targets_by_eid.get(r["elicitor_id"], []),
                 }
-            )
+                if HAS_RDKIT:
+                    mol = Chem.MolFromSmiles(smi)
+                    rec["_mol"] = mol
+                    rec["_fp"] = AllChem.GetMorganFingerprintAsBitVect(mol, 2, nBits=2048) if mol else None
+                else:
+                    rec["_feats"] = _smiles_feature_set(smi) | _smiles_feature_set(act_smi)
+                loaded_list.append(rec)
 
-        for r in conn.execute(
-            """
-            SELECT elicitor_id, name, active_smiles,
-                   COALESCE(canonical_smiles, active_smiles) AS smi,
-                   inchikey, cas_number, frac_group, chemical_class, source_type,
-                   commercial_status, is_prodrug, molecular_weight, pubchem_cid
-            FROM elicitors WHERE COALESCE(canonical_smiles, active_smiles) IS NOT NULL
-            ORDER BY elicitor_id
-            """
-        ):
-            smi = r["smi"]
-            act_smi = r["active_smiles"] or smi
-            rec: dict[str, Any] = {
-                "elicitor_id": r["elicitor_id"],
-                "name": r["name"],
-                "smiles": smi,
-                "_active_smiles": act_smi,
-                "inchikey": r["inchikey"],
-                "cas_number": r["cas_number"],
-                "frac_group": r["frac_group"],
-                "chemical_class": r["chemical_class"],
-                "commercial_status": r["commercial_status"],
-                "is_prodrug": bool(r["is_prodrug"]),
-                "molecular_weight": r["molecular_weight"],
-                "pubchem_cid": r["pubchem_cid"],
-                "known_targets": targets_by_eid.get(r["elicitor_id"], []),
-            }
-            if HAS_RDKIT:
-                mol = Chem.MolFromSmiles(smi)
-                rec["_mol"] = mol
-                rec["_fp"] = AllChem.GetMorganFingerprintAsBitVect(mol, 2, nBits=2048) if mol else None
-            else:
-                rec["_feats"] = _smiles_feature_set(smi) | _smiles_feature_set(act_smi)
-            self._elicitors.append(rec)
-
-        conn.close()
-        self._loaded = True
+            conn.close()
+            self._elicitors = loaded_list
+            self._loaded = True
 
     def search(self, query_smiles: str, top_k: int = 20, min_similarity: float = 0.20) -> dict[str, Any]:
         q = (query_smiles or "").strip()

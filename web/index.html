@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>EliTargetDB v2.0 — 植物免疫诱抗小分子靶标数据库</title>
   <link rel="stylesheet" href="assets/styles.css" />
-  <script defer src="https://3Dmol.org/build/3Dmol-min.js"></script>
+  <script defer src="assets/vendor/3Dmol-min.js"></script>
 </head>
 <body>
   <!-- Sticky Navigation Header -->
@@ -587,6 +587,7 @@ docker compose up -d --build
           <h3>社区新文献 / 靶标投稿（Submit New Elicitor–Target Evidence）</h3>
           <p class="muted" style="margin-bottom:14px;">欢迎植物免疫与农药化学研究者提交新发表的直接靶标证据。提交将存入独立审核库，经策展人核验 PMID/原文后纳入下一版本。</p>
           <form id="submission-form" class="sub-form">
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
             <div class="form-row">
               <label>您的姓名 *<input type="text" name="submitter_name" required placeholder="如：Zhang Wei" /></label>
               <label>联系邮箱 *<input type="email" name="submitter_email" required placeholder="name@institution.edu" /></label>

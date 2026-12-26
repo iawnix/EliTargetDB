@@ -32,6 +32,12 @@ function fmtNum(n) {
   return typeof n === "number" ? n.toLocaleString("en-US") : "-";
 }
 
+function safeUrl(u) {
+  if (!u) return "";
+  const s = String(u).trim();
+  return /^https?:\/\//i.test(s) || s.startsWith("/") ? s : "";
+}
+
 function showToast(msg) {
   const el = $("#toast");
   el.textContent = msg;
@@ -490,7 +496,7 @@ function openInteractionDrawer(iid) {
       </div>
       ${it.mut_note ? `<div class="cell-sub" style="margin-top:8px;"><strong>位点突变验证：</strong>${esc(it.mut_note)}</div>` : ""}
       <div class="link-row">
-        ${it.url ? `<a class="btn btn-secondary btn-sm" href="${esc(it.url)}" target="_blank" rel="noopener">打开原始出处 ↗</a>` : ""}
+        ${safeUrl(it.url) ? `<a class="btn btn-secondary btn-sm" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">打开原始出处 ↗</a>` : ""}
         ${it.pmid ? `<a class="btn btn-ghost btn-sm" href="https://pubmed.ncbi.nlm.nih.gov/${esc(it.pmid)}/" target="_blank" rel="noopener">PubMed ${esc(it.pmid)} ↗</a>` : ""}
         ${it.doi ? `<a class="btn btn-ghost btn-sm" href="https://doi.org/${esc(it.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}
       </div>
@@ -850,6 +856,7 @@ function openDrawer() {
 }
 
 function closeDrawer() {
+  if (portalV2) portalV2.destroy3DViewer();
   $("#drawer-backdrop").classList.add("hidden");
   $("#detail-drawer").classList.add("hidden");
 }
@@ -886,19 +893,25 @@ async function init() {
     downloadBlob("elitargetdb_layer1_filtered.tsv", lines.join("\n") + "\n", "text/tab-separated-values;charset=utf-8");
   });
 
-  // Wire Targetome filters & FASTA export (API FTS5 when live, static P1 fallback)
-  const triggerTargetomeFilter = () => {
-    if (portalV2 && portalV2.v2.apiLive) {
-      portalV2.loadTargetomeFromApi(1);
-    } else {
-      applyP1Filters();
-    }
+  // Wire Targetome filters & FASTA export (debounced API FTS5 when live, static P1 fallback)
+  let tomeTimer = null;
+  const triggerTargetomeFilter = (immediate = false) => {
+    clearTimeout(tomeTimer);
+    const run = () => {
+      if (portalV2 && portalV2.v2.apiLive) {
+        portalV2.loadTargetomeFromApi(1);
+      } else {
+        applyP1Filters();
+      }
+    };
+    if (immediate) run();
+    else tomeTimer = setTimeout(run, 250);
   };
-  ["#p1-search", "#p1-priority", "#p1-family", "#p1-species", "#p1-only-brake", "#p1-only-novel", "#p1-only-pdb"].forEach((s) => {
+  if ($("#p1-search")) $("#p1-search").addEventListener("input", () => triggerTargetomeFilter(false));
+  ["#p1-priority", "#p1-family", "#p1-species", "#p1-only-brake", "#p1-only-novel", "#p1-only-pdb"].forEach((s) => {
     const el = $(s);
     if (!el) return;
-    el.addEventListener("input", triggerTargetomeFilter);
-    el.addEventListener("change", triggerTargetomeFilter);
+    el.addEventListener("change", () => triggerTargetomeFilter(true));
   });
   $("#btn-export-p1-fasta").addEventListener("click", () => {
     if (portalV2 && portalV2.v2.apiLive && portalV2.v2.tomeLastItems.length) {

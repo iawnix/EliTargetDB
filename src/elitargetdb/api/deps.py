@@ -20,20 +20,30 @@ RELEASE_DIR = ROOT / "data" / "release_v1"
 STRUCTURES_DIR = ROOT / "data" / "structures"
 WEB_DIR = ROOT / "web"
 
-FTS_TOKEN_RE = re.compile(r"[A-Za-z0-9_.\-]+")
+FTS_TOKEN_RE = re.compile(r"[A-Za-z0-9_.]+")
 
 
 def make_fts_query(raw: str) -> str:
-    """Safely convert free-text user input into an FTS5 prefix MATCH expression."""
+    """Safely convert free-text user input into an FTS5 prefix MATCH expression.
+
+    Splits hyphens (e.g. 'WRKY-1', '69-72-7') to match SQLite unicode61 tokenization.
+    """
     tokens = [t for t in FTS_TOKEN_RE.findall((raw or "").strip()) if t]
     if not tokens:
         return ""
     return " AND ".join(f'"{t.replace(chr(34), "")}"*' for t in tokens[:10])
 
 
+def get_ro_sqlite_uri(db_path: Path = DB_PATH) -> str:
+    """Build SQLite read-only URI; enables immutable=1 inside read-only containers."""
+    immutable = os.environ.get("ELITARGETDB_IMMUTABLE", "0").strip().lower() in ("1", "true", "yes")
+    suffix = "&immutable=1" if immutable else ""
+    return f"file:{db_path}?mode=ro{suffix}"
+
+
 def get_ro_conn() -> Iterator[sqlite3.Connection]:
     """Yield a read-only SQLite connection to the main EliTargetDB database."""
-    conn = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True, check_same_thread=False)
+    conn = sqlite3.connect(get_ro_sqlite_uri(DB_PATH), uri=True, check_same_thread=False, timeout=5.0)
     conn.row_factory = sqlite3.Row
     try:
         yield conn
@@ -43,7 +53,9 @@ def get_ro_conn() -> Iterator[sqlite3.Connection]:
 
 def ensure_submissions_table(path: Path = SUBMISSIONS_DB_PATH) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(str(path))
+    conn = sqlite3.connect(str(path), timeout=10.0)
+    conn.execute("PRAGMA journal_mode = WAL;")
+    conn.execute("PRAGMA busy_timeout = 5000;")
     conn.execute(
         """
         CREATE TABLE IF NOT EXISTS submissions (

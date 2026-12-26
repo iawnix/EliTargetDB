@@ -18,6 +18,21 @@ function fmtNum(n) {
   return typeof n === "number" ? n.toLocaleString("en-US") : "-";
 }
 
+function safeUrl(u) {
+  if (!u) return "";
+  const s = String(u).trim();
+  if (/^https?:\/\//i.test(s) || s.startsWith("/")) return s;
+  return "";
+}
+
+function debounce(fn, ms = 250) {
+  let t = null;
+  return (...args) => {
+    clearTimeout(t);
+    t = setTimeout(() => fn(...args), ms);
+  };
+}
+
 function parseResidueNumbers(residues) {
   if (!Array.isArray(residues)) return [];
   const nums = [];
@@ -40,16 +55,40 @@ export function createPortalV2(ctx) {
     tomeLastItems: [],
     current3dViewer: null,
     surfaceOn: false,
+    controllers: {},
   };
 
-  async function apiGet(path, params = {}) {
+  function destroy3DViewer() {
+    if (v2.current3dViewer) {
+      try {
+        v2.current3dViewer.clear();
+        const canvas = $("#target-3dmol-canvas canvas");
+        if (canvas) {
+          const gl = canvas.getContext("webgl") || canvas.getContext("webgl2");
+          if (gl) gl.getExtension("WEBGL_lose_context")?.loseContext();
+        }
+      } catch {
+        // Ignore teardown errors
+      }
+      v2.current3dViewer = null;
+      v2.surfaceOn = false;
+    }
+  }
+
+  async function apiGet(path, params = {}, abortKey = null) {
     const u = new URL(path, window.location.origin);
     Object.entries(params).forEach(([k, v]) => {
       if (v !== undefined && v !== null && v !== "" && v !== false) {
         u.searchParams.set(k, String(v));
       }
     });
-    const res = await fetch(u.toString());
+    let signal = undefined;
+    if (abortKey) {
+      if (v2.controllers[abortKey]) v2.controllers[abortKey].abort();
+      v2.controllers[abortKey] = new AbortController();
+      signal = v2.controllers[abortKey].signal;
+    }
+    const res = await fetch(u.toString(), { signal });
     if (!res.ok) {
       const txt = await res.text();
       throw new Error(`HTTP ${res.status}: ${txt}`);
@@ -90,6 +129,7 @@ export function createPortalV2(ctx) {
   // 3Dmol.js Interactive Receptor + Ligand + 5Å Pocket Viewer
   // =========================================================================
   async function mount3DViewer(containerId, target) {
+    destroy3DViewer();
     const el = document.getElementById(containerId);
     if (!el) return;
     if (typeof window.$3Dmol === "undefined") {
@@ -494,22 +534,28 @@ export function createPortalV2(ctx) {
     const hasPocket = $("#ent-t-pocket")?.checked || false;
 
     let total = 0, pages = 1, items = [];
-    if (v2.apiLive) {
-      const res = await apiGet("/api/v1/targets", { q, pathway, has_pocket: hasPocket || undefined, page, page_size: 20 });
-      total = res.total; pages = res.total_pages; items = res.items;
-    } else if (state.l1) {
-      let all = Object.values(state.l1.targets).map((t) => ({
-        target_id: t.id, gene_symbol: t.gene, protein_name: t.name, species_name: t.species,
-        uniprot_id: t.uniprot, target_class: t.tclass, immune_pathway: t.pathway,
-        pdb_id: t.pdb, alphafold_id: t.af, pocket_source: t.pocket_src, has_pocket: t.has_pocket,
-        interaction_count: state.l1.interactions.filter((x) => x.tid === t.id).length,
-        ortholog_count: 0,
-      }));
-      if (pathway) all = all.filter((x) => x.immune_pathway === pathway);
-      if (hasPocket) all = all.filter((x) => x.has_pocket);
-      if (q) all = all.filter((x) => `${x.target_id} ${x.gene_symbol} ${x.protein_name} ${x.species_name} ${x.uniprot_id}`.toLowerCase().includes(q.toLowerCase()));
-      total = all.length; pages = Math.max(1, Math.ceil(total / 20));
-      items = all.slice((page - 1) * 20, page * 20);
+    try {
+      if (v2.apiLive) {
+        const res = await apiGet("/api/v1/targets", { q, pathway, has_pocket: hasPocket || undefined, page, page_size: 20 }, "ent-targets");
+        total = res.total; pages = res.total_pages; items = res.items;
+      } else if (state.l1) {
+        let all = Object.values(state.l1.targets).map((t) => ({
+          target_id: t.id, gene_symbol: t.gene, protein_name: t.name, species_name: t.species,
+          uniprot_id: t.uniprot, target_class: t.tclass, immune_pathway: t.pathway,
+          pdb_id: t.pdb, alphafold_id: t.af, pocket_source: t.pocket_src, has_pocket: t.has_pocket,
+          interaction_count: state.l1.interactions.filter((x) => x.tid === t.id).length,
+          ortholog_count: 0,
+        }));
+        if (pathway) all = all.filter((x) => x.immune_pathway === pathway);
+        if (hasPocket) all = all.filter((x) => x.has_pocket);
+        if (q) all = all.filter((x) => `${x.target_id} ${x.gene_symbol} ${x.protein_name} ${x.species_name} ${x.uniprot_id}`.toLowerCase().includes(q.toLowerCase()));
+        total = all.length; pages = Math.max(1, Math.ceil(total / 20));
+        items = all.slice((page - 1) * 20, page * 20);
+      }
+    } catch (err) {
+      if (err.name === "AbortError") return;
+      showToast(`靶标列表加载失败：${err.message}`);
+      return;
     }
 
     $("#ent-t-info").textContent = `共 ${fmtNum(total)} 个验证靶标（第 ${page} / ${pages} 页）`;
@@ -545,22 +591,28 @@ export function createPortalV2(ctx) {
     const onlyCas = $("#ent-e-cas")?.checked || false;
 
     let total = 0, pages = 1, items = [];
-    if (v2.apiLive) {
-      const res = await apiGet("/api/v1/elicitors", { q, frac_group: frac, only_prodrug: prodrug, only_cas: onlyCas, page, page_size: 20 });
-      total = res.total; pages = res.total_pages; items = res.items;
-    } else if (state.l1) {
-      let all = Object.values(state.l1.elicitors).map((e) => ({
-        elicitor_id: e.id, name: e.name, chemical_class: e.cclass, frac_group: e.frac,
-        cas_number: e.cas, molecular_formula: e.formula, molecular_weight: e.mw,
-        source_type: e.src_type, commercial_status: e.comm, is_prodrug: e.prodrug,
-        interaction_count: state.l1.interactions.filter((x) => x.eid === e.id).length,
-      }));
-      if (frac) all = all.filter((x) => x.frac_group === frac);
-      if (prodrug) all = all.filter((x) => x.is_prodrug);
-      if (onlyCas) all = all.filter((x) => x.cas_number);
-      if (q) all = all.filter((x) => `${x.elicitor_id} ${x.name} ${x.cas_number || ""} ${x.chemical_class}`.toLowerCase().includes(q.toLowerCase()));
-      total = all.length; pages = Math.max(1, Math.ceil(total / 20));
-      items = all.slice((page - 1) * 20, page * 20);
+    try {
+      if (v2.apiLive) {
+        const res = await apiGet("/api/v1/elicitors", { q, frac_group: frac, only_prodrug: prodrug, only_cas: onlyCas, page, page_size: 20 }, "ent-elicitors");
+        total = res.total; pages = res.total_pages; items = res.items;
+      } else if (state.l1) {
+        let all = Object.values(state.l1.elicitors).map((e) => ({
+          elicitor_id: e.id, name: e.name, chemical_class: e.cclass, frac_group: e.frac,
+          cas_number: e.cas, molecular_formula: e.formula, molecular_weight: e.mw,
+          source_type: e.src_type, commercial_status: e.comm, is_prodrug: e.prodrug,
+          interaction_count: state.l1.interactions.filter((x) => x.eid === e.id).length,
+        }));
+        if (frac) all = all.filter((x) => x.frac_group === frac);
+        if (prodrug) all = all.filter((x) => x.is_prodrug);
+        if (onlyCas) all = all.filter((x) => x.cas_number);
+        if (q) all = all.filter((x) => `${x.elicitor_id} ${x.name} ${x.cas_number || ""} ${x.chemical_class}`.toLowerCase().includes(q.toLowerCase()));
+        total = all.length; pages = Math.max(1, Math.ceil(total / 20));
+        items = all.slice((page - 1) * 20, page * 20);
+      }
+    } catch (err) {
+      if (err.name === "AbortError") return;
+      showToast(`诱抗剂列表加载失败：${err.message}`);
+      return;
     }
 
     $("#ent-e-info").textContent = `共 ${fmtNum(total)} 个小分子诱抗剂/配体（第 ${page} / ${pages} 页）`;
@@ -599,11 +651,18 @@ export function createPortalV2(ctx) {
     const onlyNovel = $("#p1-only-novel")?.checked || false;
     const onlyPdb = $("#p1-only-pdb")?.checked || false;
 
-    const res = await apiGet("/api/v1/targetome", {
-      q, priority, family, species,
-      only_brake: onlyBrake, only_novel: onlyNovel, only_pdb: onlyPdb,
-      page, page_size: 25,
-    });
+    let res = null;
+    try {
+      res = await apiGet("/api/v1/targetome", {
+        q, priority, family, species,
+        only_brake: onlyBrake, only_novel: onlyNovel, only_pdb: onlyPdb,
+        page, page_size: 25,
+      }, "targetome");
+    } catch (err) {
+      if (err.name === "AbortError") return true;
+      showToast(`靶标池检索失败：${err.message}`);
+      return true;
+    }
     v2.tomeLastItems = res.items;
 
     $("#p1-result-info").textContent = `FTS5 实时匹配 ${fmtNum(res.total)} 条全植物候选靶标（第 ${res.page} / ${res.total_pages} 页）`;
@@ -634,7 +693,14 @@ export function createPortalV2(ctx) {
 
     $$("#p1-tbody tr").forEach((tr) => {
       tr.onclick = async () => {
-        const d = await apiGet(`/api/v1/targetome/${encodeURIComponent(tr.dataset.acc)}`);
+        let d = null;
+        try {
+          d = await apiGet(`/api/v1/targetome/${encodeURIComponent(tr.dataset.acc)}`);
+        } catch (err) {
+          showToast(`详情加载失败：${err.message}`);
+          return;
+        }
+        destroy3DViewer();
         $("#drawer-eyebrow").textContent = `Layer 0 候选靶标 · ${d.uniprot_id} · ${d.elicitor_target_priority}`;
         $("#drawer-title").textContent = `${d.gene_symbol || d.uniprot_id} — ${d.protein_name}`;
         $("#drawer-body").innerHTML = `
@@ -650,8 +716,8 @@ export function createPortalV2(ctx) {
             ${d.go_biological_process ? `<div class="cell-sub" style="margin-top:6px;"><strong>GO BP：</strong>${esc(d.go_biological_process)}</div>` : ""}
             <div class="seq-box" style="margin-top:10px;">&gt;${esc(d.uniprot_id)}|${esc(d.gene_symbol || "")}|${esc(d.species_name)}<br/>${esc(d.sequence)}</div>
             <div class="link-row">
-              <a class="btn btn-ghost btn-sm" href="${esc(d.uniprot_url)}" target="_blank" rel="noopener">UniProt ↗</a>
-              <a class="btn btn-ghost btn-sm" href="${esc(d.alphafold_url)}" target="_blank" rel="noopener">AlphaFold DB ↗</a>
+              ${safeUrl(d.uniprot_url) ? `<a class="btn btn-ghost btn-sm" href="${esc(safeUrl(d.uniprot_url))}" target="_blank" rel="noopener">UniProt ↗</a>` : ""}
+              ${safeUrl(d.alphafold_url) ? `<a class="btn btn-ghost btn-sm" href="${esc(safeUrl(d.alphafold_url))}" target="_blank" rel="noopener">AlphaFold DB ↗</a>` : ""}
               <button class="btn btn-secondary btn-sm" id="btn-tome-copy-fa">复制 FASTA</button>
             </div>
           </div>`;
@@ -801,19 +867,15 @@ export function createPortalV2(ctx) {
       });
     });
 
-    ["#ent-t-search", "#ent-t-pathway", "#ent-t-pocket"].forEach((s) => {
-      const el = $(s);
-      if (el) {
-        el.addEventListener("input", () => loadEntityTargets(1));
-        el.addEventListener("change", () => loadEntityTargets(1));
-      }
+    const debouncedT = debounce(() => loadEntityTargets(1), 250);
+    const debouncedE = debounce(() => loadEntityElicitors(1), 250);
+    if ($("#ent-t-search")) $("#ent-t-search").addEventListener("input", debouncedT);
+    ["#ent-t-pathway", "#ent-t-pocket"].forEach((s) => {
+      if ($(s)) $(s).addEventListener("change", () => loadEntityTargets(1));
     });
-    ["#ent-e-search", "#ent-e-frac", "#ent-e-prodrug", "#ent-e-cas"].forEach((s) => {
-      const el = $(s);
-      if (el) {
-        el.addEventListener("input", () => loadEntityElicitors(1));
-        el.addEventListener("change", () => loadEntityElicitors(1));
-      }
+    if ($("#ent-e-search")) $("#ent-e-search").addEventListener("input", debouncedE);
+    ["#ent-e-frac", "#ent-e-prodrug", "#ent-e-cas"].forEach((s) => {
+      if ($(s)) $(s).addEventListener("change", () => loadEntityElicitors(1));
     });
 
     // Tools: Sequence & SMILES examples + run buttons
@@ -895,6 +957,7 @@ export function createPortalV2(ctx) {
   return {
     v2,
     detectApi,
+    destroy3DViewer,
     openTargetCard,
     openElicitorCard,
     loadEntityTargets,

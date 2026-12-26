@@ -150,11 +150,16 @@ def build_fts_indexes(db_path: Path = DB_PATH) -> dict[str, int]:
 
     conn.execute("ANALYZE;")
     conn.commit()
+    # Checkpoint and switch back to DELETE journal mode so the DB can be safely
+    # mounted read-only (:ro) inside Docker/Podman containers without -wal/-shm files.
+    conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+    conn.execute("PRAGMA journal_mode = DELETE;")
 
     counts = {
         "fts_candidate_targets": conn.execute("SELECT COUNT(*) FROM fts_candidate_targets").fetchone()[0],
         "fts_targets": conn.execute("SELECT COUNT(*) FROM fts_targets").fetchone()[0],
         "fts_elicitors": conn.execute("SELECT COUNT(*) FROM fts_elicitors").fetchone()[0],
+        "journal_mode": conn.execute("PRAGMA journal_mode").fetchone()[0],
         "elapsed_ms": int((time.perf_counter() - t0) * 1000),
     }
     conn.close()
@@ -163,7 +168,9 @@ def build_fts_indexes(db_path: Path = DB_PATH) -> dict[str, int]:
 
 def init_submissions_db(path: Path = SUBMISSIONS_DB_PATH) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(str(path))
+    conn = sqlite3.connect(str(path), timeout=10.0)
+    conn.execute("PRAGMA journal_mode = WAL;")
+    conn.execute("PRAGMA busy_timeout = 5000;")
     conn.execute(
         """
         CREATE TABLE IF NOT EXISTS submissions (

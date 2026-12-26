@@ -5,11 +5,16 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/src \
     ELITARGETDB_SQLITE=/app/data/processed/elitargetdb.sqlite \
-    ELITARGETDB_SUBMISSIONS_SQLITE=/app/data/submissions/submissions.sqlite
+    ELITARGETDB_SUBMISSIONS_SQLITE=/app/data/submissions/submissions.sqlite \
+    ELITARGETDB_IMMUTABLE=1
 
 WORKDIR /app
 
-# Install lightweight FastAPI backend dependencies (+ optional RDKit if desired)
+# Create unprivileged non-root runtime user
+RUN groupadd --gid 10001 appuser && \
+    useradd --uid 10001 --gid 10001 --shell /sbin/nologin --no-create-home appuser
+
+# Install lightweight FastAPI backend dependencies
 RUN pip install --no-cache-dir --upgrade pip && \
     pip install --no-cache-dir fastapi "uvicorn[standard]" pydantic pyyaml requests
 
@@ -22,8 +27,11 @@ COPY web /app/web
 COPY data/release_v1 /app/data/release_v1
 COPY data/structures/pockets /app/data/structures/pockets
 
-# Create mount points for read-only SQLite DB, PDB receptors & persistent submissions volume
-RUN mkdir -p /app/data/processed /app/data/submissions /app/data/structures/receptors
+# Create mount points owned by non-root user
+RUN mkdir -p /app/data/processed /app/data/submissions /app/data/structures/receptors && \
+    chown -R appuser:appuser /app
+
+USER appuser
 
 EXPOSE 8000
 

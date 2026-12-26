@@ -12,6 +12,14 @@ services:
     environment:
       - ELITARGETDB_SQLITE=/app/data/processed/elitargetdb.sqlite
       - ELITARGETDB_SUBMISSIONS_SQLITE=/app/data/submissions/submissions.sqlite
+      - ELITARGETDB_IMMUTABLE=1
+      - ELITARGETDB_SEARCH_RPM=20
+      - ELITARGETDB_SUBMISSION_RPH=5
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 1536m
     volumes:
       # Main curated SQLite DB mounted read-only (zero write-lock contention)
       - ./data/processed/elitargetdb.sqlite:/app/data/processed/elitargetdb.sqlite:ro

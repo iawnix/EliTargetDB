@@ -6,16 +6,21 @@ import csv
 import io
 import json
 import math
+import os
 import re
 import sqlite3
+import threading
+import time
+from collections import deque
 from pathlib import Path
 from typing import Any
 
-from fastapi import Depends, FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import PlainTextResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.middleware.base import BaseHTTPMiddleware
 
 from elitargetdb.api.deps import (
     DB_PATH,
@@ -37,7 +42,84 @@ from elitargetdb.api.schemas import (
     SubmissionResponse,
 )
 
-APP_VERSION = "2.0.0"
+APP_VERSION = "2.0.1"
+MAX_STORED_SUBMISSIONS = int(os.environ.get("ELITARGETDB_MAX_SUBMISSIONS", "5000"))
+
+
+class SlidingWindowRateLimiter:
+    """Thread-safe in-memory per-IP sliding-window rate limiter."""
+
+    def __init__(self, max_requests: int, window_seconds: int) -> None:
+        self.max_requests = max_requests
+        self.window_seconds = window_seconds
+        self._hits: dict[str, deque[float]] = {}
+        self._lock = threading.Lock()
+
+    def check(self, key: str) -> None:
+        now = time.monotonic()
+        cutoff = now - self.window_seconds
+        with self._lock:
+            dq = self._hits.setdefault(key, deque())
+            while dq and dq[0] < cutoff:
+                dq.popleft()
+            if len(dq) >= self.max_requests:
+                retry_after = max(1, int(self.window_seconds - (now - dq[0])))
+                raise HTTPException(
+                    status_code=429,
+                    detail=f"Rate limit exceeded ({self.max_requests} requests per {self.window_seconds}s). Retry after {retry_after}s.",
+                    headers={"Retry-After": str(retry_after)},
+                )
+            dq.append(now)
+
+    def reset(self) -> None:
+        with self._lock:
+            self._hits.clear()
+
+
+search_rate_limiter = SlidingWindowRateLimiter(
+    max_requests=int(os.environ.get("ELITARGETDB_SEARCH_RPM", "20")),
+    window_seconds=60,
+)
+submission_rate_limiter = SlidingWindowRateLimiter(
+    max_requests=int(os.environ.get("ELITARGETDB_SUBMISSION_RPH", "5")),
+    window_seconds=3600,
+)
+
+
+def _client_ip(request: Request) -> str:
+    fwd = request.headers.get("x-forwarded-for")
+    if fwd:
+        return fwd.split(",")[0].strip()
+    return request.client.host if request.client else "unknown"
+
+
+class SecurityHeadersMiddleware(BaseHTTPMiddleware):
+    """Attach standard HTTP security headers across all responses."""
+
+    async def dispatch(self, request: Request, call_next):  # type: ignore[override]
+        response = await call_next(request)
+        response.headers.setdefault("X-Content-Type-Options", "nosniff")
+        response.headers.setdefault("X-Frame-Options", "DENY")
+        response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+        response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+        if request.url.path.startswith(("/docs", "/redoc")):
+            # Swagger UI / ReDoc require inline scripts & CDN assets
+            response.headers.setdefault(
+                "Content-Security-Policy",
+                "default-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https://fastapi.tiangolo.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;",
+            )
+        else:
+            response.headers.setdefault(
+                "Content-Security-Policy",
+                "default-src 'self'; "
+                "script-src 'self' 'unsafe-eval'; "
+                "style-src 'self' 'unsafe-inline'; "
+                "img-src 'self' data: https://pubchem.ncbi.nlm.nih.gov; "
+                "connect-src 'self' https://files.rcsb.org https://alphafold.ebi.ac.uk; "
+                "frame-ancestors 'none'; base-uri 'self';",
+            )
+        return response
+
 
 app = FastAPI(
     title="EliTargetDB API",
@@ -52,10 +134,13 @@ app = FastAPI(
     redoc_url="/redoc",
 )
 
+app.add_middleware(SecurityHeadersMiddleware)
 app.add_middleware(GZipMiddleware, minimum_size=1024)
+_cors_raw = os.environ.get("ELITARGETDB_CORS_ORIGINS", "*").strip()
+_cors_origins = ["*"] if _cors_raw == "*" else [o.strip() for o in _cors_raw.split(",") if o.strip()]
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=_cors_origins,
     allow_credentials=False,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],
@@ -723,7 +808,8 @@ def get_target_pocket(target_id: str, conn: sqlite3.Connection = Depends(get_ro_
 # Interactive Search Tools (Sequence & SMILES)
 # ============================================================================
 @app.post("/api/v1/search/sequence", tags=["Search Tools"])
-def search_by_sequence(req: SequenceSearchRequest) -> dict[str, Any]:
+def search_by_sequence(req: SequenceSearchRequest, request: Request) -> dict[str, Any]:
+    search_rate_limiter.check(_client_ip(request))
     try:
         return get_sequence_engine().search(
             query_raw=req.sequence,
@@ -736,7 +822,8 @@ def search_by_sequence(req: SequenceSearchRequest) -> dict[str, Any]:
 
 
 @app.post("/api/v1/search/smiles", tags=["Search Tools"])
-def search_by_smiles(req: SmilesSearchRequest) -> dict[str, Any]:
+def search_by_smiles(req: SmilesSearchRequest, request: Request) -> dict[str, Any]:
+    search_rate_limiter.check(_client_ip(request))
     try:
         return get_chemical_engine().search(
             query_smiles=req.smiles,
@@ -751,37 +838,51 @@ def search_by_smiles(req: SmilesSearchRequest) -> dict[str, Any]:
 # Community Literature Submissions (FAIR Governance)
 # ============================================================================
 @app.post("/api/v1/submissions", response_model=SubmissionResponse, tags=["Community"])
-def create_submission(payload: SubmissionCreate) -> SubmissionResponse:
+def create_submission(payload: SubmissionCreate, request: Request) -> SubmissionResponse:
+    submission_rate_limiter.check(_client_ip(request))
+    # Anti-bot honeypot check: reject automated form fillers
+    if payload.website and payload.website.strip():
+        raise HTTPException(status_code=422, detail="Submission rejected by anti-spam validation.")
+
     ensure_submissions_table(SUBMISSIONS_DB_PATH)
-    conn = sqlite3.connect(str(SUBMISSIONS_DB_PATH))
-    cur = conn.execute(
-        """
-        INSERT INTO submissions (
-            submitter_name, submitter_email, institution,
-            target_gene, target_species, target_uniprot,
-            elicitor_name, elicitor_smiles, assay_type,
-            metric_summary, pmid_or_doi, evidence_quote, notes
-        ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
-        """,
-        (
-            payload.submitter_name.strip(),
-            payload.submitter_email.strip(),
-            (payload.institution or "").strip() or None,
-            payload.target_gene.strip(),
-            payload.target_species.strip(),
-            (payload.target_uniprot or "").strip() or None,
-            payload.elicitor_name.strip(),
-            (payload.elicitor_smiles or "").strip() or None,
-            payload.assay_type.strip(),
-            (payload.metric_summary or "").strip() or None,
-            payload.pmid_or_doi.strip(),
-            payload.evidence_quote.strip(),
-            (payload.notes or "").strip() or None,
-        ),
-    )
-    sub_id = int(cur.lastrowid)
-    conn.commit()
-    conn.close()
+    conn = sqlite3.connect(str(SUBMISSIONS_DB_PATH), timeout=10.0)
+    conn.execute("PRAGMA busy_timeout = 5000;")
+    try:
+        current_total = conn.execute("SELECT COUNT(*) FROM submissions").fetchone()[0]
+        if current_total >= MAX_STORED_SUBMISSIONS:
+            raise HTTPException(
+                status_code=503,
+                detail="Submission queue is temporarily full; please contact the database curators directly.",
+            )
+        cur = conn.execute(
+            """
+            INSERT INTO submissions (
+                submitter_name, submitter_email, institution,
+                target_gene, target_species, target_uniprot,
+                elicitor_name, elicitor_smiles, assay_type,
+                metric_summary, pmid_or_doi, evidence_quote, notes
+            ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
+            """,
+            (
+                payload.submitter_name.strip(),
+                payload.submitter_email.strip(),
+                (payload.institution or "").strip() or None,
+                payload.target_gene.strip(),
+                payload.target_species.strip(),
+                (payload.target_uniprot or "").strip() or None,
+                payload.elicitor_name.strip(),
+                (payload.elicitor_smiles or "").strip() or None,
+                payload.assay_type.strip(),
+                (payload.metric_summary or "").strip() or None,
+                payload.pmid_or_doi.strip(),
+                payload.evidence_quote.strip(),
+                (payload.notes or "").strip() or None,
+            ),
+        )
+        sub_id = int(cur.lastrowid)
+        conn.commit()
+    finally:
+        conn.close()
     return SubmissionResponse(
         submission_id=sub_id,
         status="pending_review",
