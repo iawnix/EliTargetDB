@@ -85,3 +85,21 @@ sudo certbot --nginx -d elitargetdb.example.org
   1. 在离线环境生成并验证好新的 `elitargetdb.sqlite`（务必运行 `pipelines/12_build_search_indexes.py` 切回 `DELETE` 模式）；
   2. 替换 `data/processed/elitargetdb.sqlite` 与 `data/release_v1/`；
   3. 执行 `sudo systemctl restart elitargetdb`，全程不影响 `data/submissions/submissions.sqlite`。
+
+---
+
+## 5. 安全卸载（Uninstall）
+
+提供一键安全卸载脚本 [uninstall_native.sh](./uninstall_native.sh)，默认只停止并移除 `systemd` 服务，**安全保留源码与社区投稿数据**：
+
+```bash
+# 默认卸载：仅停止并删除 systemd 服务与残留 Uvicorn 进程（保留数据与 .venv）
+./deploy/uninstall_native.sh
+
+# 同时清理 Nginx 站点配置与 .venv
+./deploy/uninstall_native.sh --remove-proxy --remove-venv
+
+# 彻底清理（含删除 data/submissions，交互确认；加 -y 跳过确认）
+./deploy/uninstall_native.sh --purge-all
+```
+
