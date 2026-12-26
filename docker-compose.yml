@@ -1,0 +1,24 @@
+# Compatible with both `docker compose up -d --build` and `podman compose up -d --build`
+services:
+  elitargetdb:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: elitargetdb:2.0
+    container_name: elitargetdb-web
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - ELITARGETDB_SQLITE=/app/data/processed/elitargetdb.sqlite
+      - ELITARGETDB_SUBMISSIONS_SQLITE=/app/data/submissions/submissions.sqlite
+    volumes:
+      # Main curated SQLite DB mounted read-only (zero write-lock contention)
+      - ./data/processed/elitargetdb.sqlite:/app/data/processed/elitargetdb.sqlite:ro
+      # Cached PDB structures mounted read-only for 3Dmol.js local serving
+      - ./data/structures/receptors:/app/data/structures/receptors:ro
+      # Persistent writable volume for community literature submissions
+      - elitargetdb_submissions:/app/data/submissions
+
+volumes:
+  elitargetdb_submissions:

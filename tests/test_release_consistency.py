@@ -227,9 +227,11 @@ class TestReleaseConsistency(unittest.TestCase):
         self.assertEqual(kpis["layer2_pairs"], cur.execute("SELECT COUNT(*) FROM ortholog_interactions").fetchone()[0])
 
         html = (WEB_DIR / "index.html").read_text(encoding="utf-8")
-        self.assertIn("EliTargetDB v1.2", html)
+        self.assertIn("EliTargetDB v2.0", html)
+        for required_el in ("3Dmol-min.js", "tab-entities", "tab-tools", "tab-about", "submission-form", "btn-run-seq-search", "btn-run-smi-search"):
+            self.assertIn(required_el, html, f"Missing v2.0 web portal element: {required_el}")
         for stale in ("54,995", "42,110", "14,374", "1,120", "628", "4,859", "1,437", "2,122", "16,742", "EliTargetDB v1.0", "EliTargetDB v1.1"):
-            self.assertNotIn(stale, html, f"Stale pre-v1.2 string found in web/index.html: {stale}")
+            self.assertNotIn(stale, html, f"Stale pre-v2.0 string found in web/index.html: {stale}")
 
 
 if __name__ == "__main__":

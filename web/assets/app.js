@@ -1,4 +1,7 @@
-// EliTargetDB v1.2 Static Interactive Web Portal (Zero-dependency ES Module)
+// EliTargetDB v2.0 Full-Stack Interactive Web Portal (API-First + Static Fallback)
+import { createPortalV2 } from "./portal_v2.js";
+
+let portalV2 = null;
 
 const state = {
   summary: null,
@@ -75,7 +78,18 @@ async function switchTab(tabName) {
   $$(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === `tab-${tabName}`));
 
   if (tabName === "layer1" && !state.l1) await ensureLayer1();
-  if (tabName === "targetome" && !state.p1) await ensureTargetomeP1();
+  if (tabName === "entities" && portalV2) {
+    await ensureLayer1();
+    if (portalV2.v2.entSub === "targets") await portalV2.loadEntityTargets(1);
+    else await portalV2.loadEntityElicitors(1);
+  }
+  if (tabName === "targetome") {
+    if (portalV2 && portalV2.v2.apiLive) {
+      await portalV2.loadTargetomeFromApi(1);
+    } else if (!state.p1) {
+      await ensureTargetomeP1();
+    }
+  }
   if (tabName === "orthologs" && !state.l2) await ensureLayer2();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -116,10 +130,12 @@ function renderOverview() {
   $("#nav-count-p1").textContent = fmtNum(k.targetome_priority1);
   $("#nav-count-l2").textContent = fmtNum(k.layer2_pairs);
 
-  $("#hl-pfam").textContent = `100% (${k.layer1_targets}/${k.layer1_targets})`;
-  $("#hl-smiles").textContent = `100% (${k.layer1_elicitors}/${k.layer1_elicitors})`;
+  $("#hl-pfam").textContent = `100% (${k.layer1_targets} 靶标 · ${k.layer1_elicitors} 分子)`;
+  $("#hl-smiles").textContent = `${k.layer1_cas_filled || 0} CAS · ${((k.layer1_expert_verified / Math.max(1, k.layer1_interactions)) * 100).toFixed(1)}% 复核`;
   $("#hl-pmid").textContent = `${((k.layer1_with_pmid / Math.max(1, k.layer1_interactions)) * 100).toFixed(1)}% (${k.layer1_with_pmid}/${k.layer1_interactions})`;
   $("#hl-af").textContent = `${((k.targetome_alphafold / Math.max(1, k.targetome_total)) * 100).toFixed(1)}% (${fmtNum(k.targetome_alphafold)})`;
+  if ($("#ent-count-t")) $("#ent-count-t").textContent = fmtNum(k.layer1_targets);
+  if ($("#ent-count-e")) $("#ent-count-e").textContent = fmtNum(k.layer1_elicitors);
 
   $("#arch-l0-num").textContent = `${fmtNum(k.targetome_total)} 序列`;
   $("#arch-l1-num").textContent = `${fmtNum(k.layer1_interactions)} 互作`;
@@ -239,7 +255,11 @@ function renderAnalytics() {
       await switchTab("targetome");
       $("#p1-family").value = fam;
       $("#p1-only-novel").checked = false;
-      applyP1Filters();
+      if (portalV2 && portalV2.v2.apiLive) {
+        await portalV2.loadTargetomeFromApi(1);
+      } else {
+        applyP1Filters();
+      }
     });
   });
 
@@ -336,6 +356,8 @@ function renderAnalytics() {
 function applyL1Filters() {
   if (!state.l1) return;
   const q = ($("#l1-search").value || "").trim().toLowerCase();
+  const scope = $("#l1-scope")?.value || "";
+  const pathway = $("#l1-pathway")?.value || "";
   const tier = $("#l1-tier").value;
   const src = $("#l1-source").value;
   const onlyQuant = $("#l1-only-quant").checked;
@@ -346,13 +368,15 @@ function applyL1Filters() {
   state.l1Filtered = interactions.filter((it) => {
     const t = targets[it.tid];
     const e = elicitors[it.eid];
+    if (scope && it.scope !== scope) return false;
+    if (pathway && t.pathway !== pathway) return false;
     if (tier && it.tier !== tier) return false;
     if (src && it.source !== src) return false;
     if (onlyQuant && it.pact == null) return false;
     if (onlyNeg && it.label !== 0) return false;
     if (onlyProdrug && !e.prodrug) return false;
     if (q) {
-      const hay = `${it.id} ${t.gene} ${t.uniprot} ${t.species} ${t.name} ${t.pfam || ""} ${t.pathway} ${e.name} ${e.smiles} ${it.pmid || ""} ${it.quote}`.toLowerCase();
+      const hay = `${it.id} ${t.gene} ${t.uniprot} ${t.species} ${t.name} ${t.pfam || ""} ${t.pathway} ${e.name} ${e.cas || ""} ${e.smiles} ${it.pmid || ""} ${it.host_path || ""} ${it.quote}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -391,14 +415,17 @@ function renderL1Table() {
         <tr data-iid="${esc(it.id)}">
           <td class="cell-mono">${esc(it.id)}</td>
           <td>
-            <div class="cell-title">${esc(t.gene)} <span class="cell-mono" style="font-weight:400;color:var(--text-muted);">${esc(t.uniprot)}</span></div>
+            <div class="cell-title"><button class="entity-link" data-jump-tid="${esc(t.id)}">${esc(t.gene)}</button> <span class="cell-mono" style="font-weight:400;color:var(--text-muted);">${esc(t.uniprot)}</span></div>
             <div class="cell-sub">${esc(t.species)} · ${esc(t.tclass)}</div>
           </td>
           <td>
-            <div class="cell-title">${esc(e.name)} ${e.prodrug ? `<span class="badge badge-amber">Prodrug</span>` : ""}</div>
-            <div class="cell-sub cell-mono">${esc((e.smiles || "").slice(0, 42))}${(e.smiles || "").length > 42 ? "…" : ""}</div>
+            <div class="cell-title"><button class="entity-link" data-jump-eid="${esc(e.id)}">${esc(e.name)}</button> ${e.prodrug ? `<span class="badge badge-amber">Prodrug</span>` : ""}</div>
+            <div class="cell-sub cell-mono">${e.cas ? `CAS:${esc(e.cas)} · ` : ""}${esc((e.smiles || "").slice(0, 36))}${(e.smiles || "").length > 36 ? "…" : ""}</div>
           </td>
-          <td>${tierBadge(it.tier)}</td>
+          <td>
+            ${tierBadge(it.tier)}
+            ${it.scope ? `<div class="cell-sub">${esc(it.scope)}</div>` : ""}
+          </td>
           <td>${quantCell}</td>
           <td>
             <div>${esc(t.pathway)}</div>
@@ -411,6 +438,18 @@ function renderL1Table() {
 
   $$("#l1-tbody tr").forEach((tr) => {
     tr.addEventListener("click", () => openInteractionDrawer(tr.dataset.iid));
+  });
+  $$("[data-jump-tid]").forEach((btn) => {
+    btn.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      if (portalV2) portalV2.openTargetCard(btn.dataset.jumpTid);
+    });
+  });
+  $$("[data-jump-eid]").forEach((btn) => {
+    btn.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      if (portalV2) portalV2.openElicitorCard(btn.dataset.jumpEid);
+    });
   });
 }
 
@@ -829,28 +868,43 @@ async function init() {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
 
   // Wire Layer 1 filters & export
-  ["#l1-search", "#l1-tier", "#l1-source", "#l1-only-quant", "#l1-only-neg", "#l1-only-prodrug"].forEach((s) => {
-    $(s).addEventListener("input", applyL1Filters);
-    $(s).addEventListener("change", applyL1Filters);
+  ["#l1-search", "#l1-scope", "#l1-pathway", "#l1-tier", "#l1-source", "#l1-only-quant", "#l1-only-neg", "#l1-only-prodrug"].forEach((s) => {
+    const el = $(s);
+    if (!el) return;
+    el.addEventListener("input", applyL1Filters);
+    el.addEventListener("change", applyL1Filters);
   });
   $("#btn-export-l1-csv").addEventListener("click", () => {
     if (!state.l1Filtered.length) return;
     const { targets, elicitors } = state.l1;
-    const header = ["interaction_id", "target_id", "uniprot_id", "gene_symbol", "species", "elicitor_id", "elicitor_name", "active_smiles", "confidence_tier", "activity_label", "metric_type", "metric_value", "metric_unit", "p_activity", "data_source", "pmid", "source_url"];
+    const header = ["interaction_id", "target_id", "uniprot_id", "gene_symbol", "species", "immune_pathway", "elicitor_id", "elicitor_name", "cas_number", "active_smiles", "elicitor_scope", "confidence_tier", "activity_label", "metric_type", "metric_value", "metric_unit", "p_activity", "data_source", "pmid", "source_url"];
     const lines = [header.join("\t")];
     state.l1Filtered.forEach((it) => {
       const t = targets[it.tid], e = elicitors[it.eid];
-      lines.push([it.id, t.id, t.uniprot, t.gene, t.species, e.id, e.name, e.smiles, it.tier, it.label, it.mtype || "", it.mval ?? "", it.munit || "", it.pact ?? "", it.source, it.pmid || "", it.url || ""].join("\t"));
+      lines.push([it.id, t.id, t.uniprot, t.gene, t.species, t.pathway, e.id, e.name, e.cas || "", e.smiles, it.scope || "", it.tier, it.label, it.mtype || "", it.mval ?? "", it.munit || "", it.pact ?? "", it.source, it.pmid || "", it.url || ""].join("\t"));
     });
     downloadBlob("elitargetdb_layer1_filtered.tsv", lines.join("\n") + "\n", "text/tab-separated-values;charset=utf-8");
   });
 
-  // Wire Targetome P1 filters & FASTA export
-  ["#p1-search", "#p1-family", "#p1-species", "#p1-only-brake", "#p1-only-novel", "#p1-only-pdb"].forEach((s) => {
-    $(s).addEventListener("input", applyP1Filters);
-    $(s).addEventListener("change", applyP1Filters);
+  // Wire Targetome filters & FASTA export (API FTS5 when live, static P1 fallback)
+  const triggerTargetomeFilter = () => {
+    if (portalV2 && portalV2.v2.apiLive) {
+      portalV2.loadTargetomeFromApi(1);
+    } else {
+      applyP1Filters();
+    }
+  };
+  ["#p1-search", "#p1-priority", "#p1-family", "#p1-species", "#p1-only-brake", "#p1-only-novel", "#p1-only-pdb"].forEach((s) => {
+    const el = $(s);
+    if (!el) return;
+    el.addEventListener("input", triggerTargetomeFilter);
+    el.addEventListener("change", triggerTargetomeFilter);
   });
   $("#btn-export-p1-fasta").addEventListener("click", () => {
+    if (portalV2 && portalV2.v2.apiLive && portalV2.v2.tomeLastItems.length) {
+      showToast("全库 FASTA 请在下载中心获取 07 / 08 文件，或点击单条详情复制 FASTA");
+      return;
+    }
     if (!state.p1Filtered.length) return;
     const fa = state.p1Filtered.map((r) => `>${r.acc}|${r.gene}|${r.sp}|${r.fam}|score=${r.score}\n${r.seq}`).join("\n") + "\n";
     downloadBlob("elitargetdb_priority1_filtered.fasta", fa);
@@ -858,18 +912,32 @@ async function init() {
 
   $("#ortho-search").addEventListener("input", renderOrthoSidebar);
 
-  // Initial load: summary + Layer 1 (for featured cards on Overview)
+  // Initialize v2.0 full-stack controller
+  portalV2 = createPortalV2({ state, copyText, showToast, openDrawer, renderPager, tierBadge, switchTab });
+  portalV2.wireV2Events();
+
+  // Initial load: auto-detect FastAPI backend, fallback seamlessly to static JSON
   try {
-    state.summary = await loadJSON("data/summary.json");
+    const isLive = await portalV2.detectApi();
+    state.summary = isLive ? await loadJSON("/api/v1/stats") : await loadJSON("data/summary.json");
     renderOverview();
     renderAnalytics();
     renderDownloads();
+
+    // Pre-populate Layer 0 Pfam family dropdown from summary for live FTS5 mode
+    if (isLive && state.summary.charts?.druggable_families) {
+      const fams = state.summary.charts.druggable_families.map((d) => d.name);
+      $("#p1-family").innerHTML = `<option value="">全部 Pfam 成药家族 (${fams.length})</option>` +
+        fams.map((f) => `<option value="${esc(f)}">${esc(f)}</option>`).join("");
+    }
+
     await ensureLayer1();
+    await portalV2.handleHashRoute();
   } catch (err) {
     console.error(err);
     $("#kpi-grid").innerHTML = `<div class="card" style="padding:18px;grid-column:1/-1;color:#b91c1c;">
-      <strong>无法加载前端 JSON 数据：</strong>请通过本地 HTTP 服务打开本页面（不要直接 file:// 双击），例如在项目根目录运行：<br/>
-      <code>python3 -m http.server 8080</code> 然后访问 <code>http://localhost:8080/web/</code>
+      <strong>无法加载前端数据：</strong>请通过 FastAPI 后端或本地 HTTP 服务打开本页面，例如：<br/>
+      <code>PYTHONPATH=src .venv/bin/uvicorn elitargetdb.api.main:app --port 8000</code> 然后访问 <code>http://localhost:8000/web/</code>
     </div>`;
   }
 }

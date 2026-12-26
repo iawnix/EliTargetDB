@@ -1,10 +1,11 @@
-# EliTargetDB (v1.2)
+# EliTargetDB (v2.0 Platform · Data Release v1.2)
 
-**EliTargetDB** is a structured multi-layer database and automated pipeline toolkit for **small-molecule plant immune elicitors, defense priming agents, and their plant molecular targets**, built for:
+**EliTargetDB** is a publication-grade, full-stack multi-layer database (**FastAPI + SQLite FTS5 + Interactive 3D Web Portal + Docker/Podman**) for **small-molecule plant immune elicitors, defense priming agents, and their plant molecular targets**, built for:
 
-1. **AI Target Prediction (DTI / DTA)** with leakage-free Cold-Target (family-clustered) and Cold-Scaffold splits.
-2. **Structure-Based Virtual Screening & Reverse Docking (SBVS)** with prodrug-to-active-metabolite resolution, compartment-aware pH protonation, Holo PDB receptors, and exact 3D binding pocket boxes.
-3. **Novel Elicitor Target Discovery** via a **51,593-protein Plant Potential Immune Targetome (`candidate_targets`)** covering the reviewed *Viridiplantae* Swiss-Prot proteome plus 7 major crop defense proteomes, annotated with druggable families, negative-regulator "immune brake" flags, and AlphaFold DB IDs.
+1. **Authoritative Plant Immunity Knowledgebase**: Entity-centric Target & Elicitor cards (`ETDB_Txxxx` / `ETDB_Exxxx`), interactive `3Dmol.js` 5Å binding-pocket viewer, 10-class controlled immune pathway vocabulary, CAS/FRAC/prodrug provenance, REST API (`/docs`), and community submission workflow.
+2. **AI Target Prediction (DTI / DTA)** with leakage-free Cold-Target (family-clustered) and Cold-Scaffold splits.
+3. **Structure-Based Virtual Screening & Reverse Docking (SBVS)** with prodrug-to-active-metabolite resolution, compartment-aware pH protonation, Holo PDB receptors, and exact 3D binding pocket boxes.
+4. **Novel Elicitor Target Discovery** via a **51,593-protein Plant Potential Immune Targetome (`candidate_targets`)** searchable in milliseconds via SQLite FTS5, plus online Sequence & SMILES Similarity Search tools.
 
 ## Four-Layer Architecture (v1.2 Publication-Grade Release)
 
@@ -51,12 +52,17 @@ python3 pipelines/03_expand_crop_orthologs.py --skip-orthologs
 # 8. Enrich annotations and export self-contained data/release_v1/ package with SHA-256 manifest
 python3 pipelines/08_enrich_annotations_and_release.py --export-only
 
-# 9. Export static Web Portal JSON bundles (web/data/*.json)
+# 9. Export static Web Portal JSON bundles (web/data/*.json) & build SQLite FTS5 search indexes
 python3 pipelines/09_build_web_portal.py
+python3 pipelines/12_build_search_indexes.py
 
-# Launch local Web Portal (open http://localhost:8080/web/)
-python3 -m http.server 8080
+# Launch full-stack FastAPI + Web Portal (open http://localhost:8000/web/ and /docs)
+PYTHONPATH=src .venv/bin/uvicorn elitargetdb.api.main:app --host 0.0.0.0 --port 8000
 
-# Run all unit & release-consistency tests
-python3 -m unittest discover -s tests -v
+# Or deploy via Docker / Podman Compose
+docker compose up -d --build
+# (or: podman compose up -d --build)
+
+# Run all unit, release-consistency & REST API tests
+PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
 ```

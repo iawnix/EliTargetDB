@@ -1,0 +1,12 @@
+.git/
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/*.tsv
+data/processed/*.fasta
+data/processed/*.gz
+data/processed/elitargetdb.sqlite
+data/processed/submissions.sqlite
+data/structures/receptors/
+tests/

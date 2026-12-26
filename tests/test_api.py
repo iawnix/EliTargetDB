@@ -48,6 +48,23 @@ class TestEliTargetDBAPI(unittest.TestCase):
         self.assertEqual(r3.status_code, 200)
         self.assertIn("/api/v1/search/sequence", r3.json()["paths"])
 
+    def test_web_portal_and_downloads_mounts(self) -> None:
+        r_root = self.client.get("/", follow_redirects=False)
+        self.assertIn(r_root.status_code, (302, 307))
+        self.assertEqual(r_root.headers["location"], "/web/")
+
+        r_web = self.client.get("/web/")
+        self.assertEqual(r_web.status_code, 200)
+        self.assertIn("EliTargetDB v2.0", r_web.text)
+
+        r_js = self.client.get("/web/assets/portal_v2.js")
+        self.assertEqual(r_js.status_code, 200)
+        self.assertIn("createPortalV2", r_js.text)
+
+        r_dl = self.client.get("/downloads/release_manifest.json")
+        self.assertEqual(r_dl.status_code, 200)
+        self.assertEqual(r_dl.json()["release"], "EliTargetDB_v1.2")
+
     def test_targets_list_and_entity_detail(self) -> None:
         r = self.client.get("/api/v1/targets", params={"q": "NPR1", "pathway": "SA_SAR"})
         self.assertEqual(r.status_code, 200)

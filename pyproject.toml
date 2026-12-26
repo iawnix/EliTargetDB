@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "elitargetdb"
-version = "1.2.0"
+version = "2.0.0"
 description = "Small-Molecule Plant Immune Elicitor Target Dataset for AI Target Prediction and Structure-Based Virtual Screening"
 readme = "docs/SCHEMA_AND_CURATION_GUIDE.md"
 requires-python = ">=3.10"
