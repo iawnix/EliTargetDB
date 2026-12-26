@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0099",
+  "gene_symbol": "UGT94-289-3",
+  "uniprot_id": "P0DO67",
+  "pdb_id": "8HJO",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    -6.045,
+    -19.29,
+    -5.18
+  ],
+  "pocket_size": [
+    18.45,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA333",
+    "A:ALA336",
+    "A:ASN354",
+    "A:GLN335",
+    "A:GLN375",
+    "A:GLU273",
+    "A:GLU358",
+    "A:GLY21",
+    "A:GLY271",
+    "A:GLY331",
+    "A:GLY352",
+    "A:HIS350",
+    "A:PHE267",
+    "A:PHE270",
+    "A:PRO334",
+    "A:SER24",
+    "A:SER269",
+    "A:SER272",
+    "A:SER355",
+    "A:TRP332",
+    "A:TRP353",
+    "A:TYR20",
+    "A:VAL298"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

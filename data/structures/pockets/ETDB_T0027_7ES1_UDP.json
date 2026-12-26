@@ -1,0 +1,48 @@
+{
+  "target_id": "ETDB_T0027",
+  "gene_symbol": "Os03g0702000",
+  "uniprot_id": "Q0DPB7",
+  "pdb_id": "7ES1",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    12.637,
+    7.16,
+    19.36
+  ],
+  "pocket_size": [
+    16.0,
+    16.4,
+    17.18
+  ],
+  "pocket_residues": [
+    "A:ALA308",
+    "A:ARG255",
+    "A:ARG338",
+    "A:ASN361",
+    "A:GLN342",
+    "A:GLN382",
+    "A:GLU257",
+    "A:GLU283",
+    "A:GLU365",
+    "A:GLY26",
+    "A:GLY281",
+    "A:GLY359",
+    "A:HIS357",
+    "A:LEU280",
+    "A:LEU29",
+    "A:MET343",
+    "A:PHE25",
+    "A:PRO341",
+    "A:SER282",
+    "A:SER362",
+    "A:TRP339",
+    "A:TRP360",
+    "A:TYR277",
+    "A:VAL284",
+    "A:VAL340"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

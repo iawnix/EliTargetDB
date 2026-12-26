@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0028",
+  "gene_symbol": "UGT76G1",
+  "uniprot_id": "Q6VAB4",
+  "pdb_id": "6INF",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    18.138,
+    -15.665,
+    0.356
+  ],
+  "pocket_size": [
+    17.67,
+    16.0,
+    18.0
+  ],
+  "pocket_residues": [
+    "A:ALA252",
+    "A:ASN27",
+    "A:ASN360",
+    "A:GLN23",
+    "A:GLN341",
+    "A:GLN342",
+    "A:GLN381",
+    "A:GLU364",
+    "A:GLY24",
+    "A:GLY282",
+    "A:GLY358",
+    "A:HIS260",
+    "A:HIS356",
+    "A:LYS337",
+    "A:PRO340",
+    "A:SER280",
+    "A:SER283",
+    "A:SER361",
+    "A:TRP338",
+    "A:TRP359",
+    "A:TYR278",
+    "A:VAL309",
+    "A:VAL339"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

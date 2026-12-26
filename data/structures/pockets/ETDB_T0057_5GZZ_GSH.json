@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0057",
+  "gene_symbol": "P08515",
+  "uniprot_id": "P08515",
+  "pdb_id": "5GZZ",
+  "ligand_ccd": "GSH",
+  "pocket_center": [
+    79.021,
+    90.68,
+    106.402
+  ],
+  "pocket_size": [
+    18.25,
+    16.0,
+    16.29
+  ],
+  "pocket_residues": [
+    "B:ASN54",
+    "B:GLN204",
+    "B:GLN67",
+    "B:LEU13",
+    "B:LEU55",
+    "B:PRO56",
+    "B:SER68",
+    "B:THR66",
+    "B:TRP41",
+    "B:TRP8",
+    "B:TYR104",
+    "C:ASP101",
+    "C:GLY97"
+  ],
+  "contact_chains": [
+    "B",
+    "C"
+  ],
+  "n_ligand_atoms": 20
+}

@@ -1,0 +1,44 @@
+{
+  "target_id": "ETDB_T0151",
+  "gene_symbol": "PYL3",
+  "uniprot_id": "Q6EN42",
+  "pdb_id": "5ZCG",
+  "ligand_ccd": "A8S",
+  "pocket_center": [
+    27.879,
+    2.884,
+    -28.104
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:TRP259",
+    "C:ALA104",
+    "C:ARG106",
+    "C:ASN182",
+    "C:GLU109",
+    "C:GLU156",
+    "C:HIS130",
+    "C:LEU102",
+    "C:LEU132",
+    "C:LEU178",
+    "C:LEU179",
+    "C:LYS76",
+    "C:PHE125",
+    "C:PHE174",
+    "C:PHE78",
+    "C:PRO103",
+    "C:SER107",
+    "C:TYR135",
+    "C:VAL175",
+    "C:VAL98"
+  ],
+  "contact_chains": [
+    "A",
+    "C"
+  ],
+  "n_ligand_atoms": 19
+}

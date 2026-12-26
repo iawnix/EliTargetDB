@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0034",
+  "gene_symbol": "CGT1",
+  "uniprot_id": "A0A4Y5RXX8",
+  "pdb_id": "6JTD",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    33.266,
+    28.499,
+    73.012
+  ],
+  "pocket_size": [
+    16.48,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA280",
+    "A:ARG253",
+    "A:ARG311",
+    "A:ASN353",
+    "A:ASN376",
+    "A:ASP358",
+    "A:GLN357",
+    "A:GLN397",
+    "A:GLU380",
+    "A:GLY23",
+    "A:GLY282",
+    "A:GLY284",
+    "A:GLY355",
+    "A:GLY374",
+    "A:HIS372",
+    "A:ILE26",
+    "A:MET22",
+    "A:SER283",
+    "A:SER377",
+    "A:TRP354",
+    "A:TRP375",
+    "A:TYR278",
+    "A:TYR394",
+    "A:VAL309"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

@@ -1,0 +1,52 @@
+{
+  "target_id": "ETDB_T0098",
+  "gene_symbol": "sapx",
+  "uniprot_id": "Q8LNY5",
+  "pdb_id": "1IYN",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    -0.42,
+    35.174,
+    24.44
+  ],
+  "pocket_size": [
+    17.82,
+    21.92,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA133",
+    "A:ALA162",
+    "A:ALA68",
+    "A:ARG167",
+    "A:ARG169",
+    "A:ARG172",
+    "A:ARG30",
+    "A:ASP132",
+    "A:GLY166",
+    "A:HIS163",
+    "A:HIS255",
+    "A:ILE27",
+    "A:LEU142",
+    "A:LEU159",
+    "A:LEU165",
+    "A:LEU221",
+    "A:LEU258",
+    "A:PHE146",
+    "A:PRO131",
+    "A:PRO26",
+    "A:SER160",
+    "A:SER168",
+    "A:SER173",
+    "A:THR223",
+    "A:TRP175",
+    "A:TRP195",
+    "A:TRP33",
+    "A:TYR251",
+    "A:VAL29"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

@@ -1,0 +1,27 @@
+{
+  "target_id": "ETDB_T0096",
+  "gene_symbol": "LACIC",
+  "uniprot_id": "Q8GUD7",
+  "pdb_id": "4MPI",
+  "ligand_ccd": "DIO",
+  "pocket_center": [
+    -15.405,
+    78.48,
+    3.181
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "B:CYS12",
+    "B:GLY14",
+    "B:GLY15",
+    "B:PRO13"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 6
+}

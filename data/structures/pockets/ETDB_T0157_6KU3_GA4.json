@@ -1,0 +1,36 @@
+{
+  "target_id": "ETDB_T0157",
+  "gene_symbol": "GA2OX3",
+  "uniprot_id": "Q8S0S6",
+  "pdb_id": "6KU3",
+  "ligand_ccd": "GA4",
+  "pocket_center": [
+    -7.035,
+    -17.22,
+    -3.178
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.36
+  ],
+  "pocket_residues": [
+    "A:LYS308",
+    "A:LYS309",
+    "A:PHE100",
+    "A:PRO90",
+    "A:TYR312",
+    "A:TYR89",
+    "D:LYS308",
+    "D:LYS309",
+    "D:PHE100",
+    "D:PRO90",
+    "D:TYR312",
+    "D:TYR89"
+  ],
+  "contact_chains": [
+    "A",
+    "D"
+  ],
+  "n_ligand_atoms": 24
+}

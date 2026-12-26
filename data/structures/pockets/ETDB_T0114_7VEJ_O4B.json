@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0114",
+  "gene_symbol": "PaGT3",
+  "uniprot_id": "B5MGN9",
+  "pdb_id": "7VEJ",
+  "ligand_ccd": "O4B",
+  "pocket_center": [
+    7.566,
+    12.343,
+    -42.073
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG241",
+    "A:GLU238",
+    "A:GLY240",
+    "A:LEU160",
+    "A:LEU178",
+    "A:LEU214",
+    "A:LEU239",
+    "A:LYS237",
+    "A:TYR161",
+    "B:ARG241",
+    "B:GLU238",
+    "B:GLY240",
+    "B:LEU160",
+    "B:LEU178",
+    "B:LEU214",
+    "B:LEU239",
+    "B:LYS237",
+    "B:TYR161"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 18
+}

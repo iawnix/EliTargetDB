@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0060",
+  "gene_symbol": "LYK3",
+  "uniprot_id": "Q6UD73",
+  "pdb_id": "9GFZ",
+  "ligand_ccd": "ANP",
+  "pocket_center": [
+    6.809,
+    -11.741,
+    -27.181
+  ],
+  "pocket_size": [
+    19.93,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA347",
+    "A:ALA445",
+    "A:ASN397",
+    "A:ASN446",
+    "A:ASN459",
+    "A:ASP441",
+    "A:GLN330",
+    "A:GLN400",
+    "A:GLU391",
+    "A:GLY329",
+    "A:GLY331",
+    "A:GLY332",
+    "A:HIS392",
+    "A:ILE328",
+    "A:ILE393",
+    "A:LEU448",
+    "A:LYS349",
+    "A:LYS443",
+    "A:PHE333",
+    "A:TYR390",
+    "A:VAL336",
+    "A:VAL375"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 31
+}

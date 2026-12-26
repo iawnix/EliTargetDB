@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0030",
+  "gene_symbol": "PYR1",
+  "uniprot_id": "O49686",
+  "pdb_id": "3K3K",
+  "ligand_ccd": "A8S",
+  "pocket_center": [
+    10.054,
+    13.7,
+    30.486
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.69
+  ],
+  "pocket_residues": [
+    "B:ALA160",
+    "B:ALA89",
+    "B:ASN167",
+    "B:GLU141",
+    "B:GLU94",
+    "B:HIS115",
+    "B:HIS60",
+    "B:ILE110",
+    "B:LEU117",
+    "B:LEU87",
+    "B:LYS59",
+    "B:PHE108",
+    "B:PHE159",
+    "B:PHE61",
+    "B:PRO88",
+    "B:SER122",
+    "B:SER92",
+    "B:THR91",
+    "B:TYR120",
+    "B:VAL163",
+    "B:VAL164",
+    "B:VAL83"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 19
+}

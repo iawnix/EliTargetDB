@@ -1,0 +1,31 @@
+{
+  "target_id": "ETDB_T0082",
+  "gene_symbol": "Sb03g046810",
+  "uniprot_id": "P84516",
+  "pdb_id": "5AOG",
+  "ligand_ccd": "IAC",
+  "pocket_center": [
+    -14.892,
+    56.055,
+    10.488
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG113",
+    "A:ARG253",
+    "A:ARG77",
+    "A:LEU112",
+    "A:LEU215",
+    "A:PRO108",
+    "A:PRO114",
+    "A:THR111"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 13
+}

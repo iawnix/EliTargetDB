@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0172",
+  "gene_symbol": "H2L2M6",
+  "uniprot_id": "H2L2M6",
+  "pdb_id": "3USU",
+  "ligand_ccd": "ABU",
+  "pocket_center": [
+    -8.613,
+    -1.784,
+    -2.072
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA69",
+    "A:ASN3",
+    "A:ASN59",
+    "A:ASP5",
+    "A:ILE58",
+    "A:LEU238",
+    "A:LYS237",
+    "A:PRO57",
+    "A:SER236",
+    "A:SER56",
+    "A:THR4",
+    "A:TRP208",
+    "D:ASN18",
+    "D:PHE9"
+  ],
+  "contact_chains": [
+    "A",
+    "D"
+  ],
+  "n_ligand_atoms": 7
+}

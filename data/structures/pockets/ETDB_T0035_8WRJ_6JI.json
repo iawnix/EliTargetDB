@@ -1,0 +1,40 @@
+{
+  "target_id": "ETDB_T0035",
+  "gene_symbol": "UGT9",
+  "uniprot_id": "W8JMV4",
+  "pdb_id": "8WRJ",
+  "ligand_ccd": "6JI",
+  "pocket_center": [
+    -9.987,
+    30.529,
+    68.388
+  ],
+  "pocket_size": [
+    16.11,
+    16.79,
+    16.08
+  ],
+  "pocket_residues": [
+    "A:ALA13",
+    "A:ASN187",
+    "A:GLN198",
+    "A:GLU76",
+    "A:HIS16",
+    "A:ILE72",
+    "A:LEU194",
+    "A:LEU195",
+    "A:LEU288",
+    "A:MET75",
+    "A:MET79",
+    "A:PHE11",
+    "A:PHE184",
+    "A:PHE83",
+    "A:SER116",
+    "A:TRP380",
+    "A:VAL191"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 28
+}

@@ -1,0 +1,35 @@
+{
+  "target_id": "ETDB_T0070",
+  "gene_symbol": "SAMT",
+  "uniprot_id": "Q9SPV4",
+  "pdb_id": "1M6E",
+  "ligand_ccd": "SAL",
+  "pocket_center": [
+    57.986,
+    27.082,
+    37.171
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "X:GLN25",
+    "X:ILE225",
+    "X:LEU210",
+    "X:LYS10",
+    "X:MET150",
+    "X:MET308",
+    "X:PHE347",
+    "X:TRP151",
+    "X:TRP226",
+    "X:TYR147",
+    "X:TYR255",
+    "X:VAL311"
+  ],
+  "contact_chains": [
+    "X"
+  ],
+  "n_ligand_atoms": 10
+}

@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0004",
+  "gene_symbol": "SABP2",
+  "uniprot_id": "Q6RYA0",
+  "pdb_id": "1Y7I",
+  "ligand_ccd": "SAL",
+  "pocket_center": [
+    23.958,
+    2.234,
+    8.443
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA13",
+    "A:GLY12",
+    "A:GLY212",
+    "A:HIS238",
+    "A:HIS80",
+    "A:ILE213",
+    "A:LEU160",
+    "A:LEU181",
+    "A:LEU82",
+    "A:PHE107",
+    "A:PHE151",
+    "A:PHE155",
+    "A:SER81",
+    "A:TRP131",
+    "A:TYR122"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 10
+}

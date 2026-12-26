@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0177",
+  "gene_symbol": "A0A2D1UXN2",
+  "uniprot_id": "A0A2D1UXN2",
+  "pdb_id": "5UJV",
+  "ligand_ccd": "A8S",
+  "pocket_center": [
+    -25.209,
+    149.135,
+    0.697
+  ],
+  "pocket_size": [
+    18.59,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA106",
+    "A:ALA179",
+    "A:ASN186",
+    "A:GLU111",
+    "A:GLU160",
+    "A:HIS132",
+    "A:ILE127",
+    "A:ILE75",
+    "A:LEU104",
+    "A:LEU134",
+    "A:LYS72",
+    "A:PHE125",
+    "A:PHE178",
+    "A:PHE74",
+    "A:PRO105",
+    "A:SER109",
+    "A:SER139",
+    "A:THR108",
+    "A:TYR137",
+    "A:VAL100",
+    "A:VAL182",
+    "A:VAL183"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 19
+}

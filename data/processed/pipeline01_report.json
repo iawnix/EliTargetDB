@@ -1,0 +1,53 @@
+{
+  "target_enrichment": {},
+  "elicitor_enrichment": {},
+  "pdb_harvest_pairs": 1399,
+  "pdb_harvest_unique_structures": 1027,
+  "db_summary": {
+    "targets_count": 76,
+    "elicitors_count": 86,
+    "interactions_count": 154,
+    "orthologs_count": 874,
+    "ortholog_interactions_count": 970,
+    "by_confidence_tier": {
+      "Tier1_Structural": 119,
+      "Tier1_Biophysical": 28,
+      "Tier2_GeneticBiochemical": 7
+    },
+    "by_activity_label": {
+      "true_negative": 4,
+      "active": 150
+    },
+    "prodrug_elicitors": 6,
+    "targets_by_species": {
+      "Arabidopsis thaliana": 41,
+      "Oryza sativa subsp. japonica": 4,
+      "Medicago truncatula": 4,
+      "Siraitia grosvenorii": 2,
+      "Nicotiana tabacum": 2,
+      "Ziziphus jujuba var. spinosa": 1,
+      "Zea mays": 1,
+      "Viscum album": 1,
+      "Vigna radiata var. radiata": 1,
+      "Trollius chinensis": 1,
+      "Theobroma cacao": 1,
+      "Stevia rebaudiana": 1,
+      "Spatholobus parviflorus": 1,
+      "Solanum lycopersicum": 1,
+      "Rauvolfia serpentina": 1,
+      "Phytolacca americana": 1,
+      "Persicaria tinctoria": 1,
+      "Oryza sativa": 1,
+      "Nicotiana benthamiana": 1,
+      "Mangifera indica": 1,
+      "Lathyrus ochrus": 1,
+      "Iris domestica": 1,
+      "Fagopyrum esculentum": 1,
+      "Clarkia breweri": 1,
+      "Catharanthus roseus": 1,
+      "Carica papaya": 1,
+      "Canavalia brasiliensis": 1,
+      "Calotropis gigantea": 1
+    }
+  }
+}

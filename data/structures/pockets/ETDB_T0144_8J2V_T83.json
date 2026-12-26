@@ -1,0 +1,39 @@
+{
+  "target_id": "ETDB_T0144",
+  "gene_symbol": "A0A8K1ZRH3",
+  "uniprot_id": "A0A8K1ZRH3",
+  "pdb_id": "8J2V",
+  "ligand_ccd": "T83",
+  "pocket_center": [
+    22.832,
+    18.101,
+    22.34
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA391",
+    "A:ASP185",
+    "A:GLN194",
+    "A:GLU392",
+    "A:HIS139",
+    "A:HIS390",
+    "A:ILE119",
+    "A:ILE86",
+    "A:LEU90",
+    "A:PHE120",
+    "A:PHE87",
+    "A:PRO186",
+    "A:THR141",
+    "A:THR145",
+    "A:TYR198",
+    "A:VAL184"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 14
+}

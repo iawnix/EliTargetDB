@@ -1,0 +1,33 @@
+{
+  "target_id": "ETDB_T0087",
+  "gene_symbol": "P10968",
+  "uniprot_id": "P10968",
+  "pdb_id": "2UVO",
+  "ligand_ccd": "NDG",
+  "pocket_center": [
+    13.835,
+    18.884,
+    -3.082
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:GLU72",
+    "A:GLY65",
+    "A:SER43",
+    "A:SER62",
+    "A:TYR64",
+    "A:TYR66",
+    "A:TYR73",
+    "B:GLU115",
+    "B:SER114"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 15
+}

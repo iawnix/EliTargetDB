@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0182",
+  "gene_symbol": "GST1",
+  "uniprot_id": "P12653",
+  "pdb_id": "1BYE",
+  "ligand_ccd": "ATA",
+  "pocket_center": [
+    -1.69,
+    -1.727,
+    8.966
+  ],
+  "pocket_size": [
+    16.83,
+    19.82,
+    20.27
+  ],
+  "pocket_residues": [
+    "A:ASN13",
+    "A:GLN53",
+    "A:GLU66",
+    "A:GLY52",
+    "A:HIS40",
+    "A:ILE118",
+    "A:LYS41",
+    "A:MET10",
+    "A:MET121",
+    "A:PHE114",
+    "A:PHE35",
+    "A:PRO55",
+    "A:SER11",
+    "A:SER67",
+    "A:TRP12",
+    "A:VAL54",
+    "B:ASN103",
+    "B:GLN104"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 33
+}

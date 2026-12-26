@@ -1,0 +1,52 @@
+{
+  "target_id": "ETDB_T0147",
+  "gene_symbol": "UGT708A6",
+  "uniprot_id": "A0A096SRM5",
+  "pdb_id": "8CGQ",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    14.666,
+    33.614,
+    0.826
+  ],
+  "pocket_size": [
+    17.69,
+    16.0,
+    17.03
+  ],
+  "pocket_residues": [
+    "A:ARG287",
+    "A:ARG31",
+    "A:ASN370",
+    "A:GLN351",
+    "A:GLN391",
+    "A:GLU350",
+    "A:GLU352",
+    "A:GLU374",
+    "A:GLY24",
+    "A:GLY285",
+    "A:GLY347",
+    "A:GLY368",
+    "A:HIS25",
+    "A:HIS366",
+    "A:LEU355",
+    "A:LEU372",
+    "A:LYS314",
+    "A:MET23",
+    "A:PHE284",
+    "A:PHE388",
+    "A:SER283",
+    "A:SER286",
+    "A:SER371",
+    "A:TRP348",
+    "A:TRP369",
+    "A:TYR281",
+    "A:VAL27",
+    "A:VAL312",
+    "A:VAL349"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 36
+}

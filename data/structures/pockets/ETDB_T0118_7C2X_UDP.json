@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0118",
+  "gene_symbol": "UGT73P12",
+  "uniprot_id": "A0A5A4WN00",
+  "pdb_id": "7C2X",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    18.102,
+    -6.04,
+    7.438
+  ],
+  "pocket_size": [
+    16.0,
+    18.61,
+    16.89
+  ],
+  "pocket_residues": [
+    "A:ALA360",
+    "A:ARG269",
+    "A:ASN381",
+    "A:GLN362",
+    "A:GLN402",
+    "A:GLU385",
+    "A:GLY299",
+    "A:GLY358",
+    "A:GLY379",
+    "A:HIS377",
+    "A:ILE31",
+    "A:LEU363",
+    "A:MET301",
+    "A:PHE298",
+    "A:PHE399",
+    "A:PRO361",
+    "A:SER28",
+    "A:SER297",
+    "A:SER300",
+    "A:THR382",
+    "A:TRP359",
+    "A:TRP380",
+    "A:TYR295",
+    "A:VAL326"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

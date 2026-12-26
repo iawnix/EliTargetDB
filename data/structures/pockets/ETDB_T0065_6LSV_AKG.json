@@ -1,0 +1,40 @@
+{
+  "target_id": "ETDB_T0065",
+  "gene_symbol": "JOX2",
+  "uniprot_id": "Q9FFF6",
+  "pdb_id": "6LSV",
+  "ligand_ccd": "AKG",
+  "pocket_center": [
+    29.191,
+    -2.617,
+    3.935
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA315",
+    "A:ARG225",
+    "A:ARG311",
+    "A:ASN227",
+    "A:ASP246",
+    "A:ASP256",
+    "A:HIS244",
+    "A:HIS301",
+    "A:LEU241",
+    "A:LEU253",
+    "A:LEU262",
+    "A:PHE317",
+    "A:PRO255",
+    "A:SER313",
+    "A:THR251",
+    "A:TYR229",
+    "A:VAL303"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 10
+}

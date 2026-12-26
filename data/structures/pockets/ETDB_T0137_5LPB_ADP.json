@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0137",
+  "gene_symbol": "BRI1",
+  "uniprot_id": "O22476",
+  "pdb_id": "5LPB",
+  "ligand_ccd": "ADP",
+  "pocket_center": [
+    34.551,
+    30.847,
+    23.175
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA909",
+    "A:ASN1014",
+    "A:ASP1027",
+    "A:ASP966",
+    "A:GLU957",
+    "A:GLY890",
+    "A:GLY962",
+    "A:ILE889",
+    "A:LEU1016",
+    "A:LYS911",
+    "A:MET959",
+    "A:PHE894",
+    "A:PHE958",
+    "A:SER1013",
+    "A:SER963",
+    "A:TYR956",
+    "A:VAL897",
+    "A:VAL940"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 20
+}

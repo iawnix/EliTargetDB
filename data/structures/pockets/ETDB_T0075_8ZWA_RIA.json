@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0075",
+  "gene_symbol": "PAD4",
+  "uniprot_id": "Q9S745",
+  "pdb_id": "8ZWA",
+  "ligand_ccd": "RIA",
+  "pocket_center": [
+    122.526,
+    111.667,
+    112.399
+  ],
+  "pocket_size": [
+    16.0,
+    16.71,
+    20.09
+  ],
+  "pocket_residues": [
+    "B:ARG490",
+    "B:ARG493",
+    "B:ASN472",
+    "B:ASP433",
+    "B:ASP469",
+    "B:GLY489",
+    "B:ILE470",
+    "B:LEU436",
+    "B:LYS478",
+    "B:PRO491",
+    "B:THR482",
+    "B:THR492",
+    "B:TYR473",
+    "B:TYR485",
+    "C:ALA384",
+    "C:ARG314",
+    "C:GLN386",
+    "C:GLY378",
+    "C:LEU311",
+    "C:LYS379",
+    "C:LYS380",
+    "C:PHE387",
+    "C:TYR383"
+  ],
+  "contact_chains": [
+    "B",
+    "C"
+  ],
+  "n_ligand_atoms": 36
+}

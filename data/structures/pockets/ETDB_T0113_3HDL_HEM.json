@@ -1,0 +1,53 @@
+{
+  "target_id": "ETDB_T0113",
+  "gene_symbol": "D1MPT2",
+  "uniprot_id": "D1MPT2",
+  "pdb_id": "3HDL",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    -7.761,
+    49.581,
+    9.618
+  ],
+  "pocket_size": [
+    20.08,
+    18.02,
+    20.6
+  ],
+  "pocket_residues": [
+    "A:ALA168",
+    "A:ALA174",
+    "A:ARG38",
+    "A:ARG75",
+    "A:GLY172",
+    "A:GLY31",
+    "A:GLY35",
+    "A:HIS169",
+    "A:HIS175",
+    "A:ILE171",
+    "A:ILE37",
+    "A:LEU148",
+    "A:LEU165",
+    "A:LEU222",
+    "A:LEU245",
+    "A:MET162",
+    "A:MET279",
+    "A:MET282",
+    "A:PHE152",
+    "A:PHE275",
+    "A:PHE41",
+    "A:PRO139",
+    "A:PRO141",
+    "A:PRO34",
+    "A:SER140",
+    "A:SER166",
+    "A:SER178",
+    "A:SER247",
+    "A:SER73",
+    "A:VAL173"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

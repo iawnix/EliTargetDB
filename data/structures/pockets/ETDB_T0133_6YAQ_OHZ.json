@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0133",
+  "gene_symbol": "A0A1D6QQD6",
+  "uniprot_id": "A0A1D6QQD6",
+  "pdb_id": "6YAQ",
+  "ligand_ccd": "OHZ",
+  "pocket_center": [
+    -48.598,
+    26.107,
+    13.372
+  ],
+  "pocket_size": [
+    16.0,
+    18.26,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG251",
+    "A:ASN390",
+    "A:ASP167",
+    "A:GLU281",
+    "A:GLU372",
+    "A:GLU373",
+    "A:ILE182",
+    "A:ILE418",
+    "A:LEU376",
+    "A:LEU420",
+    "A:LEU453",
+    "A:LEU487",
+    "A:SER451",
+    "A:TRP105",
+    "A:TRP382",
+    "A:TRP388",
+    "A:TYR422",
+    "A:TYR486",
+    "A:VAL369"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

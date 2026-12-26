@@ -1,0 +1,23 @@
+[
+  {
+    "pmid": "30249634",
+    "doi": "10.1105/tpc.18.00521",
+    "year": "2018",
+    "target_gene_symbol": "KIN10",
+    "target_protein_name": "Catalytic alpha-subunit of SUCROSE-NON-FERMENTING1-RELATED PROTEIN KINASE1 (SnRK1)",
+    "species_name": "Arabidopsis thaliana",
+    "elicitor_name": "Trehalose 6-phosphate",
+    "interaction_type": "Direct_Binding",
+    "mode_of_action": "Antagonist_Inhibitor",
+    "activity_label": 1,
+    "confidence_tier": "Tier1_Biophysical",
+    "assay_type": "Microscale thermophoresis (MST)",
+    "metric_type": "Kd",
+    "metric_relation": "=",
+    "metric_value": 32.0,
+    "metric_unit": "uM",
+    "mutagenesis_notes": "T6P-dependent inhibition of SnRK1 activity was reduced in extracts of individual Arabidopsis thaliana grik1 and grik2 mutants relative to the wild type, while SnRK1 activity in grik1 grik2 extracts was enhanced by T6P.",
+    "host_pathogen_system": null,
+    "evidence_quote": "T6P directly bound to purified recombinant KIN10 with an equilibrium dissociation constant (K d) of 32 ± 6 μM based on microscale thermophoresis."
+  }
+]

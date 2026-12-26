@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0090",
+  "gene_symbol": "A0A0M3PNA2",
+  "uniprot_id": "A0A0M3PNA2",
+  "pdb_id": "7C8L",
+  "ligand_ccd": "EGC",
+  "pocket_center": [
+    -16.376,
+    -28.525,
+    -1.988
+  ],
+  "pocket_size": [
+    17.38,
+    24.52,
+    18.81
+  ],
+  "pocket_residues": [
+    "A:CYS194",
+    "A:GLY133",
+    "A:ILE193",
+    "A:ILE218",
+    "A:LEU143",
+    "A:LEU146",
+    "A:LEU153",
+    "A:LEU160",
+    "A:LEU161",
+    "A:MET139",
+    "A:MET219",
+    "A:PHE134",
+    "A:PHE150",
+    "A:SER154",
+    "A:THR142",
+    "A:THR157",
+    "A:THR190",
+    "A:TYR174",
+    "A:TYR26",
+    "A:VAL138"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 31
+}

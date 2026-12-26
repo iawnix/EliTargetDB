@@ -1,0 +1,30 @@
+{
+  "target_id": "ETDB_T0190",
+  "gene_symbol": "FRAA1E.1",
+  "uniprot_id": "Q256S2",
+  "pdb_id": "4C9I",
+  "ligand_ccd": "KXN",
+  "pocket_center": [
+    36.588,
+    8.166,
+    -32.555
+  ],
+  "pocket_size": [
+    16.0,
+    16.21,
+    16.05
+  ],
+  "pocket_residues": [
+    "F:ASP154",
+    "F:GLY150",
+    "F:HIS143",
+    "F:ILE34",
+    "F:LEU147",
+    "F:LYS146",
+    "F:TYR151"
+  ],
+  "contact_chains": [
+    "F"
+  ],
+  "n_ligand_atoms": 21
+}

@@ -1,0 +1,39 @@
+{
+  "target_id": "ETDB_T0119",
+  "gene_symbol": "IAA7",
+  "uniprot_id": "Q38825",
+  "pdb_id": "2P1O",
+  "ligand_ccd": "IHP",
+  "pocket_center": [
+    13.636,
+    -123.009,
+    -26.155
+  ],
+  "pocket_size": [
+    16.0,
+    17.08,
+    17.29
+  ],
+  "pocket_residues": [
+    "B:ARG114",
+    "B:ARG344",
+    "B:ARG401",
+    "B:ARG403",
+    "B:ARG435",
+    "B:ARG436",
+    "B:ARG484",
+    "B:ARG509",
+    "B:ASP81",
+    "B:GLU72",
+    "B:HIS78",
+    "B:LYS113",
+    "B:LYS485",
+    "B:LYS74",
+    "B:MET460",
+    "B:PHE49"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 36
+}

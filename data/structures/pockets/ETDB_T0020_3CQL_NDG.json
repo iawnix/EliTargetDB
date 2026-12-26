@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0020",
+  "gene_symbol": "P85084",
+  "uniprot_id": "P85084",
+  "pdb_id": "3CQL",
+  "ligand_ccd": "NDG",
+  "pocket_center": [
+    -24.021,
+    4.145,
+    21.775
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG215",
+    "A:ARG90",
+    "A:ASN199",
+    "A:GLN118",
+    "A:GLN211",
+    "A:GLU203",
+    "A:GLU67",
+    "A:GLU89",
+    "A:GLY113",
+    "A:HIS66",
+    "A:LYS88",
+    "A:PHE86",
+    "A:THR68",
+    "A:THR69"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 15
+}

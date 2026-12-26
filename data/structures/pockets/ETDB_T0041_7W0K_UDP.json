@@ -1,0 +1,48 @@
+{
+  "target_id": "ETDB_T0041",
+  "gene_symbol": "A0A385Z7H9",
+  "uniprot_id": "A0A385Z7H9",
+  "pdb_id": "7W0K",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    -7.96,
+    0.788,
+    -8.845
+  ],
+  "pocket_size": [
+    18.09,
+    16.51,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA285",
+    "A:ASN26",
+    "A:ASN372",
+    "A:CYS351",
+    "A:GLN353",
+    "A:GLN393",
+    "A:GLU258",
+    "A:GLU376",
+    "A:GLY23",
+    "A:GLY282",
+    "A:GLY370",
+    "A:HIS368",
+    "A:ILE284",
+    "A:LEU354",
+    "A:LYS22",
+    "A:PHE281",
+    "A:PRO352",
+    "A:SER280",
+    "A:SER283",
+    "A:SER373",
+    "A:TRP350",
+    "A:TRP371",
+    "A:TRP390",
+    "A:TYR278",
+    "A:VAL309"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

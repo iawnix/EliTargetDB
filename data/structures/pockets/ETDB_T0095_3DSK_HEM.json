@@ -1,0 +1,56 @@
+{
+  "target_id": "ETDB_T0095",
+  "gene_symbol": "CYP74A",
+  "uniprot_id": "Q96242",
+  "pdb_id": "3DSK",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    0.644,
+    26.37,
+    36.702
+  ],
+  "pocket_size": [
+    20.96,
+    18.55,
+    16.07
+  ],
+  "pocket_residues": [
+    "A:ALA317",
+    "A:ALA390",
+    "A:ALA472",
+    "A:ASN321",
+    "A:ASN457",
+    "A:ASN468",
+    "A:CYS471",
+    "A:GLN391",
+    "A:GLN470",
+    "A:GLY325",
+    "A:GLY473",
+    "A:HIS164",
+    "A:LEU137",
+    "A:LEU154",
+    "A:LEU157",
+    "A:LEU171",
+    "A:LEU175",
+    "A:LEU329",
+    "A:LYS133",
+    "A:LYS168",
+    "A:LYS469",
+    "A:MET326",
+    "A:PHE225",
+    "A:PHE476",
+    "A:PRO387",
+    "A:SER155",
+    "A:SER456",
+    "A:THR322",
+    "A:THR465",
+    "A:TRP455",
+    "A:TYR392",
+    "A:VAL388",
+    "A:VAL477"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

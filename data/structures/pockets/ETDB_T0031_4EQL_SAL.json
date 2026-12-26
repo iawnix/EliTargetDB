@@ -1,0 +1,36 @@
+{
+  "target_id": "ETDB_T0031",
+  "gene_symbol": "GH3.12",
+  "uniprot_id": "Q9LYU4",
+  "pdb_id": "4EQL",
+  "ligand_ccd": "SAL",
+  "pocket_center": [
+    35.586,
+    12.551,
+    6.088
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA160",
+    "A:ARG123",
+    "A:GLY326",
+    "A:ILE217",
+    "A:LEU116",
+    "A:PHE218",
+    "A:SER327",
+    "A:THR161",
+    "A:THR324",
+    "A:TYR112",
+    "A:TYR120",
+    "A:TYR325",
+    "A:VAL299"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 10
+}

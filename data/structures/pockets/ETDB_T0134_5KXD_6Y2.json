@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0134",
+  "gene_symbol": "A0A1D5B396",
+  "uniprot_id": "A0A1D5B396",
+  "pdb_id": "5KXD",
+  "ligand_ccd": "6Y2",
+  "pocket_center": [
+    -8.605,
+    -20.512,
+    -59.399
+  ],
+  "pocket_size": [
+    18.51,
+    22.72,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA116",
+    "A:ASN161",
+    "A:ASP117",
+    "A:GLY134",
+    "A:GLY135",
+    "A:GLY244",
+    "A:HIS249",
+    "A:LEU136",
+    "A:LEU245",
+    "A:PHE159",
+    "A:PRO133",
+    "A:SER243",
+    "A:SER246",
+    "A:TRP163"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 38
+}

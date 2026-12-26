@@ -1,0 +1,30 @@
+{
+  "target_id": "ETDB_T0145",
+  "gene_symbol": "ChiC",
+  "uniprot_id": "O81862",
+  "pdb_id": "3AQU",
+  "ligand_ccd": "FLC",
+  "pocket_center": [
+    32.223,
+    46.82,
+    46.277
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN283",
+    "A:HIS247",
+    "A:SER248",
+    "A:THR279",
+    "A:TYR290",
+    "A:TYR292",
+    "A:VAL281"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 13
+}

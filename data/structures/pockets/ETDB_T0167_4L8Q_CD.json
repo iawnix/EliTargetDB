@@ -1,0 +1,26 @@
+{
+  "target_id": "ETDB_T0167",
+  "gene_symbol": "A0A067XG71",
+  "uniprot_id": "A0A067XG71",
+  "pdb_id": "4L8Q",
+  "ligand_ccd": "CD",
+  "pocket_center": [
+    -17.402,
+    -46.195,
+    11.016
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:GLU183",
+    "A:GLU87",
+    "A:HIS180"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 1
+}

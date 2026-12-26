@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0055",
+  "gene_symbol": "At5g04720",
+  "uniprot_id": "Q9LZ25",
+  "pdb_id": "9JBN",
+  "ligand_ccd": "AMP",
+  "pocket_center": [
+    143.852,
+    143.558,
+    156.495
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    18.17
+  ],
+  "pocket_residues": [
+    "A:ARG488",
+    "A:ARG490",
+    "A:ARG493",
+    "A:ASP433",
+    "A:ASP481",
+    "A:GLY489",
+    "A:LEU436",
+    "A:LYS440",
+    "A:LYS478",
+    "A:PRO491",
+    "A:THR482",
+    "A:THR492",
+    "A:TYR473",
+    "B:ALA384",
+    "B:GLN386",
+    "B:LYS379",
+    "B:LYS380",
+    "B:PHE387",
+    "B:TYR383"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 34
+}

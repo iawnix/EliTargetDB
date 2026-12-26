@@ -1,0 +1,34 @@
+{
+  "target_id": "ETDB_T0120",
+  "gene_symbol": "Q53J09",
+  "uniprot_id": "Q53J09",
+  "pdb_id": "6FLZ",
+  "ligand_ccd": "MMA",
+  "pocket_center": [
+    -0.079,
+    -30.265,
+    38.919
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA35",
+    "A:ALA37",
+    "A:ASP39",
+    "A:GLY61",
+    "A:GLY62",
+    "A:HIS36",
+    "A:ILE38",
+    "A:LEU134",
+    "A:LEU85",
+    "A:LYS63",
+    "A:SER34"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 27
+}

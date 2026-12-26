@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0025",
+  "gene_symbol": "DIR1",
+  "uniprot_id": "Q8W453",
+  "pdb_id": "2RKN",
+  "ligand_ccd": "LP3",
+  "pocket_center": [
+    10.178,
+    8.57,
+    13.398
+  ],
+  "pocket_size": [
+    27.26,
+    17.13,
+    22.86
+  ],
+  "pocket_residues": [
+    "A:ALA62",
+    "A:ASN13",
+    "A:ASP10",
+    "A:CYS15",
+    "A:CYS44",
+    "A:CYS77",
+    "A:GLN9",
+    "A:LEU12",
+    "A:LEU35",
+    "A:LEU43",
+    "A:LEU65",
+    "A:LYS16",
+    "A:MET7",
+    "A:PHE40",
+    "A:PHE55",
+    "A:PRO66",
+    "A:PRO75",
+    "A:SER63",
+    "A:VAL19",
+    "A:VAL57"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 30
+}

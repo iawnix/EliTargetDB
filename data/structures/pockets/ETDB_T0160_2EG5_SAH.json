@@ -1,0 +1,44 @@
+{
+  "target_id": "ETDB_T0160",
+  "gene_symbol": "XMT1",
+  "uniprot_id": "A4GE69",
+  "pdb_id": "2EG5",
+  "ligand_ccd": "SAH",
+  "pocket_center": [
+    27.346,
+    89.485,
+    107.495
+  ],
+  "pocket_size": [
+    20.61,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA63",
+    "A:ASN100",
+    "A:ASN105",
+    "A:ASN25",
+    "A:ASN67",
+    "A:ASP101",
+    "A:ASP59",
+    "A:CYS157",
+    "A:CYS159",
+    "A:CYS62",
+    "A:GLY139",
+    "A:GLY61",
+    "A:LEU102",
+    "A:LEU29",
+    "A:PHE141",
+    "A:SER140",
+    "A:THR71",
+    "A:TRP162",
+    "A:TYR142",
+    "A:TYR158",
+    "A:TYR18"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 26
+}

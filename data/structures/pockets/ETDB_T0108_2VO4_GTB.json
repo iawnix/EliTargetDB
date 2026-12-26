@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0108",
+  "gene_symbol": "GSTa",
+  "uniprot_id": "O49235",
+  "pdb_id": "2VO4",
+  "ligand_ccd": "GTB",
+  "pocket_center": [
+    30.994,
+    -33.495,
+    1.333
+  ],
+  "pocket_size": [
+    16.53,
+    17.79,
+    20.68
+  ],
+  "pocket_residues": [
+    "A:ARG111",
+    "A:ARG18",
+    "A:ASP103",
+    "A:GLU66",
+    "A:ILE54",
+    "A:LEU212",
+    "A:LEU216",
+    "A:LEU37",
+    "A:LEU68",
+    "A:LYS215",
+    "A:LYS40",
+    "A:LYS52",
+    "A:LYS53",
+    "A:PHE10",
+    "A:PHE15",
+    "A:PHE208",
+    "A:PRO14",
+    "A:PRO55",
+    "A:SER13",
+    "A:SER67",
+    "A:TRP163",
+    "A:TYR107",
+    "B:LYS104"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 30
+}

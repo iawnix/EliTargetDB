@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0115",
+  "gene_symbol": "PYL1",
+  "uniprot_id": "Q8VZS8",
+  "pdb_id": "3KDJ",
+  "ligand_ccd": "A8S",
+  "pocket_center": [
+    3.034,
+    10.634,
+    15.104
+  ],
+  "pocket_size": [
+    16.0,
+    17.36,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA116",
+    "A:ALA190",
+    "A:ASN197",
+    "A:GLU121",
+    "A:GLU171",
+    "A:HIS142",
+    "A:ILE137",
+    "A:ILE194",
+    "A:LEU114",
+    "A:LEU144",
+    "A:LYS86",
+    "A:PHE135",
+    "A:PHE189",
+    "A:PHE88",
+    "A:PRO115",
+    "A:SER119",
+    "A:SER149",
+    "A:THR118",
+    "A:TYR147",
+    "A:VAL110",
+    "A:VAL193",
+    "B:TRP300"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 19
+}

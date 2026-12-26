@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0047",
+  "gene_symbol": "A0A2R2JFJ4",
+  "uniprot_id": "A0A2R2JFJ4",
+  "pdb_id": "5NLM",
+  "ligand_ccd": "IOS",
+  "pocket_center": [
+    -20.677,
+    39.218,
+    -0.181
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA393",
+    "A:ASP189",
+    "A:GLN395",
+    "A:GLU394",
+    "A:GLU88",
+    "A:HIS26",
+    "A:ILE188",
+    "A:ILE87",
+    "A:LEU123",
+    "A:LEU202",
+    "A:MET91",
+    "A:PHE124",
+    "A:PHE143",
+    "A:PHE153",
+    "A:PRO144",
+    "A:PRO190",
+    "A:SER145",
+    "A:THR149",
+    "A:TYR392"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 20
+}

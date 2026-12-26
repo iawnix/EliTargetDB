@@ -1,0 +1,30 @@
+# Python bytecode & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.venv/
+
+# Large regenerable raw caches & 3D structure dumps
+data/raw/api_cache/
+data/raw/targetome/
+data/structures/receptors/
+data/structures/ligands/
+
+# Large regenerable SQLite DB & Layer 0 proteome dumps (rebuild via pipelines/07, 08, 10)
+data/processed/elitargetdb.sqlite
+data/processed/candidate_targets_*.tsv
+data/processed/candidate_targets_*.tsv.gz
+data/processed/candidate_targets_*.fasta
+data/processed/candidate_targets_*.fasta.gz
+data/release_v1/07_targetome_priority_candidates.tsv
+data/release_v1/07_targetome_priority_candidates.fasta
+data/release_v1/08_targetome_full_viridiplantae.tsv.gz
+data/release_v1/08_targetome_full_viridiplantae.fasta.gz
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo

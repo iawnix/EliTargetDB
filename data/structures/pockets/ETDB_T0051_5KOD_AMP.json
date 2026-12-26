@@ -1,0 +1,44 @@
+{
+  "target_id": "ETDB_T0051",
+  "gene_symbol": "GH3.5",
+  "uniprot_id": "O81829",
+  "pdb_id": "5KOD",
+  "ligand_ccd": "AMP",
+  "pocket_center": [
+    29.005,
+    96.735,
+    54.264
+  ],
+  "pocket_size": [
+    17.24,
+    16.0,
+    16.35
+  ],
+  "pocket_residues": [
+    "A:ALA339",
+    "A:ARG446",
+    "A:ASP427",
+    "A:GLU342",
+    "A:GLY111",
+    "A:GLY315",
+    "A:ILE312",
+    "A:LYS457",
+    "A:MET337",
+    "A:PHE345",
+    "A:PHE443",
+    "A:SER109",
+    "A:SER110",
+    "A:SER340",
+    "A:SER341",
+    "A:THR108",
+    "A:THR314",
+    "A:TYR338",
+    "A:TYR360",
+    "A:VAL174",
+    "A:VAL425"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 23
+}

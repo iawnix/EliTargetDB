@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0032",
+  "gene_symbol": "UGT74F2",
+  "uniprot_id": "O22822",
+  "pdb_id": "5V2J",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    -12.497,
+    2.086,
+    -5.115
+  ],
+  "pocket_size": [
+    16.23,
+    16.0,
+    16.48
+  ],
+  "pocket_residues": [
+    "A:ALA270",
+    "A:ASN244",
+    "A:ASN346",
+    "A:GLN16",
+    "A:GLN327",
+    "A:GLN367",
+    "A:GLU350",
+    "A:GLY17",
+    "A:GLY272",
+    "A:GLY344",
+    "A:HIS342",
+    "A:LEU328",
+    "A:MET274",
+    "A:PRO326",
+    "A:SER273",
+    "A:SER325",
+    "A:SER347",
+    "A:THR20",
+    "A:TRP324",
+    "A:TRP345",
+    "A:TYR241",
+    "A:TYR268",
+    "A:VAL297"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

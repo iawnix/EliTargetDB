@@ -1,0 +1,53 @@
+{
+  "target_id": "ETDB_T0101",
+  "gene_symbol": "A0A087WNH2",
+  "uniprot_id": "A0A087WNH2",
+  "pdb_id": "4CUO",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    39.315,
+    15.091,
+    17.079
+  ],
+  "pocket_size": [
+    17.5,
+    21.18,
+    17.15
+  ],
+  "pocket_residues": [
+    "A:ALA168",
+    "A:ALA174",
+    "A:ALA34",
+    "A:ARG173",
+    "A:ARG31",
+    "A:ARG38",
+    "A:ARG75",
+    "A:GLN175",
+    "A:GLY172",
+    "A:HIS169",
+    "A:ILE37",
+    "A:LEU148",
+    "A:LEU162",
+    "A:LEU165",
+    "A:LEU220",
+    "A:LEU243",
+    "A:MET279",
+    "A:MET282",
+    "A:PHE152",
+    "A:PHE171",
+    "A:PHE178",
+    "A:PHE275",
+    "A:PHE41",
+    "A:PRO139",
+    "A:PRO141",
+    "A:SER140",
+    "A:SER166",
+    "A:SER35",
+    "A:SER73",
+    "A:THR245"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

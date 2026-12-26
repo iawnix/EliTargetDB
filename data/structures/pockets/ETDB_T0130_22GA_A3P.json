@@ -1,0 +1,49 @@
+{
+  "target_id": "ETDB_T0130",
+  "gene_symbol": "A0A1B6PTZ0",
+  "uniprot_id": "A0A1B6PTZ0",
+  "pdb_id": "22GA",
+  "ligand_ccd": "A3P",
+  "pocket_center": [
+    -18.118,
+    -3.775,
+    -32.907
+  ],
+  "pocket_size": [
+    16.0,
+    16.96,
+    16.12
+  ],
+  "pocket_residues": [
+    "A:ARG254",
+    "A:ARG412",
+    "A:ASP258",
+    "A:CYS384",
+    "A:GLY150",
+    "A:GLY414",
+    "A:HIS184",
+    "A:LEU146",
+    "A:LEU345",
+    "A:LEU386",
+    "A:LEU389",
+    "A:LYS148",
+    "A:LYS413",
+    "A:LYS415",
+    "A:PHE410",
+    "A:PHE411",
+    "A:PRO147",
+    "A:SER145",
+    "A:SER149",
+    "A:SER262",
+    "A:SER385",
+    "A:THR151",
+    "A:THR152",
+    "A:THR265",
+    "A:TRP153",
+    "A:TYR341"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 27
+}

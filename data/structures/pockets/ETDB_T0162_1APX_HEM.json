@@ -1,0 +1,51 @@
+{
+  "target_id": "ETDB_T0162",
+  "gene_symbol": "APX1",
+  "uniprot_id": "P48534",
+  "pdb_id": "1APX",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    16.804,
+    0.68,
+    2.003
+  ],
+  "pocket_size": [
+    20.56,
+    19.86,
+    16.13
+  ],
+  "pocket_residues": [
+    "A:ALA134",
+    "A:ALA167",
+    "A:ALA168",
+    "A:ARG172",
+    "A:ARG38",
+    "A:ASP133",
+    "A:GLY162",
+    "A:GLY166",
+    "A:GLY174",
+    "A:HIS163",
+    "A:HIS169",
+    "A:ILE165",
+    "A:LEU141",
+    "A:LEU159",
+    "A:LEU205",
+    "A:LEU35",
+    "A:LEU37",
+    "A:LYS170",
+    "A:PHE145",
+    "A:PHE175",
+    "A:PRO132",
+    "A:PRO34",
+    "A:SER160",
+    "A:SER173",
+    "A:SER207",
+    "A:TRP179",
+    "A:TRP41",
+    "A:TYR235"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

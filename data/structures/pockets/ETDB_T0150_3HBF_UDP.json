@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0150",
+  "gene_symbol": "UGT78G1",
+  "uniprot_id": "A6XNC6",
+  "pdb_id": "3HBF",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    20.859,
+    1.327,
+    -0.732
+  ],
+  "pocket_size": [
+    16.0,
+    17.58,
+    18.77
+  ],
+  "pocket_residues": [
+    "A:ALA335",
+    "A:ARG310",
+    "A:ASN356",
+    "A:GLN337",
+    "A:GLN377",
+    "A:GLU360",
+    "A:GLY24",
+    "A:GLY281",
+    "A:GLY354",
+    "A:HIS352",
+    "A:PHE374",
+    "A:PRO336",
+    "A:SER279",
+    "A:SER282",
+    "A:SER308",
+    "A:SER357",
+    "A:THR25",
+    "A:TRP334",
+    "A:TRP355",
+    "A:TYR277",
+    "A:VAL283",
+    "A:VAL338"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

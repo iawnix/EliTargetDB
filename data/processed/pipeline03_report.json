@@ -1,0 +1,48 @@
+{
+  "ortholog_expansion": {},
+  "ml_splits": {
+    "cold_target": {
+      "val": 83,
+      "train": 210,
+      "test": 41
+    },
+    "cold_scaffold": {
+      "test": 68,
+      "train": 233,
+      "val": 33
+    }
+  },
+  "db_summary": {
+    "targets_count": 108,
+    "elicitors_count": 217,
+    "interactions_count": 334,
+    "orthologs_count": 2189,
+    "ortholog_interactions_count": 3688,
+    "by_confidence_tier": {
+      "Tier1_Structural": 176,
+      "Tier1_Biophysical": 139,
+      "Tier2_GeneticBiochemical": 19
+    },
+    "by_activity_label": {
+      "true_negative": 18,
+      "active": 316
+    },
+    "prodrug_elicitors": 6,
+    "targets_by_species": {
+      "Arabidopsis thaliana": 68,
+      "Oryza sativa subsp. japonica": 10,
+      "Zea mays": 5,
+      "Sorghum bicolor": 4,
+      "Medicago truncatula": 4,
+      "Triticum aestivum": 3,
+      "Oryza sativa": 3,
+      "Glycine max": 3,
+      "Striga hermonthica": 2,
+      "Nicotiana tabacum": 2,
+      "Vitis vinifera": 1,
+      "Oryza sativa subsp. indica": 1,
+      "Nicotiana benthamiana": 1,
+      "Clarkia breweri": 1
+    }
+  }
+}

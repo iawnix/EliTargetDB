@@ -1,0 +1,57 @@
+{
+  "target_id": "ETDB_T0015",
+  "gene_symbol": "GAPC1",
+  "uniprot_id": "P25858",
+  "pdb_id": "4Z0H",
+  "ligand_ccd": "NAD",
+  "pocket_center": [
+    39.405,
+    46.575,
+    245.665
+  ],
+  "pocket_size": [
+    23.19,
+    20.79,
+    16.0
+  ],
+  "pocket_residues": [
+    "O:ALA120",
+    "O:ALA180",
+    "O:ARG10",
+    "O:ARG77",
+    "O:ASN31",
+    "O:ASN313",
+    "O:ASN6",
+    "O:ASP32",
+    "O:CYS149",
+    "O:GLU314",
+    "O:GLY12",
+    "O:GLY7",
+    "O:GLY9",
+    "O:GLY97",
+    "O:HIS176",
+    "O:ILE11",
+    "O:ILE35",
+    "O:ILE76",
+    "O:PHE34",
+    "O:PHE8",
+    "O:PHE99",
+    "O:PRO33",
+    "O:SER119",
+    "O:SER148",
+    "O:SER95",
+    "O:THR100",
+    "O:THR179",
+    "O:THR96",
+    "O:TYR317",
+    "O:VAL98",
+    "R:ASP186",
+    "R:PRO188",
+    "R:VAL185"
+  ],
+  "contact_chains": [
+    "O",
+    "R"
+  ],
+  "n_ligand_atoms": 44
+}

@@ -1,0 +1,54 @@
+{
+  "target_id": "ETDB_T0021",
+  "gene_symbol": "DOX1",
+  "uniprot_id": "Q9SGH6",
+  "pdb_id": "4HHR",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    21.755,
+    68.412,
+    4.852
+  ],
+  "pocket_size": [
+    16.0,
+    21.55,
+    21.05
+  ],
+  "pocket_residues": [
+    "A:ALA155",
+    "A:ARG387",
+    "A:ARG486",
+    "A:ARG490",
+    "A:ASN267",
+    "A:ASP167",
+    "A:GLN159",
+    "A:GLU170",
+    "A:GLU483",
+    "A:HIS168",
+    "A:HIS389",
+    "A:ILE158",
+    "A:ILE162",
+    "A:ILE166",
+    "A:ILE423",
+    "A:ILE463",
+    "A:LEU391",
+    "A:LEU392",
+    "A:LEU460",
+    "A:LEU479",
+    "A:LEU482",
+    "A:MET388",
+    "A:MET419",
+    "A:PHE112",
+    "A:PRO465",
+    "A:SER268",
+    "A:THR383",
+    "A:TRP269",
+    "A:TRP459",
+    "A:TYR386",
+    "A:VAL477"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

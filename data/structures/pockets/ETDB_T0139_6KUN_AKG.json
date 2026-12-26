@@ -1,0 +1,39 @@
+{
+  "target_id": "ETDB_T0139",
+  "gene_symbol": "DAO",
+  "uniprot_id": "Q01IX6",
+  "pdb_id": "6KUN",
+  "ligand_ccd": "AKG",
+  "pocket_center": [
+    17.583,
+    -14.975,
+    -20.802
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA246",
+    "A:ARG154",
+    "A:ARG242",
+    "A:ASN156",
+    "A:ASN214",
+    "A:ASP175",
+    "A:HIS173",
+    "A:HIS232",
+    "A:LEU182",
+    "A:LEU191",
+    "A:PHE248",
+    "A:SER244",
+    "A:THR180",
+    "A:TYR158",
+    "A:VAL170",
+    "A:VAL234"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 14
+}

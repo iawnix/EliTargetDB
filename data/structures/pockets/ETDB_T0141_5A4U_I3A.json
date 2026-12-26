@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0141",
+  "gene_symbol": "GSTF2",
+  "uniprot_id": "P46422",
+  "pdb_id": "5A4U",
+  "ligand_ccd": "I3A",
+  "pocket_center": [
+    2.806,
+    -11.097,
+    -54.945
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA162",
+    "A:ARG154",
+    "A:GLY103",
+    "A:ILE102",
+    "A:ILE99",
+    "A:LEU161",
+    "A:MET100",
+    "A:THR169",
+    "A:TYR151",
+    "A:VAL106",
+    "A:VAL150",
+    "B:PHE52",
+    "B:PHE66"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 11
+}

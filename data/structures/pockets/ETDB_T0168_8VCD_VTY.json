@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0168",
+  "gene_symbol": "CXE15",
+  "uniprot_id": "Q9FG13",
+  "pdb_id": "8VCD",
+  "ligand_ccd": "VTY",
+  "pocket_center": [
+    7.807,
+    10.823,
+    10.744
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASP168",
+    "A:GLY171",
+    "A:GLY201",
+    "A:GLY84",
+    "A:GLY85",
+    "A:GLY86",
+    "A:HIS302",
+    "A:LEU221",
+    "A:LEU226",
+    "A:LEU273",
+    "A:PHE203",
+    "A:PHE229",
+    "A:PHE87",
+    "A:SER169",
+    "A:SER170"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 14
+}

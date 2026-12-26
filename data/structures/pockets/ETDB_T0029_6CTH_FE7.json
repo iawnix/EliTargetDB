@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0029",
+  "gene_symbol": "A0A061FLD4",
+  "uniprot_id": "A0A061FLD4",
+  "pdb_id": "6CTH",
+  "ligand_ccd": "FE7",
+  "pocket_center": [
+    -4.214,
+    11.778,
+    11.402
+  ],
+  "pocket_size": [
+    19.2,
+    20.82,
+    17.2
+  ],
+  "pocket_residues": [
+    "A:ALA296",
+    "A:ALA347",
+    "A:ASN348",
+    "A:ASN398",
+    "A:ASP411",
+    "A:GLU277",
+    "A:GLU344",
+    "A:GLY276",
+    "A:GLY278",
+    "A:GLY279",
+    "A:GLY349",
+    "A:GLY410",
+    "A:LEU275",
+    "A:LYS274",
+    "A:LYS298",
+    "A:MET346",
+    "A:MET400",
+    "A:PHE345",
+    "A:SER350",
+    "A:SER397",
+    "A:TYR343",
+    "A:VAL283",
+    "A:VAL327"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 37
+}

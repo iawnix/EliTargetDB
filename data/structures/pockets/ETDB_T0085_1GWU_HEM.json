@@ -1,0 +1,55 @@
+{
+  "target_id": "ETDB_T0085",
+  "gene_symbol": "PRXC1A",
+  "uniprot_id": "P00433",
+  "pdb_id": "1GWU",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    2.403,
+    30.721,
+    46.716
+  ],
+  "pocket_size": [
+    21.23,
+    17.52,
+    16.96
+  ],
+  "pocket_residues": [
+    "A:ALA34",
+    "A:ARG31",
+    "A:ARG38",
+    "A:ARG75",
+    "A:ASN175",
+    "A:ASN72",
+    "A:GLN176",
+    "A:GLY140",
+    "A:GLY169",
+    "A:GLY173",
+    "A:HIS170",
+    "A:ILE244",
+    "A:LEU148",
+    "A:LEU163",
+    "A:LEU166",
+    "A:LEU218",
+    "A:LEU37",
+    "A:LYS174",
+    "A:MET281",
+    "A:MET284",
+    "A:PHE152",
+    "A:PHE172",
+    "A:PHE179",
+    "A:PHE221",
+    "A:PHE277",
+    "A:PHE41",
+    "A:PRO139",
+    "A:PRO141",
+    "A:SER167",
+    "A:SER246",
+    "A:SER35",
+    "A:SER73"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

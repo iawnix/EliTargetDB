@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0062",
+  "gene_symbol": "A0A978UT44",
+  "uniprot_id": "A0A978UT44",
+  "pdb_id": "8INH",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    5.856,
+    2.141,
+    34.344
+  ],
+  "pocket_size": [
+    17.41,
+    16.0,
+    18.07
+  ],
+  "pocket_residues": [
+    "B:ARG25",
+    "B:ASN364",
+    "B:CYS343",
+    "B:GLN341",
+    "B:GLN345",
+    "B:GLN385",
+    "B:GLU346",
+    "B:GLU368",
+    "B:GLY283",
+    "B:GLY362",
+    "B:HIS360",
+    "B:ILE285",
+    "B:PRO344",
+    "B:SER281",
+    "B:SER365",
+    "B:THR284",
+    "B:THR366",
+    "B:TRP342",
+    "B:TRP363",
+    "B:TRP382",
+    "B:TYR279",
+    "B:VAL310"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 25
+}

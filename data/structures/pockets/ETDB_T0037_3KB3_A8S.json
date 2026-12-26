@@ -1,0 +1,48 @@
+{
+  "target_id": "ETDB_T0037",
+  "gene_symbol": "HAB1",
+  "uniprot_id": "Q9CAJ0",
+  "pdb_id": "3KB3",
+  "ligand_ccd": "A8S",
+  "pocket_center": [
+    20.2,
+    -12.632,
+    -13.807
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    17.01
+  ],
+  "pocket_residues": [
+    "A:ALA93",
+    "A:ARG120",
+    "A:ASN173",
+    "A:GLU147",
+    "A:GLU98",
+    "A:HIS119",
+    "A:LEU121",
+    "A:LEU91",
+    "A:LYS64",
+    "A:PHE112",
+    "A:PHE165",
+    "A:PHE66",
+    "A:PRO92",
+    "A:SER126",
+    "A:SER96",
+    "A:THR95",
+    "A:TYR124",
+    "A:VAL114",
+    "A:VAL166",
+    "A:VAL169",
+    "A:VAL170",
+    "A:VAL85",
+    "A:VAL87",
+    "B:TRP385"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 19
+}

@@ -1,0 +1,53 @@
+{
+  "target_id": "ETDB_T0136",
+  "gene_symbol": "PIOX",
+  "uniprot_id": "Q2QRV3",
+  "pdb_id": "4KVL",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    17.21,
+    36.618,
+    63.043
+  ],
+  "pocket_size": [
+    17.21,
+    18.58,
+    22.79
+  ],
+  "pocket_residues": [
+    "A:ALA149",
+    "A:ARG380",
+    "A:ARG479",
+    "A:ARG483",
+    "A:ASN260",
+    "A:ASP161",
+    "A:GLN153",
+    "A:GLU164",
+    "A:GLU476",
+    "A:HIS162",
+    "A:HIS382",
+    "A:ILE152",
+    "A:ILE385",
+    "A:ILE416",
+    "A:ILE470",
+    "A:LEU384",
+    "A:LEU456",
+    "A:LEU472",
+    "A:LEU475",
+    "A:MET160",
+    "A:MET381",
+    "A:PHE106",
+    "A:PHE379",
+    "A:PHE452",
+    "A:PHE453",
+    "A:PRO458",
+    "A:SER261",
+    "A:THR376",
+    "A:TRP262",
+    "A:VAL156"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

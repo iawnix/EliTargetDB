@@ -1,0 +1,56 @@
+{
+  "target_id": "ETDB_T0126",
+  "gene_symbol": "Prx5",
+  "uniprot_id": "Q40069",
+  "pdb_id": "1BGP",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    19.11,
+    17.489,
+    15.58
+  ],
+  "pocket_size": [
+    20.18,
+    16.4,
+    19.97
+  ],
+  "pocket_residues": [
+    "A:ALA184",
+    "A:ALA41",
+    "A:ARG221",
+    "A:ARG45",
+    "A:ARG81",
+    "A:ASN77",
+    "A:GLY150",
+    "A:GLY178",
+    "A:GLY182",
+    "A:GLY42",
+    "A:HIS179",
+    "A:HIS185",
+    "A:ILE175",
+    "A:ILE181",
+    "A:ILE281",
+    "A:LEU158",
+    "A:LEU162",
+    "A:LEU172",
+    "A:LEU183",
+    "A:LEU224",
+    "A:LEU44",
+    "A:MET284",
+    "A:PHE247",
+    "A:PHE277",
+    "A:PHE48",
+    "A:PHE52",
+    "A:PRO149",
+    "A:PRO151",
+    "A:PRO76",
+    "A:SER176",
+    "A:SER187",
+    "A:SER188",
+    "A:SER249"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

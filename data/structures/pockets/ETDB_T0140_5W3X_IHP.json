@@ -1,0 +1,40 @@
+{
+  "target_id": "ETDB_T0140",
+  "gene_symbol": "RRS1",
+  "uniprot_id": "C4B7M5",
+  "pdb_id": "5W3X",
+  "ligand_ccd": "IHP",
+  "pocket_center": [
+    -26.612,
+    54.054,
+    -65.328
+  ],
+  "pocket_size": [
+    17.3,
+    16.0,
+    17.76
+  ],
+  "pocket_residues": [
+    "A:ARG208",
+    "A:ARG380",
+    "A:ARG409",
+    "A:ARG416",
+    "A:ARG419",
+    "A:ARG460",
+    "A:ASN407",
+    "A:ASP334",
+    "A:GLU411",
+    "A:HIS384",
+    "A:LEU330",
+    "A:LYS331",
+    "A:LYS383",
+    "A:LYS408",
+    "A:LYS453",
+    "A:SER327",
+    "A:VAL406"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 36
+}

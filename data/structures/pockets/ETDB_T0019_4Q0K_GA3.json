@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0019",
+  "gene_symbol": "MTR_3g055120",
+  "uniprot_id": "G7J032",
+  "pdb_id": "4Q0K",
+  "ligand_ccd": "GA3",
+  "pocket_center": [
+    2.332,
+    23.291,
+    33.929
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:GLN22",
+    "A:GLN68",
+    "A:GLU70",
+    "A:ILE26",
+    "A:ILE37",
+    "A:LEU34",
+    "A:LEU84",
+    "A:PHE103",
+    "A:PHE143",
+    "A:PHE56",
+    "A:PHE58",
+    "A:SER140",
+    "A:THR101",
+    "A:THR141",
+    "A:TYR144",
+    "A:TYR91",
+    "A:TYR99",
+    "A:VAL30",
+    "A:VAL38"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

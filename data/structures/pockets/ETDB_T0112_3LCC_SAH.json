@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0112",
+  "gene_symbol": "HOL1",
+  "uniprot_id": "Q0WP12",
+  "pdb_id": "3LCC",
+  "ligand_ccd": "SAH",
+  "pocket_center": [
+    -4.06,
+    28.018,
+    12.458
+  ],
+  "pocket_size": [
+    16.0,
+    16.81,
+    20.39
+  ],
+  "pocket_residues": [
+    "A:ALA100",
+    "A:ALA144",
+    "A:ASP123",
+    "A:ASP48",
+    "A:ASP95",
+    "A:CYS75",
+    "A:GLN49",
+    "A:GLU122",
+    "A:GLY74",
+    "A:GLY76",
+    "A:ILE96",
+    "A:LEU94",
+    "A:PHE125",
+    "A:PHE141",
+    "A:PRO73",
+    "A:SER97",
+    "A:TRP36",
+    "A:TRP40",
+    "A:TRP47",
+    "A:TYR139",
+    "A:VAL124",
+    "A:VAL140"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 26
+}

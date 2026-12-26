@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0006",
+  "gene_symbol": "COI1",
+  "uniprot_id": "O04197",
+  "pdb_id": "3OGK",
+  "ligand_ccd": "OGK",
+  "pocket_center": [
+    0.2,
+    4.377,
+    47.645
+  ],
+  "pocket_size": [
+    16.28,
+    17.1,
+    16.0
+  ],
+  "pocket_residues": [
+    "B:ALA384",
+    "B:ALA442",
+    "B:ALA86",
+    "B:ARG348",
+    "B:ARG409",
+    "B:ARG496",
+    "B:ARG85",
+    "B:GLU350",
+    "B:GLU494",
+    "B:LEU410",
+    "B:LEU469",
+    "B:LEU91",
+    "B:PHE89",
+    "B:TRP519",
+    "B:TYR382",
+    "B:TYR386",
+    "B:TYR444",
+    "B:VAL385",
+    "B:VAL411",
+    "Q:ARG205",
+    "Q:ARG206"
+  ],
+  "contact_chains": [
+    "B",
+    "Q"
+  ],
+  "n_ligand_atoms": 23
+}

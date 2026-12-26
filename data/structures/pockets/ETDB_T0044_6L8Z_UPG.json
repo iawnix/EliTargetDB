@@ -1,0 +1,51 @@
+{
+  "target_id": "ETDB_T0044",
+  "gene_symbol": "UGT74AC1",
+  "uniprot_id": "K7NBW3",
+  "pdb_id": "6L8Z",
+  "ligand_ccd": "UPG",
+  "pocket_center": [
+    35.78,
+    22.481,
+    14.08
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    22.52
+  ],
+  "pocket_residues": [
+    "A:ALA371",
+    "A:ASN352",
+    "A:ASN376",
+    "A:ASP372",
+    "A:CYS331",
+    "A:CYS349",
+    "A:GLN134",
+    "A:GLN333",
+    "A:GLN373",
+    "A:GLU356",
+    "A:GLY277",
+    "A:GLY350",
+    "A:HIS18",
+    "A:HIS348",
+    "A:LEU279",
+    "A:LEU334",
+    "A:SER275",
+    "A:SER278",
+    "A:SER332",
+    "A:SER353",
+    "A:THR354",
+    "A:TRP330",
+    "A:TRP351",
+    "A:TRP370",
+    "A:TYR247",
+    "A:TYR273",
+    "A:VAL280",
+    "A:VAL304"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 36
+}

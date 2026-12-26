@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0171",
+  "gene_symbol": "UGT71A14",
+  "uniprot_id": "B6EWZ1",
+  "pdb_id": "8W53",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    1.509,
+    -16.753,
+    24.87
+  ],
+  "pocket_size": [
+    16.0,
+    17.67,
+    16.82
+  ],
+  "pocket_residues": [
+    "B:ALA351",
+    "B:ASN372",
+    "B:CYS282",
+    "B:GLN353",
+    "B:GLN393",
+    "B:GLU376",
+    "B:GLY18",
+    "B:GLY284",
+    "B:GLY286",
+    "B:GLY349",
+    "B:GLY370",
+    "B:HIS368",
+    "B:ILE17",
+    "B:LEU354",
+    "B:PRO352",
+    "B:SER285",
+    "B:SER311",
+    "B:SER373",
+    "B:THR374",
+    "B:TRP350",
+    "B:TRP371",
+    "B:TYR390"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 25
+}

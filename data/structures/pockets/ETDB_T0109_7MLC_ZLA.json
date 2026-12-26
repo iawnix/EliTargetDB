@@ -1,0 +1,49 @@
+{
+  "target_id": "ETDB_T0109",
+  "gene_symbol": "PYL10",
+  "uniprot_id": "Q8H1R0",
+  "pdb_id": "7MLC",
+  "ligand_ccd": "ZLA",
+  "pocket_center": [
+    -9.302,
+    6.156,
+    13.119
+  ],
+  "pocket_size": [
+    19.19,
+    19.46,
+    16.16
+  ],
+  "pocket_residues": [
+    "A:ALA85",
+    "A:ARG112",
+    "A:ARG75",
+    "A:ASN147",
+    "A:ASN163",
+    "A:GLU137",
+    "A:GLU151",
+    "A:GLU90",
+    "A:HIS111",
+    "A:ILE106",
+    "A:ILE160",
+    "A:ILE59",
+    "A:LEU113",
+    "A:LEU159",
+    "A:LEU79",
+    "A:LEU83",
+    "A:LYS56",
+    "A:LYS87",
+    "A:PHE155",
+    "A:PHE58",
+    "A:PRO144",
+    "A:PRO84",
+    "A:SER88",
+    "A:THR152",
+    "A:TYR116",
+    "A:VAL156"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 44
+}

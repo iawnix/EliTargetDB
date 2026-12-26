@@ -1,0 +1,39 @@
+{
+  "target_id": "ETDB_T0106",
+  "gene_symbol": "LDOX",
+  "uniprot_id": "Q96323",
+  "pdb_id": "1GP6",
+  "ligand_ccd": "QUE",
+  "pocket_center": [
+    14.81,
+    26.709,
+    2.7
+  ],
+  "pocket_size": [
+    17.45,
+    17.15,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN115",
+    "A:ASP234",
+    "A:GLN117",
+    "A:GLU306",
+    "A:HIS232",
+    "A:ILE122",
+    "A:LYS128",
+    "A:LYS213",
+    "A:PHE144",
+    "A:PHE304",
+    "A:PHE334",
+    "A:SER236",
+    "A:THR233",
+    "A:THR239",
+    "A:TYR142",
+    "A:VAL235"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 22
+}

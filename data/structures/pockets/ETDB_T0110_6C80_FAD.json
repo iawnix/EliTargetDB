@@ -1,0 +1,60 @@
+{
+  "target_id": "ETDB_T0110",
+  "gene_symbol": "ckx7",
+  "uniprot_id": "A0A0U1ZL01",
+  "pdb_id": "6C80",
+  "ligand_ccd": "FAD",
+  "pocket_center": [
+    166.379,
+    19.258,
+    396.476
+  ],
+  "pocket_size": [
+    17.16,
+    26.15,
+    21.04
+  ],
+  "pocket_residues": [
+    "A:ALA110",
+    "A:ALA517",
+    "A:ALA98",
+    "A:ALA99",
+    "A:ARG100",
+    "A:ASN102",
+    "A:ASN180",
+    "A:ASP168",
+    "A:GLN109",
+    "A:GLN520",
+    "A:GLY101",
+    "A:GLY103",
+    "A:GLY144",
+    "A:GLY175",
+    "A:GLY176",
+    "A:GLY182",
+    "A:GLY229",
+    "A:GLY232",
+    "A:HIS104",
+    "A:ILE234",
+    "A:LEU172",
+    "A:LEU228",
+    "A:LEU483",
+    "A:MET120",
+    "A:PHE62",
+    "A:SER105",
+    "A:SER179",
+    "A:SER184",
+    "A:THR167",
+    "A:THR173",
+    "A:THR177",
+    "A:TRP378",
+    "A:TRP384",
+    "A:TYR169",
+    "A:TYR482",
+    "A:VAL183",
+    "A:VAL233"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 53
+}

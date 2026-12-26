@@ -1,0 +1,40 @@
+{
+  "target_id": "ETDB_T0188",
+  "gene_symbol": "FRAA3",
+  "uniprot_id": "D0E0C7",
+  "pdb_id": "4C94",
+  "ligand_ccd": "KXN",
+  "pocket_center": [
+    -43.902,
+    -21.866,
+    -1.687
+  ],
+  "pocket_size": [
+    18.75,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA27",
+    "A:ALA38",
+    "A:ARG139",
+    "A:ASP28",
+    "A:ASP90",
+    "A:GLY62",
+    "A:HIS70",
+    "A:ILE31",
+    "A:ILE57",
+    "A:ILE86",
+    "A:LEU143",
+    "A:LEU59",
+    "A:PHE23",
+    "A:SER63",
+    "A:TYR84",
+    "A:VAL39",
+    "A:VAL68"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 21
+}

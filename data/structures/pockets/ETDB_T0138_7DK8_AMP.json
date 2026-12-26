@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0138",
+  "gene_symbol": "GH3.8",
+  "uniprot_id": "A3BLS0",
+  "pdb_id": "7DK8",
+  "ligand_ccd": "AMP",
+  "pocket_center": [
+    36.197,
+    28.933,
+    32.336
+  ],
+  "pocket_size": [
+    16.28,
+    16.17,
+    16.56
+  ],
+  "pocket_residues": [
+    "A:ALA316",
+    "A:ALA339",
+    "A:ARG434",
+    "A:ARG435",
+    "A:ASP416",
+    "A:GLU342",
+    "A:GLY111",
+    "A:GLY315",
+    "A:ILE312",
+    "A:LYS446",
+    "A:MET337",
+    "A:PHE345",
+    "A:PHE432",
+    "A:SER109",
+    "A:SER110",
+    "A:SER340",
+    "A:SER341",
+    "A:THR108",
+    "A:THR314",
+    "A:TYR338",
+    "A:TYR360",
+    "A:VAL174",
+    "A:VAL414"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 35
+}

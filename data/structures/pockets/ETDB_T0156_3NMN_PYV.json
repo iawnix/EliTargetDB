@@ -1,0 +1,44 @@
+{
+  "target_id": "ETDB_T0156",
+  "gene_symbol": "ABI1",
+  "uniprot_id": "P49597",
+  "pdb_id": "3NMN",
+  "ligand_ccd": "PYV",
+  "pocket_center": [
+    -7.15,
+    -5.952,
+    15.351
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA116",
+    "A:ALA190",
+    "A:ASN197",
+    "A:GLU121",
+    "A:HIS142",
+    "A:HIS87",
+    "A:ILE137",
+    "A:ILE194",
+    "A:ILE89",
+    "A:LEU114",
+    "A:LEU144",
+    "A:LYS86",
+    "A:PHE135",
+    "A:PHE189",
+    "A:PHE88",
+    "A:PRO115",
+    "A:SER119",
+    "A:TYR147",
+    "A:VAL108",
+    "A:VAL110",
+    "A:VAL193"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 22
+}

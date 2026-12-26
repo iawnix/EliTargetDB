@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0170",
+  "gene_symbol": "HI4'OMT",
+  "uniprot_id": "Q29U70",
+  "pdb_id": "1ZGA",
+  "ligand_ccd": "SAH",
+  "pocket_center": [
+    102.05,
+    71.994,
+    13.803
+  ],
+  "pocket_size": [
+    16.0,
+    18.48,
+    18.51
+  ],
+  "pocket_residues": [
+    "A:ASP205",
+    "A:ASP230",
+    "A:ASP250",
+    "A:ASP269",
+    "A:GLN231",
+    "A:GLY207",
+    "A:GLY208",
+    "A:GLY209",
+    "A:GLY249",
+    "A:LYS264",
+    "A:MET251",
+    "A:PHE229",
+    "A:PHE252",
+    "A:TRP265",
+    "A:TRP270",
+    "A:VAL206",
+    "A:VAL213",
+    "A:VAL234",
+    "A:VAL266"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 26
+}

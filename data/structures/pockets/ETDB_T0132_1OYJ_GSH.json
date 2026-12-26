@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0132",
+  "gene_symbol": "GSTU1",
+  "uniprot_id": "A2XMN2",
+  "pdb_id": "1OYJ",
+  "ligand_ccd": "GSH",
+  "pocket_center": [
+    38.62,
+    8.702,
+    39.514
+  ],
+  "pocket_size": [
+    16.07,
+    18.78,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG20",
+    "A:ARG54",
+    "A:ASP112",
+    "A:GLU68",
+    "A:ILE56",
+    "A:LEU39",
+    "A:LEU70",
+    "A:LYS42",
+    "A:LYS55",
+    "A:PHE12",
+    "A:PHE17",
+    "A:PRO16",
+    "A:PRO57",
+    "A:SER15",
+    "A:SER69",
+    "A:TYR116",
+    "B:ARG113"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 20
+}

@@ -1,0 +1,40 @@
+{
+  "target_id": "ETDB_T0104",
+  "gene_symbol": "A0A171NYA8",
+  "uniprot_id": "A0A171NYA8",
+  "pdb_id": "8H3J",
+  "ligand_ccd": "Q3V",
+  "pocket_center": [
+    18.342,
+    -5.496,
+    -1.031
+  ],
+  "pocket_size": [
+    21.64,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA138",
+    "A:ALA93",
+    "A:ASP105",
+    "A:ASP134",
+    "A:GLY141",
+    "A:ILE142",
+    "A:LEU8",
+    "A:MET118",
+    "A:MET145",
+    "A:PHE24",
+    "A:PHE67",
+    "A:PRO137",
+    "A:PRO66",
+    "A:TYR103",
+    "A:TYR122",
+    "A:TYR86",
+    "A:VAL135"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

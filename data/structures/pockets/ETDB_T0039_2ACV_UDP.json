@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0039",
+  "gene_symbol": "Q5IFH7",
+  "uniprot_id": "Q5IFH7",
+  "pdb_id": "2ACV",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    32.435,
+    27.025,
+    34.933
+  ],
+  "pocket_size": [
+    16.0,
+    18.12,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA340",
+    "A:ASN361",
+    "A:CYS282",
+    "A:GLN342",
+    "A:GLN382",
+    "A:GLU365",
+    "A:GLY21",
+    "A:GLY284",
+    "A:GLY338",
+    "A:GLY359",
+    "A:HIS357",
+    "A:ILE20",
+    "A:ILE363",
+    "A:MET286",
+    "A:PRO341",
+    "A:SER285",
+    "A:SER312",
+    "A:SER362",
+    "A:TRP339",
+    "A:TRP360",
+    "A:TYR379",
+    "A:VAL343"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

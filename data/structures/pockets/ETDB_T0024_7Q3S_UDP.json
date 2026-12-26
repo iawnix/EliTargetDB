@@ -1,0 +1,50 @@
+{
+  "target_id": "ETDB_T0024",
+  "gene_symbol": "B4FG90",
+  "uniprot_id": "B4FG90",
+  "pdb_id": "7Q3S",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    -7.197,
+    0.759,
+    -26.407
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    19.15
+  ],
+  "pocket_residues": [
+    "A:ALA356",
+    "A:ARG294",
+    "A:ARG321",
+    "A:ASN377",
+    "A:CYS290",
+    "A:GLN358",
+    "A:GLN398",
+    "A:GLU381",
+    "A:GLY18",
+    "A:GLY292",
+    "A:GLY375",
+    "A:HIS373",
+    "A:LEU362",
+    "A:PHE291",
+    "A:PRO22",
+    "A:PRO357",
+    "A:SER293",
+    "A:SER319",
+    "A:SER354",
+    "A:SER378",
+    "A:THR379",
+    "A:TRP355",
+    "A:TRP376",
+    "A:TYR395",
+    "A:VAL17",
+    "A:VAL21",
+    "A:VAL359"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 36
+}

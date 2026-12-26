@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0103",
+  "gene_symbol": "A0A1B6PFV1",
+  "uniprot_id": "A0A1B6PFV1",
+  "pdb_id": "7VB8",
+  "ligand_ccd": "STL",
+  "pocket_center": [
+    4.84,
+    19.916,
+    -31.314
+  ],
+  "pocket_size": [
+    16.0,
+    17.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:LEU28",
+    "B:ASP283",
+    "B:GLU328",
+    "B:HIS282",
+    "B:ILE144",
+    "B:LEU140",
+    "B:LEU329",
+    "B:MET143",
+    "B:MET175",
+    "B:MET193",
+    "B:MET333",
+    "B:PHE189",
+    "B:PHE337",
+    "B:THR332",
+    "B:THR336",
+    "B:TRP279",
+    "B:TYR311"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 17
+}

@@ -1,0 +1,31 @@
+{
+  "target_id": "ETDB_T0033",
+  "gene_symbol": "PYL2",
+  "uniprot_id": "O80992",
+  "pdb_id": "3KAZ",
+  "ligand_ccd": "BU2",
+  "pocket_center": [
+    -21.475,
+    2.165,
+    -19.225
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN173",
+    "A:GLU118",
+    "A:LEU121",
+    "A:LYS64",
+    "A:PHE165",
+    "A:TYR124",
+    "A:VAL166",
+    "A:VAL169"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 6
+}

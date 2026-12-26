@@ -1,0 +1,39 @@
+{
+  "target_id": "ETDB_T0097",
+  "gene_symbol": "A0A6M6R659",
+  "uniprot_id": "A0A6M6R659",
+  "pdb_id": "7UOD",
+  "ligand_ccd": "DBB",
+  "pocket_center": [
+    21.658,
+    12.605,
+    -6.181
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA125",
+    "A:ASN124",
+    "A:HIS180",
+    "A:ILE181",
+    "A:LEU115",
+    "A:LEU126",
+    "A:LYS114",
+    "A:PRO178",
+    "A:SER113",
+    "A:TRP88",
+    "A:VAL179",
+    "B:ASP139",
+    "B:GLN137",
+    "B:PHE130",
+    "B:VAL129"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 7
+}

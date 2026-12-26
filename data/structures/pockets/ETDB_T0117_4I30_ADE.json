@@ -1,0 +1,30 @@
+{
+  "target_id": "ETDB_T0117",
+  "gene_symbol": "P81460",
+  "uniprot_id": "P81460",
+  "pdb_id": "4I30",
+  "ligand_ccd": "ADE",
+  "pocket_center": [
+    -10.933,
+    -28.549,
+    -22.172
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG228",
+    "A:ASN14",
+    "A:ASP16",
+    "A:ILE17",
+    "A:PRO13",
+    "A:THR15",
+    "A:TYR12"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 10
+}

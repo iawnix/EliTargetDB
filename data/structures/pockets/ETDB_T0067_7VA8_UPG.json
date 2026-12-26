@@ -1,0 +1,55 @@
+{
+  "target_id": "ETDB_T0067",
+  "gene_symbol": "CGT",
+  "uniprot_id": "A0A0M4KE44",
+  "pdb_id": "7VA8",
+  "ligand_ccd": "UPG",
+  "pocket_center": [
+    -15.783,
+    34.559,
+    -5.696
+  ],
+  "pocket_size": [
+    22.7,
+    16.0,
+    16.43
+  ],
+  "pocket_residues": [
+    "A:ARG282",
+    "A:ARG29",
+    "A:ASN342",
+    "A:ASN345",
+    "A:ASN365",
+    "A:ASN389",
+    "A:ASP385",
+    "A:GLN346",
+    "A:GLN347",
+    "A:GLN386",
+    "A:GLU369",
+    "A:GLY22",
+    "A:GLY280",
+    "A:GLY362",
+    "A:GLY363",
+    "A:HIS23",
+    "A:HIS361",
+    "A:MET21",
+    "A:PHE279",
+    "A:PHE383",
+    "A:SER144",
+    "A:SER278",
+    "A:SER281",
+    "A:SER366",
+    "A:SER367",
+    "A:THR143",
+    "A:THR25",
+    "A:TRP343",
+    "A:TRP364",
+    "A:TYR276",
+    "A:VAL307",
+    "A:VAL344"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 36
+}

@@ -1,0 +1,22 @@
+{
+  "targets_count": 17,
+  "elicitors_count": 24,
+  "interactions_count": 32,
+  "orthologs_count": 0,
+  "ortholog_interactions_count": 0,
+  "by_confidence_tier": {
+    "Tier1_Biophysical": 23,
+    "Tier1_Structural": 5,
+    "Tier2_GeneticBiochemical": 4
+  },
+  "by_activity_label": {
+    "true_negative": 4,
+    "active": 28
+  },
+  "prodrug_elicitors": 6,
+  "targets_by_species": {
+    "Arabidopsis thaliana": 14,
+    "Nicotiana tabacum": 2,
+    "Oryza sativa": 1
+  }
+}

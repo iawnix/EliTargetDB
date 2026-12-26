@@ -1,0 +1,55 @@
+{
+  "target_id": "ETDB_T0079",
+  "gene_symbol": "C5WNL8",
+  "uniprot_id": "C5WNL8",
+  "pdb_id": "8DJT",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    30.072,
+    30.772,
+    64.688
+  ],
+  "pocket_size": [
+    20.23,
+    20.82,
+    19.26
+  ],
+  "pocket_residues": [
+    "A:ALA134",
+    "A:ALA33",
+    "A:ARG167",
+    "A:ARG172",
+    "A:ARG38",
+    "A:ASP133",
+    "A:CYS168",
+    "A:GLY162",
+    "A:GLY166",
+    "A:GLY174",
+    "A:HIS163",
+    "A:HIS169",
+    "A:HIS239",
+    "A:ILE156",
+    "A:LEU141",
+    "A:LEU159",
+    "A:LEU165",
+    "A:LEU205",
+    "A:LEU211",
+    "A:LEU242",
+    "A:LEU35",
+    "A:LEU37",
+    "A:PHE145",
+    "A:PHE175",
+    "A:PRO132",
+    "A:PRO34",
+    "A:SER160",
+    "A:SER173",
+    "A:SER207",
+    "A:TRP179",
+    "A:TRP41",
+    "A:TYR235"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 73
+}

@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0026",
+  "gene_symbol": "JAR1",
+  "uniprot_id": "Q9SKE2",
+  "pdb_id": "5ECM",
+  "ligand_ccd": "JAA",
+  "pocket_center": [
+    -23.964,
+    44.716,
+    143.685
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN120",
+    "A:ASP329",
+    "A:GLU533",
+    "A:GLY331",
+    "A:GLY537",
+    "A:HIS328",
+    "A:HIS534",
+    "A:ILE304",
+    "A:LEU124",
+    "A:LEU538",
+    "A:PHE125",
+    "A:PHE220",
+    "A:SER332",
+    "A:THR121",
+    "A:TRP336",
+    "A:TYR170",
+    "A:TYR330",
+    "A:VAL222"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 15
+}

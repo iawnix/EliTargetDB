@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0091",
+  "gene_symbol": "NMT2",
+  "uniprot_id": "Q944H0",
+  "pdb_id": "5WP5",
+  "ligand_ccd": "SAH",
+  "pocket_center": [
+    0.552,
+    9.583,
+    -51.186
+  ],
+  "pocket_size": [
+    18.6,
+    16.0,
+    17.84
+  ],
+  "pocket_residues": [
+    "A:ALA337",
+    "A:ARG355",
+    "A:ASP288",
+    "A:ASP312",
+    "A:ASP338",
+    "A:ASP356",
+    "A:CYS291",
+    "A:CYS339",
+    "A:GLY261",
+    "A:GLY290",
+    "A:GLY292",
+    "A:HIS360",
+    "A:ILE311",
+    "A:ILE361",
+    "A:LEU313",
+    "A:MET317",
+    "A:SER264",
+    "A:SER314",
+    "A:THR340",
+    "A:THR357",
+    "A:TYR262",
+    "A:VAL263"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 26
+}

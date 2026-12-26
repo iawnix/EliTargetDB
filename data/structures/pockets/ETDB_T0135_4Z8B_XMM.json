@@ -1,0 +1,30 @@
+{
+  "target_id": "ETDB_T0135",
+  "gene_symbol": "P08902",
+  "uniprot_id": "P08902",
+  "pdb_id": "4Z8B",
+  "ligand_ccd": "XMM",
+  "pocket_center": [
+    24.074,
+    -7.879,
+    29.739
+  ],
+  "pocket_size": [
+    16.71,
+    17.62,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA58",
+    "A:ARG60",
+    "A:ASN83",
+    "A:ASP78",
+    "A:ASP80",
+    "A:LYS59",
+    "A:VAL79"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 38
+}

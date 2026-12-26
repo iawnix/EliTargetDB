@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0163",
+  "gene_symbol": "COMT1-2",
+  "uniprot_id": "D8QX33",
+  "pdb_id": "9WAM",
+  "ligand_ccd": "SAH",
+  "pocket_center": [
+    17.488,
+    35.624,
+    -4.345
+  ],
+  "pocket_size": [
+    18.14,
+    18.62,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASP196",
+    "A:ASP221",
+    "A:ASP241",
+    "A:ASP260",
+    "A:GLY198",
+    "A:GLY199",
+    "A:GLY200",
+    "A:GLY240",
+    "A:HIS167",
+    "A:ILE257",
+    "A:LEU222",
+    "A:LYS255",
+    "A:MET170",
+    "A:MET242",
+    "A:PHE153",
+    "A:PHE166",
+    "A:PHE220",
+    "A:PHE243",
+    "A:SER171",
+    "A:SER174",
+    "A:SER204",
+    "A:TRP256",
+    "A:TRP261",
+    "A:VAL225"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 26
+}

@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0064",
+  "gene_symbol": "TIR1",
+  "uniprot_id": "Q570C0",
+  "pdb_id": "3C6N",
+  "ligand_ccd": "IHP",
+  "pocket_center": [
+    -2.028,
+    1.019,
+    34.377
+  ],
+  "pocket_size": [
+    16.0,
+    16.95,
+    17.41
+  ],
+  "pocket_residues": [
+    "B:ARG114",
+    "B:ARG344",
+    "B:ARG401",
+    "B:ARG403",
+    "B:ARG435",
+    "B:ARG436",
+    "B:ARG484",
+    "B:ARG509",
+    "B:ASP81",
+    "B:HIS78",
+    "B:LYS113",
+    "B:LYS485",
+    "B:LYS74",
+    "B:MET460",
+    "B:PHE49"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 36
+}

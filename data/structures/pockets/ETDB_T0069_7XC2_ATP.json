@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0069",
+  "gene_symbol": "A0A5B0N367",
+  "uniprot_id": "A0A5B0N367",
+  "pdb_id": "7XC2",
+  "ligand_ccd": "ATP",
+  "pocket_center": [
+    216.115,
+    231.456,
+    141.841
+  ],
+  "pocket_size": [
+    16.0,
+    20.76,
+    16.81
+  ],
+  "pocket_residues": [
+    "C:ALA160",
+    "C:ARG157",
+    "C:ARG311",
+    "C:ARG344",
+    "C:GLU167",
+    "C:GLY170",
+    "C:GLY202",
+    "C:GLY203",
+    "C:GLY205",
+    "C:ILE171",
+    "C:ILE375",
+    "C:ILE416",
+    "C:LEU168",
+    "C:LEU204",
+    "C:LEU332",
+    "C:LEU340",
+    "C:LEU372",
+    "C:LYS206",
+    "C:PHE201",
+    "C:PRO371",
+    "C:THR163",
+    "C:THR207",
+    "C:THR208",
+    "C:VAL169"
+  ],
+  "contact_chains": [
+    "C"
+  ],
+  "n_ligand_atoms": 31
+}

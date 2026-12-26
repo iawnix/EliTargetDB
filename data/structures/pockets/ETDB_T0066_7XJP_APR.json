@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0066",
+  "gene_symbol": "SAG101",
+  "uniprot_id": "Q4F883",
+  "pdb_id": "7XJP",
+  "ligand_ccd": "APR",
+  "pocket_center": [
+    143.157,
+    102.26,
+    121.24
+  ],
+  "pocket_size": [
+    18.52,
+    19.42,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG425",
+    "A:ARG475",
+    "A:ASN422",
+    "A:ASN472",
+    "A:ASP469",
+    "A:GLY489",
+    "A:HIS476",
+    "A:ILE470",
+    "A:LYS478",
+    "A:PRO491",
+    "A:TYR473",
+    "A:TYR485",
+    "B:ALA305",
+    "B:ASN380",
+    "B:ASP436",
+    "B:GLU308",
+    "B:LEU437",
+    "B:LEU438",
+    "B:LYS301",
+    "B:LYS311",
+    "B:MET304",
+    "B:MET384",
+    "B:SER377"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 35
+}

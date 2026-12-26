@@ -1,0 +1,39 @@
+{
+  "target_id": "ETDB_T0073",
+  "gene_symbol": "MED15A",
+  "uniprot_id": "F4I171",
+  "pdb_id": "9ZJN",
+  "ligand_ccd": "SAL",
+  "pocket_center": [
+    161.61,
+    154.785,
+    199.975
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "B:ALA436",
+    "B:ALA444",
+    "B:ALA447",
+    "B:ARG432",
+    "B:CYS511",
+    "B:GLU443",
+    "B:GLY504",
+    "B:LEU515",
+    "B:LYS505",
+    "B:MET448",
+    "B:PHE440",
+    "B:PHE508",
+    "B:SER512",
+    "B:THR500",
+    "B:VAL433",
+    "B:VAL501"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 15
+}

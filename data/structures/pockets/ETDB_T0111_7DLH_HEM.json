@@ -1,0 +1,53 @@
+{
+  "target_id": "ETDB_T0111",
+  "gene_symbol": "A0A3L6SKP5",
+  "uniprot_id": "A0A3L6SKP5",
+  "pdb_id": "7DLH",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    38.286,
+    39.002,
+    69.263
+  ],
+  "pocket_size": [
+    18.6,
+    19.4,
+    20.35
+  ],
+  "pocket_residues": [
+    "A:ALA47",
+    "A:ARG227",
+    "A:ARG51",
+    "A:ARG87",
+    "A:ASN83",
+    "A:GLY184",
+    "A:GLY188",
+    "A:GLY190",
+    "A:GLY44",
+    "A:GLY48",
+    "A:HIS185",
+    "A:HIS191",
+    "A:ILE187",
+    "A:LEU164",
+    "A:LEU181",
+    "A:LEU189",
+    "A:LEU230",
+    "A:LEU50",
+    "A:MET287",
+    "A:MET290",
+    "A:PHE253",
+    "A:PHE283",
+    "A:PHE54",
+    "A:PRO155",
+    "A:PRO156",
+    "A:PRO157",
+    "A:PRO82",
+    "A:SER182",
+    "A:SER194",
+    "A:SER255"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

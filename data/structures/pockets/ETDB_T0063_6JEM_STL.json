@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0063",
+  "gene_symbol": "PaGT2",
+  "uniprot_id": "B5MGN7",
+  "pdb_id": "6JEM",
+  "ligand_ccd": "STL",
+  "pocket_center": [
+    14.711,
+    23.238,
+    29.005
+  ],
+  "pocket_size": [
+    16.0,
+    19.07,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA384",
+    "A:CYS142",
+    "A:GLU385",
+    "A:GLU82",
+    "A:HIS18",
+    "A:HIS81",
+    "A:LEU116",
+    "A:LEU146",
+    "A:LEU195",
+    "A:PHE117",
+    "A:PHE136",
+    "A:PRO183",
+    "A:SER138",
+    "A:THR137",
+    "A:VAL181"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 17
+}

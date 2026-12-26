@@ -1,0 +1,54 @@
+{
+  "target_id": "ETDB_T0127",
+  "gene_symbol": "PER59",
+  "uniprot_id": "Q39034",
+  "pdb_id": "1QGJ",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    21.69,
+    29.391,
+    42.984
+  ],
+  "pocket_size": [
+    20.2,
+    19.28,
+    18.56
+  ],
+  "pocket_residues": [
+    "A:ALA164",
+    "A:ALA170",
+    "A:ALA34",
+    "A:ARG31",
+    "A:ARG38",
+    "A:ARG72",
+    "A:ASN69",
+    "A:GLN169",
+    "A:GLY168",
+    "A:HIS165",
+    "A:ILE144",
+    "A:ILE37",
+    "A:LEU161",
+    "A:LEU216",
+    "A:LEU239",
+    "A:LYS171",
+    "A:MET277",
+    "A:MET280",
+    "A:PHE148",
+    "A:PHE167",
+    "A:PHE273",
+    "A:PHE41",
+    "A:PRO135",
+    "A:PRO137",
+    "A:SER136",
+    "A:SER162",
+    "A:SER241",
+    "A:SER35",
+    "A:SER70",
+    "A:VAL158",
+    "A:VAL174"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

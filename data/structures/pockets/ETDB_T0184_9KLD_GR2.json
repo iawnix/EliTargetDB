@@ -1,0 +1,33 @@
+{
+  "target_id": "ETDB_T0184",
+  "gene_symbol": "SMAX1",
+  "uniprot_id": "Q9FHH2",
+  "pdb_id": "9KLD",
+  "ligand_ccd": "GR2",
+  "pocket_center": [
+    139.041,
+    135.741,
+    97.419
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:GLY25",
+    "A:HIS246",
+    "A:HIS94",
+    "A:ILE193",
+    "A:LEU178",
+    "A:MET96",
+    "A:SER95",
+    "A:THR177",
+    "A:TYR174",
+    "A:TYR26"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 7
+}

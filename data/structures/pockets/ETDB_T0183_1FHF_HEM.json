@@ -1,0 +1,52 @@
+{
+  "target_id": "ETDB_T0183",
+  "gene_symbol": "Ep",
+  "uniprot_id": "O22443",
+  "pdb_id": "1FHF",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    -2.287,
+    54.215,
+    -2.408
+  ],
+  "pocket_size": [
+    16.0,
+    21.46,
+    17.05
+  ],
+  "pocket_residues": [
+    "A:ALA140",
+    "A:ALA174",
+    "A:ALA34",
+    "A:ARG173",
+    "A:ARG175",
+    "A:ARG31",
+    "A:ARG38",
+    "A:ARG75",
+    "A:GLY168",
+    "A:GLY172",
+    "A:HIS169",
+    "A:LEU148",
+    "A:LEU162",
+    "A:LEU165",
+    "A:LEU220",
+    "A:LEU243",
+    "A:MET279",
+    "A:MET37",
+    "A:PHE152",
+    "A:PHE171",
+    "A:PHE275",
+    "A:PHE41",
+    "A:PRO139",
+    "A:PRO141",
+    "A:SER166",
+    "A:SER245",
+    "A:SER35",
+    "A:SER73",
+    "A:THR178"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

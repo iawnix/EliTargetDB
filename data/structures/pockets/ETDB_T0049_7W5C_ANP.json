@@ -1,0 +1,49 @@
+{
+  "target_id": "ETDB_T0049",
+  "gene_symbol": "MKK1",
+  "uniprot_id": "Q94A06",
+  "pdb_id": "7W5C",
+  "ligand_ccd": "ANP",
+  "pocket_center": [
+    58.844,
+    40.025,
+    32.443
+  ],
+  "pocket_size": [
+    17.96,
+    19.16,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA53",
+    "A:ALA70",
+    "A:ARG51",
+    "A:ARG86",
+    "A:ASN174",
+    "A:ASP130",
+    "A:ASP169",
+    "A:ASP187",
+    "A:GLN133",
+    "A:GLU125",
+    "A:GLU90",
+    "A:GLY50",
+    "A:GLY52",
+    "A:GLY55",
+    "A:ILE103",
+    "A:ILE49",
+    "A:LEU126",
+    "A:LEU176",
+    "A:LYS171",
+    "A:LYS72",
+    "A:MET127",
+    "A:SER173",
+    "A:THR129",
+    "A:TYR124",
+    "A:TYR54",
+    "A:VAL57"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 31
+}

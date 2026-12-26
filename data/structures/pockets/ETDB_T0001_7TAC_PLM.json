@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0001",
+  "gene_symbol": "NPR1",
+  "uniprot_id": "P93002",
+  "pdb_id": "7TAC",
+  "ligand_ccd": "PLM",
+  "pocket_center": [
+    149.502,
+    231.893,
+    231.783
+  ],
+  "pocket_size": [
+    16.0,
+    17.51,
+    20.42
+  ],
+  "pocket_residues": [
+    "C:ALA355",
+    "C:ARG236",
+    "C:ARG339",
+    "C:GLY247",
+    "C:GLY248",
+    "C:GLY358",
+    "C:LEU215",
+    "C:LEU254",
+    "C:LEU255",
+    "C:LEU343",
+    "C:LEU350",
+    "C:LEU359",
+    "C:LEU362",
+    "C:LYS219",
+    "C:MET346",
+    "C:PHE216",
+    "C:PHE249",
+    "C:PHE366",
+    "C:PRO251",
+    "C:SER347",
+    "C:THR342",
+    "C:TRP235",
+    "C:TYR212",
+    "C:VAL258"
+  ],
+  "contact_chains": [
+    "C"
+  ],
+  "n_ligand_atoms": 18
+}

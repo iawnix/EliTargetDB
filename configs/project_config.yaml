@@ -1,0 +1,132 @@
+project:
+  name: EliTargetDB
+  version: "1.1.0"
+  scope: "Small-molecule plant immune elicitors, priming agents, and phytohormone defense modulators"
+  primary_use_cases:
+    - "AI Drug-Target Interaction (DTI) & Affinity (DTA) prediction"
+    - "Structure-Based Virtual Screening (SBVS) & Reverse Docking"
+    - "Cross-crop pocket-aware ortholog target expansion"
+
+# Layer 1: Model & experimental reference species
+reference_species:
+  - name: "Arabidopsis thaliana"
+    taxon_id: 3702
+    role: "primary_model"
+  - name: "Nicotiana tabacum"
+    taxon_id: 4097
+    role: "model_crop"
+  - name: "Nicotiana benthamiana"
+    taxon_id: 4100
+    role: "model"
+  - name: "Oryza sativa"
+    taxon_id: 4530
+    role: "major_crop"
+
+# Layer 2: Target crop species for pocket-aware ortholog expansion
+crop_expansion_species:
+  - name: "Oryza sativa"
+    common_name: "Rice"
+    taxon_id: 4530
+  - name: "Triticum aestivum"
+    common_name: "Wheat"
+    taxon_id: 4565
+  - name: "Zea mays"
+    common_name: "Maize"
+    taxon_id: 4577
+  - name: "Solanum lycopersicum"
+    common_name: "Tomato"
+    taxon_id: 4081
+  - name: "Glycine max"
+    common_name: "Soybean"
+    taxon_id: 3847
+  - name: "Solanum tuberosum"
+    common_name: "Potato"
+    taxon_id: 4113
+  - name: "Gossypium hirsutum"
+    common_name: "Upland cotton"
+    taxon_id: 3635
+  - name: "Brassica napus"
+    common_name: "Rapeseed"
+    taxon_id: 3708
+  - name: "Cucumis sativus"
+    common_name: "Cucumber"
+    taxon_id: 3659
+  - name: "Citrus sinensis"
+    common_name: "Sweet orange"
+    taxon_id: 2711
+  - name: "Vitis vinifera"
+    common_name: "Grapevine"
+    taxon_id: 29760
+  - name: "Capsicum annuum"
+    common_name: "Pepper"
+    taxon_id: 4072
+
+# Confidence tiers for strict separation of direct targets vs pathway candidates
+confidence_tiers:
+  Tier1_Structural:
+    rank: 1
+    description: "Experimental complex 3D structure (X-ray / Cryo-EM / NMR) showing direct ligand-target binding."
+    eligible_for_docking_gold: true
+    eligible_for_ortholog_transfer: true
+  Tier1_Biophysical:
+    rank: 2
+    description: "Direct physical binding or direct enzymatic inhibition/modification (SPR, ITC, MST, BLI, PAL, CETSA/TPP, radioligand binding, purified enzyme kinetics + mutagenesis)."
+    eligible_for_docking_gold: true
+    eligible_for_ortholog_transfer: true
+  Tier2_GeneticBiochemical:
+    rank: 3
+    description: "Strong genetic epistasis (mutant abolishes elicitor response) combined with biochemical/cellular interaction or pathway-specific dependency, without direct biophysical Kd yet."
+    eligible_for_docking_gold: false
+    eligible_for_ortholog_transfer: false
+  Tier3_PathwayOmics:
+    rank: 4
+    description: "Transcriptomic, proteomic, or phenotypic association only; kept strictly separated from DTI gold set."
+    eligible_for_docking_gold: false
+    eligible_for_ortholog_transfer: false
+
+# Pocket-aware ortholog transfer thresholds (Layer 2)
+ortholog_transfer:
+  min_global_seq_identity: 0.40
+  high_confidence:
+    min_pocket_seq_identity: 0.80
+    require_key_residues_conserved: true
+    max_pocket_rmsd_angstrom: 2.0
+  medium_confidence:
+    min_pocket_seq_identity: 0.65
+    require_key_residues_conserved: true
+    max_pocket_rmsd_angstrom: 3.0
+
+# Physiological pH defaults by subcellular compartment for ligand protonation
+subcellular_ph:
+  apoplast_extracellular: 5.5
+  plasma_membrane_ectodomain: 5.5
+  plasma_membrane_kinase_domain: 7.2
+  cytoplasm: 7.3
+  nucleus: 7.3
+  chloroplast_stroma: 8.0
+  mitochondria: 7.8
+  vacuole: 5.5
+
+# Benchmark splitting rules to eliminate data leakage
+ml_splits:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  protein_cluster_identity: 0.30
+  decoy_to_active_ratio: 20
+  decoy_max_tanimoto: 0.35
+
+# Literature mining seed queries for Pipeline 3
+literature_queries:
+  direct_target_discovery: >
+    ("plant immunity" OR "defense priming" OR "systemic acquired resistance"
+     OR "plant activator" OR "immune inducer" OR "resistance inducer" OR "elicitor")
+    AND ("target" OR "receptor" OR "binds" OR "binding" OR "inhibitor")
+    AND ("SPR" OR "ITC" OR "MST" OR "crystal structure" OR "cryo-EM"
+         OR "photoaffinity" OR "CETSA" OR "DARTS" OR "affinity" OR "Kd" OR "Ki")
+  agrochem_sar_elicitors: >
+    ("plant activator" OR "plant immune inducer" OR "systemic acquired resistance"
+     OR "defense priming" OR "benzothiadiazole" OR "thiadiazole" OR "isothiazole"
+     OR "BABA" OR "salicylic acid analog" OR "pipecolic acid")
+    AND ("synthesis" OR "structure-activity relationship" OR "SAR" OR "derivatives")
+    AND ("EC50" OR "IC50" OR "Kd" OR "antiviral" OR "disease control" OR "PR1")

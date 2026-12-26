@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EliTargetDB v1.1 — 植物免疫诱抗小分子靶标数据库</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" data-nav="overview" role="button" tabindex="0">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <path d="M14 3C8.5 3 4 7.8 4 13.8C4 20.1 9.2 24.5 14 25C18.8 24.5 24 20.1 24 13.8C24 7.8 19.5 3 14 3Z" stroke="currentColor" stroke-width="2" />
+            <path d="M14 7V21M14 14L19 9.5M14 16.5L9 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">EliTargetDB <span class="version-pill">v1.1</span></div>
+          <div class="brand-sub">植物免疫诱抗小分子靶标与全植物潜在靶点库</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="主导航">
+        <button class="nav-btn active" data-tab="overview">总览架构</button>
+        <button class="nav-btn" data-tab="analytics">统计看板</button>
+        <button class="nav-btn" data-tab="layer1">核心互作库 <span class="tab-count" id="nav-count-l1">-</span></button>
+        <button class="nav-btn" data-tab="targetome">高潜新靶点 <span class="tab-count" id="nav-count-p1">-</span></button>
+        <button class="nav-btn" data-tab="orthologs">跨作物同源 <span class="tab-count" id="nav-count-l2">-</span></button>
+        <button class="nav-btn" data-tab="downloads">下载与溯源</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== TAB 1: OVERVIEW ==================== -->
+    <section id="tab-overview" class="tab-panel active">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <div class="eyebrow">Small-Molecule Plant Immune Elicitor Target Resource</div>
+          <h1>面向 AI 靶标预测与虚拟筛选的<br />植物免疫诱抗靶标数据库</h1>
+          <p class="hero-desc">
+            严格区分<strong>实验验证直接靶标（Layer 1）</strong>、<strong>结合口袋保守的 <span id="dyn-hero-crops">16</span> 作物同源扩展（Layer 2）</strong>、
+            <strong>防泄露基准切分（Layer 3）</strong>与<strong><span id="dyn-hero-l0">51,593</span> 条全植物潜在诱抗靶标空间（Layer 0）</strong>，
+            每一条序列、SMILES 与实验证据均可直接溯源至 UniProt、PubChem、RCSB PDB、ChEMBL 与 PubMed。
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-jump="layer1">探索 Layer 1 核心互作</button>
+            <button class="btn btn-secondary" data-jump="targetome">发现 Priority 1 潜在新靶点</button>
+            <button class="btn btn-ghost" data-jump="downloads">下载 release_v1 数据包</button>
+          </div>
+        </div>
+        <div class="hero-highlights" id="hero-highlights">
+          <div class="hl-item">
+            <span class="hl-k">Pfam &amp; GO 注释覆盖</span>
+            <span class="hl-v" id="hl-pfam">-</span>
+          </div>
+          <div class="hl-item">
+            <span class="hl-k">规范 SMILES 覆盖</span>
+            <span class="hl-v" id="hl-smiles">-</span>
+          </div>
+          <div class="hl-item">
+            <span class="hl-k">文献 PMID / 原文溯源</span>
+            <span class="hl-v" id="hl-pmid">-</span>
+          </div>
+          <div class="hl-item">
+            <span class="hl-k">AlphaFold 结构映射</span>
+            <span class="hl-v" id="hl-af">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Grid -->
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <!-- 4-Layer Architecture Interactive Flow -->
+      <div class="section-header">
+        <div>
+          <h2>四层数据集架构（点击任意层级直达检索）</h2>
+          <p class="muted">训练金标准与潜在发现空间严格解耦，既防数据泄露，又支持全植物蛋白组反向找靶。</p>
+        </div>
+      </div>
+      <div class="layer-flow" id="layer-flow">
+        <article class="layer-card" data-jump="targetome">
+          <div class="layer-tag tag-l0">Layer 0 · 发现空间</div>
+          <h3>全植物潜在诱抗靶标池</h3>
+          <div class="layer-metric" id="arch-l0-num">51,593 序列</div>
+          <p>覆盖全植物 Swiss-Prot（<span id="dyn-l0-sp">38,828</span>）+ 7 大作物免疫池（<span id="dyn-l0-crop7">14,249</span>）去重集，按官方 Pfam 结构域精准归类并标出 <strong><span id="dyn-l0-brakes">1,106</span> 个免疫刹车负调控因子</strong>。</p>
+          <div class="layer-foot">用于：新诱抗剂反向找靶 &amp; 脱靶分析 →</div>
+        </article>
+
+        <article class="layer-card" data-jump="layer1">
+          <div class="layer-tag tag-l1">Layer 1 · 实验金标准</div>
+          <h3>验证靶标-诱抗剂核心集</h3>
+          <div class="layer-metric" id="arch-l1-num">334 互作</div>
+          <p><span id="dyn-l1-targets">108</span> 个纯植物靶标 × <span id="dyn-l1-elicitors">217</span> 个小分子（含 <span id="dyn-l1-prodrugs">6</span> 组前药→活性代谢物映射），严格分为 <code>Tier1_Structural</code>、<code>Tier1_Biophysical</code>（<span id="dyn-l1-dta">109</span> 定量 pActivity）与 <code>Tier2</code>。</p>
+          <div class="layer-foot">用于：DTI/DTA 训练评估 &amp; 分子对接金标准 →</div>
+        </article>
+
+        <article class="layer-card" data-jump="orthologs">
+          <div class="layer-tag tag-l2">Layer 2 · 跨作物扩展</div>
+          <h3><span id="dyn-l2-crops-title">16</span> 作物口袋保守同源集</h3>
+          <div class="layer-metric" id="arch-l2-num">3,688 对</div>
+          <p>经 Ensembl Plants Compara 映射至油菜、小麦、大豆、玉米、水稻、马铃薯等 <span id="dyn-l2-crops-desc">16</span> 种作物，仅保留口袋与关键残基保守的 <span id="dyn-l2-orthologs">1,226</span> 个同源体。</p>
+          <div class="layer-foot">用于：跨作物迁移筛选 &amp; 数据增强 →</div>
+        </article>
+
+        <article class="layer-card" data-jump="analytics">
+          <div class="layer-tag tag-l3">Layer 3 · 评测协议</div>
+          <h3>防泄露基准切分</h3>
+          <div class="layer-metric">Cold-Target &amp; Cold-Scaffold</div>
+          <p>按蛋白家族聚类（如 NPR / LecRK / UGT / GH3 同源簇严格不跨折）与化学骨架类别双切分，杜绝测试集同源泄露。</p>
+          <div class="layer-foot">查看统计分布与切分详情 →</div>
+        </article>
+      </div>
+
+      <!-- Featured Benchmark Pairs -->
+      <div class="section-header" style="margin-top: 28px;">
+        <div>
+          <h2>代表性免疫诱抗金标准示例（点击查看详情与原文证据）</h2>
+          <p class="muted">涵盖经典化学诱抗剂、前药活化机制、立体异构真阴性对照及 2023–2025 最新直接靶标。</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" data-jump="layer1">查看全部 <span id="dyn-feat-l1">334</span> 条 →</button>
+      </div>
+      <div class="featured-grid" id="featured-grid"></div>
+    </section>
+
+    <!-- ==================== TAB 2: ANALYTICS ==================== -->
+    <section id="tab-analytics" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>多维统计分析看板</h2>
+          <p class="muted">实时基于 <code>elitargetdb.sqlite</code> 聚合生成；点击成药蛋白家族柱条可直接跳转筛选对应潜在靶点。</p>
+        </div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="card">
+          <div class="card-head">
+            <h3>Layer 0 成药蛋白家族分布（Pfam 结构域分类）</h3>
+            <span class="badge badge-neutral">点击柱条筛选靶点</span>
+          </div>
+          <div id="chart-families" class="chart-box"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Layer 2 跨作物保守同源蛋白覆盖（<span id="dyn-chart-crops">16</span> 作物）</h3>
+            <span class="badge badge-green">High vs Medium 口袋保守度</span>
+          </div>
+          <div id="chart-crops" class="chart-box"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Layer 1 定量亲和力 pActivity (-log10 M) 分布</h3>
+            <span class="badge badge-amber"><span id="dyn-chart-dta">109</span> 条实测 Kd / Ki / IC50 / EC50</span>
+          </div>
+          <div id="chart-pactivity" class="chart-box"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Layer 1 证据等级、数据来源与防泄露切分</h3>
+            <span class="badge badge-indigo"><span id="dyn-chart-l1">334</span> 条实验核心</span>
+          </div>
+          <div id="chart-provenance" class="chart-box"></div>
+        </div>
+
+        <div class="card card-span2">
+          <div class="card-head">
+            <h3>Layer 1 免疫通路覆盖 Top 12</h3>
+            <span class="badge badge-neutral">SA / JA / PTI / ETI 第二信使 / Priming</span>
+          </div>
+          <div id="chart-pathways" class="chart-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: LAYER 1 CORE EXPLORER ==================== -->
+    <section id="tab-layer1" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>Layer 1 实验核心互作浏览器</h2>
+          <p class="muted">点击任意一行右侧滑出完整详情卡（含蛋白 FASTA、2D 分子图、规范 SMILES、Pfam/GO 与原文证据句）。</p>
+        </div>
+        <div class="toolbar-actions">
+          <button class="btn btn-secondary btn-sm" id="btn-export-l1-csv">导出当前筛选 TSV</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="l1-search" class="input-search" placeholder="检索基因名、UniProt、小分子名、SMILES、Pfam、PMID..." />
+        <select id="l1-tier" class="select-ctrl">
+          <option value="">全部证据等级</option>
+          <option value="Tier1_Structural">Tier1_Structural (共晶/冷冻电镜)</option>
+          <option value="Tier1_Biophysical">Tier1_Biophysical (SPR/ITC/MST/酶活)</option>
+          <option value="Tier2_GeneticBiochemical">Tier2_GeneticBiochemical (遗传上位性)</option>
+        </select>
+        <select id="l1-source" class="select-ctrl">
+          <option value="">全部数据来源</option>
+          <option value="Curated_Seed">Curated_Seed (金标准种子)</option>
+          <option value="RCSB_PDB_Harvest">RCSB_PDB_Harvest (PDB Holo)</option>
+          <option value="PubMed_LLM_Mined">PubMed_LLM_Mined (文献挖掘)</option>
+          <option value="ChEMBL">ChEMBL (定量 SAR)</option>
+          <option value="PubChem_BioAssay">PubChem_BioAssay (BioAssay)</option>
+        </select>
+        <label class="toggle-chip"><input type="checkbox" id="l1-only-quant" /> 仅看定量 pActivity</label>
+        <label class="toggle-chip"><input type="checkbox" id="l1-only-neg" /> 仅看实验真阴性</label>
+        <label class="toggle-chip"><input type="checkbox" id="l1-only-prodrug" /> 仅看前药</label>
+      </div>
+
+      <div class="table-meta">
+        <span id="l1-result-info">加载中...</span>
+        <div class="pager" id="l1-pager"></div>
+      </div>
+
+      <div class="table-wrap card">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>靶标基因 / 物种</th>
+              <th>小分子诱抗剂 / 配体</th>
+              <th>证据等级</th>
+              <th>定量亲和力 / 标签</th>
+              <th>通路 / 来源</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="l1-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: LAYER 0 TARGETOME DISCOVERY ==================== -->
+    <section id="tab-targetome" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>Layer 0 高潜免疫诱抗新靶点发现器（Priority 1 精选池）</h2>
+          <p class="muted">
+            在线浏览全部 <strong><span id="dyn-p1-count">2,094</span> 条 Priority 1</strong> 高潜力候选靶标（均按官方 Pfam 结构域分类，附透明 0–100 评分拆解与 AlphaFold/PDB 链接）；
+            完整 <span id="dyn-p12-count">16,316</span> Priority 1+2 与 <span id="dyn-p0-total">51,593</span> 全植物库可在下载中心获取。
+          </p>
+        </div>
+        <div class="toolbar-actions">
+          <button class="btn btn-secondary btn-sm" id="btn-export-p1-fasta">导出当前筛选 FASTA</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="p1-search" class="input-search" placeholder="检索基因名、UniProt、蛋白名、Pfam ID、GO 关键词..." />
+        <select id="p1-family" class="select-ctrl">
+          <option value="">全部 Pfam 成药家族</option>
+        </select>
+        <select id="p1-species" class="select-ctrl">
+          <option value="">全部植物物种</option>
+        </select>
+        <label class="toggle-chip"><input type="checkbox" id="p1-only-brake" /> 仅看免疫刹车 (brake=1)</label>
+        <label class="toggle-chip"><input type="checkbox" id="p1-only-novel" checked /> 仅看未验证新靶点</label>
+        <label class="toggle-chip"><input type="checkbox" id="p1-only-pdb" /> 仅看有 PDB 结构</label>
+      </div>
+
+      <div class="table-meta">
+        <span id="p1-result-info">加载中...</span>
+        <div class="pager" id="p1-pager"></div>
+      </div>
+
+      <div class="table-wrap card">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>UniProt / 基因</th>
+              <th>蛋白名称与物种</th>
+              <th>Pfam 成药家族</th>
+              <th>标签</th>
+              <th>潜力评分</th>
+              <th>3D 结构</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="p1-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: LAYER 2 CROSS-CROP ORTHOLOGS ==================== -->
+    <section id="tab-orthologs" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>Layer 2 跨作物口袋同源映射浏览器（<span id="dyn-ortho-crops-h">16</span> 大农作物）</h2>
+          <p class="muted">左侧选择任意一个 Layer 1 源靶标，右侧查看其在 <span id="dyn-ortho-crops-p">16</span> 种作物中的保守同源基因、口袋一致性及继承的小分子诱抗剂。</p>
+        </div>
+      </div>
+
+      <div class="ortho-layout">
+        <aside class="card ortho-sidebar">
+          <input type="search" id="ortho-search" class="input-search" placeholder="筛选源靶标（如 NPR4, COI1, CERK1）..." />
+          <div class="ortho-list" id="ortho-source-list"></div>
+        </aside>
+
+        <div class="card ortho-main" id="ortho-detail">
+          <div class="empty-state">请在左侧选择一个 Layer 1 源靶标查看跨作物同源体</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: DOWNLOADS & PROVENANCE ==================== -->
+    <section id="tab-downloads" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>数据下载中心与溯源规范（EliTargetDB v1.1）</h2>
+          <p class="muted">所有文件位于 <code>data/release_v1/</code>，已附精确行数、字节大小与 SHA256 哈希，可直接用于 AI 训练、反向找靶或数据归档。</p>
+        </div>
+      </div>
+
+      <div class="download-grid" id="download-grid"></div>
+
+      <div class="card usage-card">
+        <h3>快速加载与本地复现指南</h3>
+        <div class="code-grid">
+          <div>
+            <h4>Python 读取 release_v1 TSV / SQLite</h4>
+            <pre><code>import sqlite3, csv
+
+# 1. 直接查询 SQLite 主库（含全部 4 层表与视图）
+conn = sqlite3.connect("data/processed/elitargetdb.sqlite")
+rows = conn.execute("SELECT * FROM v_dta_quantitative LIMIT 5").fetchall()
+
+# 2. 或直接读取 release_v1 标准 TSV
+with open("data/release_v1/03_interactions_layer1_core.tsv") as f:
+    records = list(csv.DictReader(f, delimiter="\t"))</code></pre>
+          </div>
+          <div>
+            <h4>一键启动本展示门户 &amp; 重建数据</h4>
+            <pre><code># 从最新 SQLite 重新导出前端 JSON
+python3 pipelines/09_build_web_portal.py
+
+# 在项目根目录启动静态服务（浏览器访问 http://localhost:8080/web/）
+python3 -m http.server 8080</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Over Detail Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="detail-drawer" class="drawer hidden" aria-label="记录详情">
+    <div class="drawer-header">
+      <div id="drawer-title-wrap">
+        <div class="drawer-eyebrow" id="drawer-eyebrow">详情</div>
+        <h3 id="drawer-title">-</h3>
+      </div>
+      <button class="icon-close" id="drawer-close" aria-label="关闭">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden">已复制到剪贴板</div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>EliTargetDB v1.1</strong> · Plant Immune Elicitor Small-Molecule Target Resource</span>
+      <span>数据来源：UniProtKB · PubChem · RCSB PDB · ChEMBL · Ensembl Plants · NCBI PubMed</span>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

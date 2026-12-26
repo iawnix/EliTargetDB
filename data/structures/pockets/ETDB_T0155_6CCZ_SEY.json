@@ -1,0 +1,27 @@
+{
+  "target_id": "ETDB_T0155",
+  "gene_symbol": "MTR_2g018290",
+  "uniprot_id": "G7ILW0",
+  "pdb_id": "6CCZ",
+  "ligand_ccd": "SEY",
+  "pocket_center": [
+    0.002,
+    54.994,
+    39.739
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:LEU352",
+    "A:PHE186",
+    "A:PRO183",
+    "A:SER182"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 4
+}

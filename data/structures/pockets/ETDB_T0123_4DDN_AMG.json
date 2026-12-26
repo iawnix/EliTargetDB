@@ -1,0 +1,33 @@
+{
+  "target_id": "ETDB_T0123",
+  "gene_symbol": "IPO",
+  "uniprot_id": "P93193",
+  "pdb_id": "4DDN",
+  "ligand_ccd": "AMG",
+  "pocket_center": [
+    29.381,
+    39.206,
+    16.492
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASP145",
+    "A:GLY141",
+    "A:GLY20",
+    "A:GLY21",
+    "A:SER140",
+    "A:TRP142",
+    "A:TYR143",
+    "A:TYR97",
+    "A:VAL144",
+    "A:VAL99"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 13
+}

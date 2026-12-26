@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0053",
+  "gene_symbol": "EDS1",
+  "uniprot_id": "Q9SU72",
+  "pdb_id": "7XEY",
+  "ligand_ccd": "ADP",
+  "pocket_center": [
+    16.122,
+    5.723,
+    -17.425
+  ],
+  "pocket_size": [
+    16.0,
+    21.12,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG488",
+    "A:ARG490",
+    "A:ARG493",
+    "A:ASP433",
+    "A:ASP481",
+    "A:GLY489",
+    "A:LEU436",
+    "A:LYS440",
+    "A:LYS478",
+    "A:PRO491",
+    "A:THR482",
+    "A:THR492",
+    "A:TYR473",
+    "B:GLN386",
+    "B:GLY378",
+    "B:LYS379",
+    "B:LYS380",
+    "B:PHE387",
+    "B:TYR383"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 27
+}

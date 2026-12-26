@@ -1,0 +1,56 @@
+{
+  "target_id": "ETDB_T0084",
+  "gene_symbol": "PviPRX9",
+  "uniprot_id": "A0A1S4NYF8",
+  "pdb_id": "5TWT",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    46.778,
+    41.695,
+    28.971
+  ],
+  "pocket_size": [
+    22.33,
+    21.7,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA166",
+    "A:ALA172",
+    "A:ALA34",
+    "A:ARG31",
+    "A:ARG38",
+    "A:ARG73",
+    "A:ASN176",
+    "A:GLN171",
+    "A:GLN173",
+    "A:GLY170",
+    "A:GLY70",
+    "A:HIS167",
+    "A:ILE169",
+    "A:LEU146",
+    "A:LEU160",
+    "A:LEU163",
+    "A:LEU175",
+    "A:LEU210",
+    "A:LEU233",
+    "A:LEU37",
+    "A:MET267",
+    "A:MET270",
+    "A:PHE141",
+    "A:PHE150",
+    "A:PHE263",
+    "A:PHE41",
+    "A:PRO137",
+    "A:PRO138",
+    "A:PRO139",
+    "A:SER164",
+    "A:SER235",
+    "A:SER35",
+    "A:SER71"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 73
+}

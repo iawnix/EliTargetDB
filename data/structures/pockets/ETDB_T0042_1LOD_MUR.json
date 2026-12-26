@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0042",
+  "gene_symbol": "P12306",
+  "uniprot_id": "P12306",
+  "pdb_id": "1LOD",
+  "ligand_ccd": "MUR",
+  "pocket_center": [
+    37.187,
+    51.076,
+    49.278
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA80",
+    "A:ASN125",
+    "A:ASP81",
+    "A:GLY97",
+    "A:GLY98",
+    "A:GLY99",
+    "A:PHE123",
+    "A:THR96",
+    "A:TRP128",
+    "A:TYR100",
+    "B:ALA30",
+    "B:GLU31",
+    "B:GLY29",
+    "B:THR28"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 17
+}

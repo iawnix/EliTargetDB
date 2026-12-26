@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0022",
+  "gene_symbol": "GSTU20",
+  "uniprot_id": "Q8L7C9",
+  "pdb_id": "5ECK",
+  "ligand_ccd": "JAA",
+  "pocket_center": [
+    11.001,
+    34.402,
+    49.772
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN120",
+    "A:ASP329",
+    "A:GLU533",
+    "A:GLY331",
+    "A:GLY537",
+    "A:HIS328",
+    "A:HIS534",
+    "A:ILE304",
+    "A:LEU124",
+    "A:LEU538",
+    "A:PHE125",
+    "A:PHE220",
+    "A:SER332",
+    "A:THR121",
+    "A:TRP336",
+    "A:TYR170",
+    "A:TYR330",
+    "A:VAL222"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 15
+}

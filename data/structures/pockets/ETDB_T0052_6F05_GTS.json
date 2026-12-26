@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0052",
+  "gene_symbol": "GSTF9",
+  "uniprot_id": "O80852",
+  "pdb_id": "6F05",
+  "ligand_ccd": "GTS",
+  "pocket_center": [
+    -62.454,
+    -11.331,
+    -52.735
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    18.05
+  ],
+  "pocket_residues": [
+    "A:ALA11",
+    "A:ARG15",
+    "A:ARG67",
+    "A:GLU65",
+    "A:GLY51",
+    "A:HIS39",
+    "A:LEU111",
+    "A:LEU34",
+    "A:LYS40",
+    "A:PHE10",
+    "A:PHE171",
+    "A:PRO13",
+    "A:PRO54",
+    "A:SER12",
+    "A:SER66",
+    "A:THR52",
+    "A:VAL53",
+    "B:THR104",
+    "B:THR105"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 23
+}

@@ -1,0 +1,54 @@
+{
+  "target_id": "ETDB_T0174",
+  "gene_symbol": "PNC1",
+  "uniprot_id": "P22195",
+  "pdb_id": "1SCH",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    19.963,
+    32.119,
+    59.482
+  ],
+  "pocket_size": [
+    16.96,
+    17.54,
+    21.15
+  ],
+  "pocket_residues": [
+    "A:ALA140",
+    "A:ALA168",
+    "A:ALA174",
+    "A:ALA178",
+    "A:ALA34",
+    "A:ARG31",
+    "A:ARG38",
+    "A:ARG75",
+    "A:ASN72",
+    "A:GLN173",
+    "A:GLN175",
+    "A:GLY172",
+    "A:HIS169",
+    "A:ILE171",
+    "A:LEU148",
+    "A:LEU162",
+    "A:LEU165",
+    "A:LEU236",
+    "A:LEU37",
+    "A:MET270",
+    "A:MET273",
+    "A:PHE152",
+    "A:PHE213",
+    "A:PHE266",
+    "A:PHE41",
+    "A:PRO139",
+    "A:PRO141",
+    "A:SER166",
+    "A:SER238",
+    "A:SER35",
+    "A:SER73"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

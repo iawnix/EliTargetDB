@@ -1,0 +1,39 @@
+{
+  "target_id": "ETDB_T0166",
+  "gene_symbol": "spe16",
+  "uniprot_id": "Q6T6J0",
+  "pdb_id": "1TXC",
+  "ligand_ccd": "2AN",
+  "pocket_center": [
+    9.365,
+    22.106,
+    19.883
+  ],
+  "pocket_size": [
+    16.71,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA137",
+    "A:ALA57",
+    "A:ASN58",
+    "A:ASP134",
+    "A:GLU59",
+    "A:GLY141",
+    "A:GLY60",
+    "A:ILE37",
+    "A:LYS138",
+    "A:PHE142",
+    "A:PRO36",
+    "B:GLU147",
+    "B:GLY148",
+    "B:LEU151",
+    "B:LYS144"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 21
+}

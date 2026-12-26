@@ -1,0 +1,31 @@
+{
+  "target_id": "ETDB_T0089",
+  "gene_symbol": "P02883",
+  "uniprot_id": "P02883",
+  "pdb_id": "5L4R",
+  "ligand_ccd": "CPT",
+  "pocket_center": [
+    30.021,
+    -19.722,
+    3.028
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASP147",
+    "A:CYS149",
+    "A:GLN153",
+    "A:GLY81",
+    "A:LYS106",
+    "A:PHE80",
+    "A:PRO83",
+    "A:THR150"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 10
+}

@@ -1,0 +1,29 @@
+{
+  "target_id": "ETDB_T0081",
+  "gene_symbol": "A0A0M3PN85",
+  "uniprot_id": "A0A0M3PN85",
+  "pdb_id": "5DNU",
+  "ligand_ccd": "BEZ",
+  "pocket_center": [
+    16.84,
+    -33.886,
+    15.31
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA74",
+    "A:GLN71",
+    "A:HIS75",
+    "A:ILE103",
+    "A:ILE107",
+    "A:TYR201"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 9
+}

@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0076",
+  "gene_symbol": "BAK1",
+  "uniprot_id": "Q94F62",
+  "pdb_id": "4M7E",
+  "ligand_ccd": "BLD",
+  "pocket_center": [
+    -11.737,
+    -30.542,
+    -28.054
+  ],
+  "pocket_size": [
+    19.21,
+    16.0,
+    20.97
+  ],
+  "pocket_residues": [
+    "A:ASN705",
+    "A:HIS645",
+    "A:ILE540",
+    "A:ILE563",
+    "A:ILE682",
+    "A:ILE706",
+    "A:LEU615",
+    "A:LYS601",
+    "A:MET657",
+    "A:MET727",
+    "A:PHE681",
+    "A:PRO648",
+    "A:SER647",
+    "A:THR646",
+    "A:THR729",
+    "A:TRP564",
+    "A:TYR597",
+    "A:TYR599",
+    "A:TYR642",
+    "C:HIS61",
+    "C:PHE60",
+    "C:TRP59",
+    "C:VAL62"
+  ],
+  "contact_chains": [
+    "A",
+    "C"
+  ],
+  "n_ligand_atoms": 34
+}

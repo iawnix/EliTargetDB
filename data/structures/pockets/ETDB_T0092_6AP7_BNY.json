@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0092",
+  "gene_symbol": "DAD2",
+  "uniprot_id": "J9U5U9",
+  "pdb_id": "6AP7",
+  "ligand_ccd": "BNY",
+  "pocket_center": [
+    -13.805,
+    -40.749,
+    -31.855
+  ],
+  "pocket_size": [
+    16.0,
+    17.49,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:GLY120",
+    "A:HIS218",
+    "A:HIS246",
+    "A:ILE140",
+    "A:MET147",
+    "A:PHE125",
+    "A:PHE135",
+    "A:PHE144",
+    "A:PHE158",
+    "A:PHE194",
+    "A:PHE27",
+    "A:SER190",
+    "A:SER219",
+    "A:SER96",
+    "A:TRP154",
+    "A:VAL143",
+    "A:VAL189",
+    "A:VAL193",
+    "A:VAL97"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 20
+}

@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0056",
+  "gene_symbol": "P81446",
+  "uniprot_id": "P81446",
+  "pdb_id": "4JKX",
+  "ligand_ccd": "H35",
+  "pocket_center": [
+    -7.581,
+    -43.929,
+    21.182
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG125",
+    "A:ARG168",
+    "A:GLN161",
+    "A:GLU119",
+    "A:GLU165",
+    "A:GLU196",
+    "A:GLY113",
+    "A:ILE160",
+    "A:LEU118",
+    "A:LEU157",
+    "A:SER114",
+    "A:THR197",
+    "A:TYR115",
+    "A:TYR76"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 16
+}

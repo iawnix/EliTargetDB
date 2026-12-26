@@ -1,0 +1,35 @@
+{
+  "target_id": "ETDB_T0161",
+  "gene_symbol": "B3EWJ2",
+  "uniprot_id": "B3EWJ2",
+  "pdb_id": "8UX7",
+  "ligand_ccd": "XMM",
+  "pocket_center": [
+    9.125,
+    0.062,
+    56.882
+  ],
+  "pocket_size": [
+    16.48,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA207",
+    "A:ARG228",
+    "A:ASN14",
+    "A:ASP208",
+    "A:GLY226",
+    "A:GLY227",
+    "A:GLY98",
+    "A:LEU99",
+    "A:LYS101",
+    "A:THR97",
+    "A:TYR100",
+    "A:TYR12"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 23
+}

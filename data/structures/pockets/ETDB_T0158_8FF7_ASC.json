@@ -1,0 +1,33 @@
+{
+  "target_id": "ETDB_T0158",
+  "gene_symbol": "A0A8T0NWI5",
+  "uniprot_id": "A0A8T0NWI5",
+  "pdb_id": "8FF7",
+  "ligand_ccd": "ASC",
+  "pocket_center": [
+    -37.111,
+    -30.45,
+    -22.391
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA33",
+    "A:ARG172",
+    "A:CYS32",
+    "A:HIS169",
+    "A:ILE76",
+    "A:LEU35",
+    "A:LYS30",
+    "A:MET80",
+    "A:PRO34",
+    "A:SER31"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 20
+}

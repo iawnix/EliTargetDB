@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0083",
+  "gene_symbol": "D14",
+  "uniprot_id": "Q10QA5",
+  "pdb_id": "6AP8",
+  "ligand_ccd": "BNY",
+  "pocket_center": [
+    -29.318,
+    15.123,
+    -18.965
+  ],
+  "pocket_size": [
+    17.69,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:CYS241",
+    "A:GLY171",
+    "A:HIS146",
+    "A:HIS297",
+    "A:ILE191",
+    "A:MET198",
+    "A:PHE176",
+    "A:PHE186",
+    "A:PHE245",
+    "A:PHE78",
+    "A:SER147",
+    "A:SER270",
+    "A:TRP205",
+    "A:TYR209",
+    "A:VAL148",
+    "A:VAL194",
+    "A:VAL240",
+    "A:VAL244"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 20
+}

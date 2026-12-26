@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0043",
+  "gene_symbol": "MTR_5g085790",
+  "uniprot_id": "G7K7K0",
+  "pdb_id": "8PS7",
+  "ligand_ccd": "ANP",
+  "pocket_center": [
+    -16.834,
+    33.555,
+    -31.943
+  ],
+  "pocket_size": [
+    17.45,
+    16.74,
+    17.28
+  ],
+  "pocket_residues": [
+    "A:ALA377",
+    "A:ALA420",
+    "A:ARG514",
+    "A:ASN423",
+    "A:ASN481",
+    "A:ASN494",
+    "A:ASP427",
+    "A:GLU418",
+    "A:GLU421",
+    "A:GLY480",
+    "A:ILE362",
+    "A:ILE401",
+    "A:LEU483",
+    "A:LYS361",
+    "A:LYS363",
+    "A:LYS379",
+    "A:PHE419",
+    "A:SER365",
+    "A:SER424",
+    "A:SER493",
+    "A:TYR417",
+    "A:VAL366"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 44
+}

@@ -1,0 +1,85 @@
+{
+  "candidate_targets_total": 51593,
+  "priority_1_and_2_count": 16316,
+  "immune_related_count": 15856,
+  "hormone_related_count": 5131,
+  "negative_regulator_brake_count": 1106,
+  "with_alphafold_id": 49787,
+  "with_pdb_id": 2484,
+  "overlap_with_layer1": 88,
+  "by_priority": {
+    "Priority_4_Background_Proteome": 22745,
+    "Priority_2_Druggable_Immune": 14222,
+    "Priority_3_Druggable_General": 12532,
+    "Priority_1_HighPotential": 2094
+  },
+  "by_druggable_family": {
+    "Other_Plant_Protein": 27529,
+    "Metabolic_Enzyme": 4976,
+    "NLR_Immune_Receptor": 4545,
+    "Oxidoreductase_Redox_CYP": 4032,
+    "Hydrolase_Esterase": 2124,
+    "Transcription_Factor": 1785,
+    "PRR_RLK_RLP": 1650,
+    "Transporter_Channel": 1462,
+    "Ubiquitin_E3_Proteasome": 1225,
+    "Signaling_Kinase_MAPK_CDPK": 1222,
+    "UGT_Glycosyltransferase": 421,
+    "Phosphatase_PP2C_MKP": 315,
+    "Epigenetic_Regulator": 133,
+    "Phytohormone_Receptor_Complex": 123,
+    "Disordered_CoRepressor_JAZ": 51
+  },
+  "by_source": {
+    "SwissProt_Viridiplantae": 37344,
+    "Crop7_Immune_TrEMBL": 12765,
+    "Both_SwissProt_And_Crop7Immune": 1484
+  },
+  "top_12_species": {
+    "Arabidopsis thaliana": 17335,
+    "Oryza sativa subsp. japonica": 5207,
+    "Triticum aestivum": 4621,
+    "Nicotiana tabacum": 2480,
+    "Glycine max": 2444,
+    "Zea mays": 2041,
+    "Solanum lycopersicum": 1621,
+    "Oryza sativa subsp. indica": 863,
+    "Solanum tuberosum": 361,
+    "Pisum sativum": 349,
+    "Chlamydomonas reinhardtii": 340,
+    "Hordeum vulgare": 323
+  },
+  "db_summary": {
+    "targets_count": 108,
+    "elicitors_count": 217,
+    "interactions_count": 334,
+    "orthologs_count": 2189,
+    "ortholog_interactions_count": 3688,
+    "by_confidence_tier": {
+      "Tier1_Structural": 176,
+      "Tier1_Biophysical": 139,
+      "Tier2_GeneticBiochemical": 19
+    },
+    "by_activity_label": {
+      "true_negative": 18,
+      "active": 316
+    },
+    "prodrug_elicitors": 6,
+    "targets_by_species": {
+      "Arabidopsis thaliana": 68,
+      "Oryza sativa subsp. japonica": 10,
+      "Zea mays": 5,
+      "Sorghum bicolor": 4,
+      "Medicago truncatula": 4,
+      "Triticum aestivum": 3,
+      "Oryza sativa": 3,
+      "Glycine max": 3,
+      "Striga hermonthica": 2,
+      "Nicotiana tabacum": 2,
+      "Vitis vinifera": 1,
+      "Oryza sativa subsp. indica": 1,
+      "Nicotiana benthamiana": 1,
+      "Clarkia breweri": 1
+    }
+  }
+}

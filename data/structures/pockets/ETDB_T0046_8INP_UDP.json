@@ -1,0 +1,45 @@
+{
+  "target_id": "ETDB_T0046",
+  "gene_symbol": "A0AA96QCN7",
+  "uniprot_id": "A0AA96QCN7",
+  "pdb_id": "8INP",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    14.113,
+    44.622,
+    21.801
+  ],
+  "pocket_size": [
+    16.0,
+    19.09,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA343",
+    "A:ALA346",
+    "A:ARG301",
+    "A:ASN364",
+    "A:CYS270",
+    "A:GLN239",
+    "A:GLN345",
+    "A:GLN385",
+    "A:GLU368",
+    "A:GLY272",
+    "A:GLY362",
+    "A:HIS360",
+    "A:ILE274",
+    "A:PRO344",
+    "A:SER273",
+    "A:SER341",
+    "A:SER365",
+    "A:THR366",
+    "A:TRP342",
+    "A:TRP363",
+    "A:TYR382",
+    "A:VAL299"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

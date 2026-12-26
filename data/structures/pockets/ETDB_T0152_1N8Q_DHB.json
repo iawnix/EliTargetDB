@@ -1,0 +1,35 @@
+{
+  "target_id": "ETDB_T0152",
+  "gene_symbol": "LOX1.3",
+  "uniprot_id": "P09186",
+  "pdb_id": "1N8Q",
+  "ligand_ccd": "DHB",
+  "pocket_center": [
+    21.062,
+    1.697,
+    19.157
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA561",
+    "A:ASN558",
+    "A:GLN514",
+    "A:HIS518",
+    "A:HIS523",
+    "A:ILE557",
+    "A:ILE572",
+    "A:ILE857",
+    "A:LEU565",
+    "A:LEU773",
+    "A:TRP519",
+    "A:VAL566"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 11
+}

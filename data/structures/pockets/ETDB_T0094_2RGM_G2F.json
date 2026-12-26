@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0094",
+  "gene_symbol": "BGLU7",
+  "uniprot_id": "Q75I93",
+  "pdb_id": "2RGM",
+  "ligand_ccd": "G2F",
+  "pocket_center": [
+    4.495,
+    1.537,
+    35.204
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN175",
+    "A:ASN313",
+    "A:ASN438",
+    "A:GLN29",
+    "A:GLU176",
+    "A:GLU386",
+    "A:GLU440",
+    "A:HIS130",
+    "A:PHE449",
+    "A:SER26",
+    "A:TRP358",
+    "A:TRP433",
+    "A:TRP441",
+    "A:TYR131",
+    "A:TYR315"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 11
+}

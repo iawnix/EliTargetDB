@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0121",
+  "gene_symbol": "UFGT",
+  "uniprot_id": "P51094",
+  "pdb_id": "2C1X",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    7.204,
+    -4.121,
+    25.072
+  ],
+  "pocket_size": [
+    18.51,
+    17.27,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA333",
+    "A:ALA336",
+    "A:ASN354",
+    "A:GLN335",
+    "A:GLN375",
+    "A:GLU358",
+    "A:GLY279",
+    "A:GLY352",
+    "A:HIS350",
+    "A:PHE278",
+    "A:PRO331",
+    "A:PRO334",
+    "A:SER18",
+    "A:SER277",
+    "A:SER306",
+    "A:SER355",
+    "A:THR19",
+    "A:THR280",
+    "A:THR282",
+    "A:TRP332",
+    "A:TRP353",
+    "A:TYR275",
+    "A:VAL281"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

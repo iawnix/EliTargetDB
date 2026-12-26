@@ -1,0 +1,54 @@
+{
+  "target_id": "ETDB_T0148",
+  "gene_symbol": "K7N5L9",
+  "uniprot_id": "K7N5L9",
+  "pdb_id": "4A5G",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    1.065,
+    -22.816,
+    51.626
+  ],
+  "pocket_size": [
+    20.77,
+    17.15,
+    20.31
+  ],
+  "pocket_residues": [
+    "A:ALA170",
+    "A:ALA176",
+    "A:ALA36",
+    "A:ARG175",
+    "A:ARG33",
+    "A:ARG40",
+    "A:ARG77",
+    "A:ASN74",
+    "A:GLY174",
+    "A:HIS171",
+    "A:ILE150",
+    "A:ILE39",
+    "A:LEU164",
+    "A:LEU167",
+    "A:LEU222",
+    "A:LEU245",
+    "A:MET281",
+    "A:MET284",
+    "A:PHE154",
+    "A:PHE173",
+    "A:PHE277",
+    "A:PHE43",
+    "A:PRO141",
+    "A:PRO143",
+    "A:SER142",
+    "A:SER168",
+    "A:SER247",
+    "A:SER37",
+    "A:SER75",
+    "A:THR177",
+    "A:VAL180"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

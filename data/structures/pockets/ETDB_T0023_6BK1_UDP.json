@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0023",
+  "gene_symbol": "UGT79",
+  "uniprot_id": "Q7XT97",
+  "pdb_id": "6BK1",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    20.111,
+    -1.762,
+    -4.29
+  ],
+  "pocket_size": [
+    16.14,
+    16.0,
+    16.98
+  ],
+  "pocket_residues": [
+    "A:ASN29",
+    "A:ASN365",
+    "A:CYS344",
+    "A:CYS362",
+    "A:GLN25",
+    "A:GLN346",
+    "A:GLN386",
+    "A:GLU369",
+    "A:GLY26",
+    "A:GLY290",
+    "A:GLY363",
+    "A:HIS361",
+    "A:LEU347",
+    "A:PHE343",
+    "A:PRO342",
+    "A:PRO345",
+    "A:SER288",
+    "A:SER366",
+    "A:THR367",
+    "A:TRP364",
+    "A:VAL291",
+    "A:VAL292",
+    "A:VAL317"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

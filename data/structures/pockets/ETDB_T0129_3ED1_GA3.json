@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0129",
+  "gene_symbol": "GID1",
+  "uniprot_id": "Q6L545",
+  "pdb_id": "3ED1",
+  "ligand_ccd": "GA3",
+  "pocket_center": [
+    33.008,
+    45.282,
+    13.904
+  ],
+  "pocket_size": [
+    16.33,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG251",
+    "A:ARG35",
+    "A:ASP197",
+    "A:ASP250",
+    "A:GLY121",
+    "A:GLY122",
+    "A:GLY327",
+    "A:ILE133",
+    "A:ILE24",
+    "A:LEU330",
+    "A:LYS28",
+    "A:PHE245",
+    "A:PHE27",
+    "A:SER123",
+    "A:SER127",
+    "A:SER198",
+    "A:THR247",
+    "A:TYR134",
+    "A:TYR254",
+    "A:TYR31",
+    "A:TYR329",
+    "A:VAL246",
+    "A:VAL326"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

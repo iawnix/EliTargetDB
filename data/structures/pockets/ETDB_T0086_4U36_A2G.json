@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0086",
+  "gene_symbol": "P81371",
+  "uniprot_id": "P81371",
+  "pdb_id": "4U36",
+  "ligand_ccd": "A2G",
+  "pocket_center": [
+    -21.239,
+    -26.708,
+    -32.074
+  ],
+  "pocket_size": [
+    16.3,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA86",
+    "A:ASN129",
+    "A:ASP103",
+    "A:ASP216",
+    "A:ASP87",
+    "A:GLY104",
+    "A:GLY105",
+    "A:GLY212",
+    "A:HIS217",
+    "A:LEU213",
+    "A:PHE106",
+    "A:PHE127",
+    "A:SER211",
+    "A:SER214",
+    "A:TRP131"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 14
+}

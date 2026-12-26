@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0164",
+  "gene_symbol": "DHAR2",
+  "uniprot_id": "Q9FRL8",
+  "pdb_id": "5LOL",
+  "ligand_ccd": "GSH",
+  "pocket_center": [
+    3.163,
+    9.232,
+    18.228
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    20.18
+  ],
+  "pocket_residues": [
+    "A:ARG25",
+    "A:ASP19",
+    "A:ASP72",
+    "A:ASP74",
+    "A:CYS20",
+    "A:GLY58",
+    "A:LEU17",
+    "A:LYS47",
+    "A:LYS59",
+    "A:PHE22",
+    "A:PRO21",
+    "A:PRO61",
+    "A:SER73",
+    "A:VAL60"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 20
+}

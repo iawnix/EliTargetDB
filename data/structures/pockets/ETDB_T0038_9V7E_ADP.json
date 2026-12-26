@@ -1,0 +1,40 @@
+{
+  "target_id": "ETDB_T0038",
+  "gene_symbol": "CERK1",
+  "uniprot_id": "A0A0P0XII1",
+  "pdb_id": "9V7E",
+  "ligand_ccd": "ADP",
+  "pocket_center": [
+    13.199,
+    -4.368,
+    9.328
+  ],
+  "pocket_size": [
+    18.14,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA349",
+    "A:ALA447",
+    "A:ASN399",
+    "A:ASN448",
+    "A:ASP461",
+    "A:GLN402",
+    "A:GLU393",
+    "A:GLY331",
+    "A:ILE330",
+    "A:ILE395",
+    "A:LEU450",
+    "A:LYS351",
+    "A:LYS445",
+    "A:PHE394",
+    "A:TYR392",
+    "A:VAL338",
+    "A:VAL377"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 27
+}

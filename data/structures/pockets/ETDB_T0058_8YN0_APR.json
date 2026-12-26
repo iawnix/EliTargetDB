@@ -1,0 +1,51 @@
+{
+  "target_id": "ETDB_T0058",
+  "gene_symbol": "At5g66890",
+  "uniprot_id": "Q9FKZ2",
+  "pdb_id": "8YN0",
+  "ligand_ccd": "APR",
+  "pocket_center": [
+    76.481,
+    -48.564,
+    -5.789
+  ],
+  "pocket_size": [
+    19.19,
+    17.25,
+    21.14
+  ],
+  "pocket_residues": [
+    "B:ARG425",
+    "B:ARG475",
+    "B:ARG490",
+    "B:ARG493",
+    "B:ASN422",
+    "B:ASN472",
+    "B:ASP469",
+    "B:GLY489",
+    "B:HIS476",
+    "B:ILE470",
+    "B:LYS478",
+    "B:PRO491",
+    "B:TYR473",
+    "B:TYR485",
+    "E:ALA305",
+    "E:ASN380",
+    "E:ASP436",
+    "E:GLU308",
+    "E:ILE302",
+    "E:LEU437",
+    "E:LEU438",
+    "E:LYS301",
+    "E:LYS311",
+    "E:MET300",
+    "E:MET304",
+    "E:MET384",
+    "E:SER377"
+  ],
+  "contact_chains": [
+    "B",
+    "E"
+  ],
+  "n_ligand_atoms": 55
+}

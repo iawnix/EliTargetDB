@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0045",
+  "gene_symbol": "ICS1",
+  "uniprot_id": "Q9S7H8",
+  "pdb_id": "8W71",
+  "ligand_ccd": "ISJ",
+  "pocket_center": [
+    24.154,
+    9.966,
+    1.803
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA382",
+    "A:ALA383",
+    "A:ALA472",
+    "A:ALA529",
+    "A:ARG316",
+    "A:ARG515",
+    "A:GLU366",
+    "A:GLU545",
+    "A:GLY530",
+    "A:GLY532",
+    "A:HIS445",
+    "A:ILE514",
+    "A:LEU381",
+    "A:LYS549",
+    "A:THR384",
+    "A:THR531",
+    "A:TYR496",
+    "A:TYR528",
+    "A:VAL318",
+    "A:VAL473"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 16
+}

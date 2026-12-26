@@ -1,0 +1,61 @@
+{
+  "target_id": "ETDB_T0122",
+  "gene_symbol": "CKX8",
+  "uniprot_id": "E3T1X2",
+  "pdb_id": "8CK6",
+  "ligand_ccd": "FAD",
+  "pocket_center": [
+    -51.223,
+    14.995,
+    17.214
+  ],
+  "pocket_size": [
+    18.54,
+    26.38,
+    17.72
+  ],
+  "pocket_residues": [
+    "A:ALA109",
+    "A:ALA97",
+    "A:ARG99",
+    "A:ASN179",
+    "A:ASP167",
+    "A:GLN101",
+    "A:GLN108",
+    "A:GLN524",
+    "A:GLY100",
+    "A:GLY102",
+    "A:GLY144",
+    "A:GLY174",
+    "A:GLY175",
+    "A:GLY181",
+    "A:GLY183",
+    "A:GLY228",
+    "A:GLY231",
+    "A:HIS103",
+    "A:ILE182",
+    "A:ILE233",
+    "A:LEU171",
+    "A:LEU227",
+    "A:LEU487",
+    "A:MET119",
+    "A:PHE60",
+    "A:PRO98",
+    "A:SER104",
+    "A:SER178",
+    "A:SER521",
+    "A:THR166",
+    "A:THR172",
+    "A:THR176",
+    "A:TRP105",
+    "A:TRP382",
+    "A:TRP388",
+    "A:TYR168",
+    "A:TYR486",
+    "A:VAL232"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 53
+}

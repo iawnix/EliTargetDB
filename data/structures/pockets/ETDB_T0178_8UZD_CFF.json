@@ -1,0 +1,35 @@
+{
+  "target_id": "ETDB_T0178",
+  "gene_symbol": "A0AAN0NPC3",
+  "uniprot_id": "A0AAN0NPC3",
+  "pdb_id": "8UZD",
+  "ligand_ccd": "CFF",
+  "pocket_center": [
+    -22.982,
+    2.988,
+    16.553
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN223",
+    "A:ASN315",
+    "A:ASN355",
+    "A:CYS267",
+    "A:HIS157",
+    "A:HIS238",
+    "A:PHE26",
+    "A:PHE297",
+    "A:PHE319",
+    "A:TRP158",
+    "A:TRP239",
+    "A:TYR154"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 14
+}

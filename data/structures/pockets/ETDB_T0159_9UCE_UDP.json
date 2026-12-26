@@ -1,0 +1,40 @@
+{
+  "target_id": "ETDB_T0159",
+  "gene_symbol": "Q5IFH8",
+  "uniprot_id": "Q5IFH8",
+  "pdb_id": "9UCE",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    -29.481,
+    17.938,
+    -14.286
+  ],
+  "pocket_size": [
+    16.0,
+    18.59,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA345",
+    "A:ASN363",
+    "A:CYS284",
+    "A:GLN344",
+    "A:GLU367",
+    "A:GLY281",
+    "A:GLY340",
+    "A:HIS310",
+    "A:HIS359",
+    "A:LEU283",
+    "A:PHE280",
+    "A:PRO343",
+    "A:SER279",
+    "A:SER282",
+    "A:TRP341",
+    "A:VAL308",
+    "A:VAL342"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

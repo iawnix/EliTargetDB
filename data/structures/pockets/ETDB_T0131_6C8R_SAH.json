@@ -1,0 +1,47 @@
+{
+  "target_id": "ETDB_T0131",
+  "gene_symbol": "LAMT",
+  "uniprot_id": "B2KPR3",
+  "pdb_id": "6C8R",
+  "ligand_ccd": "SAH",
+  "pocket_center": [
+    -7.047,
+    4.135,
+    -56.2
+  ],
+  "pocket_size": [
+    21.06,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA160",
+    "A:ASN113",
+    "A:ASN118",
+    "A:ASN83",
+    "A:ASP114",
+    "A:ASP75",
+    "A:CYS78",
+    "A:GLN38",
+    "A:GLY140",
+    "A:GLY77",
+    "A:HIS115",
+    "A:HIS20",
+    "A:ILE42",
+    "A:MET22",
+    "A:PHE142",
+    "A:PHE76",
+    "A:PRO21",
+    "A:SER141",
+    "A:SER158",
+    "A:SER79",
+    "A:TRP163",
+    "A:TYR143",
+    "A:TYR159",
+    "A:TYR31"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 26
+}

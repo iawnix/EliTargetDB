@@ -1,0 +1,44 @@
+{
+  "target_id": "ETDB_T0061",
+  "gene_symbol": "LOC100037731",
+  "uniprot_id": "A0A3Q7EK40",
+  "pdb_id": "6S2P",
+  "ligand_ccd": "ADP",
+  "pocket_center": [
+    -19.448,
+    27.438,
+    7.406
+  ],
+  "pocket_size": [
+    16.0,
+    18.54,
+    16.76
+  ],
+  "pocket_residues": [
+    "N:ARG326",
+    "N:ARG478",
+    "N:ASP156",
+    "N:GLY188",
+    "N:GLY190",
+    "N:HIS480",
+    "N:LEU189",
+    "N:LEU314",
+    "N:LEU322",
+    "N:LEU353",
+    "N:LYS191",
+    "N:MET186",
+    "N:MET464",
+    "N:PHE160",
+    "N:PRO187",
+    "N:PRO352",
+    "N:THR192",
+    "N:THR193",
+    "N:VAL157",
+    "N:VAL158",
+    "N:VAL356"
+  ],
+  "contact_chains": [
+    "N"
+  ],
+  "n_ligand_atoms": 27
+}

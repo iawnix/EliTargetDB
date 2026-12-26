@@ -1,0 +1,48 @@
+{
+  "target_id": "ETDB_T0116",
+  "gene_symbol": "A0A164WR66",
+  "uniprot_id": "A0A164WR66",
+  "pdb_id": "8ZNK",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    24.596,
+    -0.931,
+    0.349
+  ],
+  "pocket_size": [
+    16.0,
+    16.11,
+    18.95
+  ],
+  "pocket_residues": [
+    "A:ARG312",
+    "A:ASN34",
+    "A:ASN369",
+    "A:ASP346",
+    "A:ASP373",
+    "A:GLN30",
+    "A:GLN350",
+    "A:GLN390",
+    "A:GLN67",
+    "A:GLY283",
+    "A:GLY367",
+    "A:HIS365",
+    "A:LEU351",
+    "A:PHE282",
+    "A:PRO349",
+    "A:SER281",
+    "A:SER31",
+    "A:SER370",
+    "A:THR284",
+    "A:THR285",
+    "A:TRP347",
+    "A:TRP368",
+    "A:TYR279",
+    "A:VAL310",
+    "A:VAL348"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

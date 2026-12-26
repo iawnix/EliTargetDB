@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0181",
+  "gene_symbol": "SKP1B",
+  "uniprot_id": "Q9FHW7",
+  "pdb_id": "9LUN",
+  "ligand_ccd": "GA3",
+  "pocket_center": [
+    140.793,
+    167.457,
+    137.345
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.36
+  ],
+  "pocket_residues": [
+    "B:ARG244",
+    "B:ARG35",
+    "B:ASP190",
+    "B:ASP243",
+    "B:GLY114",
+    "B:GLY115",
+    "B:GLY320",
+    "B:ILE126",
+    "B:ILE24",
+    "B:LEU323",
+    "B:LYS28",
+    "B:PHE238",
+    "B:PHE27",
+    "B:SER116",
+    "B:SER120",
+    "B:SER191",
+    "B:THR240",
+    "B:TYR127",
+    "B:TYR247",
+    "B:TYR31",
+    "B:TYR322",
+    "B:VAL239",
+    "B:VAL319"
+  ],
+  "contact_chains": [
+    "B"
+  ],
+  "n_ligand_atoms": 25
+}

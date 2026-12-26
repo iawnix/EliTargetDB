@@ -1,0 +1,54 @@
+{
+  "target_id": "ETDB_T0088",
+  "gene_symbol": "PER53",
+  "uniprot_id": "Q42578",
+  "pdb_id": "1PA2",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    1.38,
+    35.466,
+    34.671
+  ],
+  "pocket_size": [
+    16.0,
+    22.33,
+    19.5
+  ],
+  "pocket_residues": [
+    "A:ALA168",
+    "A:ALA174",
+    "A:ALA34",
+    "A:ARG173",
+    "A:ARG175",
+    "A:ARG31",
+    "A:ARG38",
+    "A:ARG75",
+    "A:ASN72",
+    "A:GLY172",
+    "A:HIS169",
+    "A:ILE148",
+    "A:ILE37",
+    "A:LEU162",
+    "A:LEU165",
+    "A:LEU220",
+    "A:LEU243",
+    "A:MET279",
+    "A:MET282",
+    "A:PHE152",
+    "A:PHE171",
+    "A:PHE275",
+    "A:PHE41",
+    "A:PRO139",
+    "A:PRO141",
+    "A:SER140",
+    "A:SER166",
+    "A:SER245",
+    "A:SER35",
+    "A:SER73",
+    "A:VAL178"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

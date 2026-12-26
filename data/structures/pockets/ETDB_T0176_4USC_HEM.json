@@ -1,0 +1,52 @@
+{
+  "target_id": "ETDB_T0176",
+  "gene_symbol": "A0A0A0Y4H8",
+  "uniprot_id": "A0A0A0Y4H8",
+  "pdb_id": "4USC",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    4.209,
+    -4.895,
+    26.612
+  ],
+  "pocket_size": [
+    20.57,
+    21.24,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA140",
+    "A:ALA168",
+    "A:ARG38",
+    "A:ARG75",
+    "A:GLY172",
+    "A:GLY31",
+    "A:GLY35",
+    "A:HIS169",
+    "A:HIS175",
+    "A:ILE171",
+    "A:ILE279",
+    "A:ILE37",
+    "A:LEU148",
+    "A:LEU165",
+    "A:LEU222",
+    "A:LEU245",
+    "A:MET162",
+    "A:MET282",
+    "A:PHE152",
+    "A:PHE41",
+    "A:PRO139",
+    "A:PRO141",
+    "A:PRO34",
+    "A:SER166",
+    "A:SER174",
+    "A:SER178",
+    "A:SER247",
+    "A:SER73",
+    "A:VAL173"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

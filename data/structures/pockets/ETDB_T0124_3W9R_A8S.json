@@ -1,0 +1,42 @@
+{
+  "target_id": "ETDB_T0124",
+  "gene_symbol": "PYL9",
+  "uniprot_id": "Q84MC7",
+  "pdb_id": "3W9R",
+  "ligand_ccd": "A8S",
+  "pocket_center": [
+    37.878,
+    -45.298,
+    -7.541
+  ],
+  "pocket_size": [
+    16.0,
+    17.83,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA91",
+    "A:ASN169",
+    "A:GLU143",
+    "A:GLU96",
+    "A:HIS117",
+    "A:ILE110",
+    "A:ILE112",
+    "A:ILE166",
+    "A:LEU119",
+    "A:LEU165",
+    "A:LEU89",
+    "A:LYS63",
+    "A:PHE65",
+    "A:PRO90",
+    "A:SER94",
+    "A:THR93",
+    "A:TYR122",
+    "A:VAL162",
+    "A:VAL85"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 19
+}

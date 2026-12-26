@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0054",
+  "gene_symbol": "ALD1",
+  "uniprot_id": "Q9ZQI7",
+  "pdb_id": "4FL0",
+  "ligand_ccd": "PLP",
+  "pocket_center": [
+    16.432,
+    -69.594,
+    202.141
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.07
+  ],
+  "pocket_residues": [
+    "A:ALA142",
+    "A:ALA253",
+    "A:ARG292",
+    "A:ASN223",
+    "A:ASP251",
+    "A:CYS219",
+    "A:GLN143",
+    "A:GLY141",
+    "A:LEU293",
+    "A:LYS284",
+    "A:PHE166",
+    "A:SER281",
+    "A:SER283",
+    "A:THR289",
+    "A:TYR169",
+    "A:TYR254",
+    "A:TYR378",
+    "B:ASN323",
+    "B:TYR108"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 16
+}

@@ -1,0 +1,43 @@
+{
+  "target_id": "ETDB_T0048",
+  "gene_symbol": "PNAE",
+  "uniprot_id": "Q9SE93",
+  "pdb_id": "3GZJ",
+  "ligand_ccd": "EVS",
+  "pocket_center": [
+    -24.352,
+    -3.012,
+    50.149
+  ],
+  "pocket_size": [
+    16.83,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:CYS20",
+    "A:GLY18",
+    "A:GLY19",
+    "A:LEU157",
+    "A:LEU187",
+    "A:LEU21",
+    "A:MET113",
+    "A:MET137",
+    "A:MET155",
+    "A:MET166",
+    "A:PHE125",
+    "A:PHE161",
+    "A:PHE219",
+    "A:PHE223",
+    "A:PHE227",
+    "A:PHE88",
+    "A:PRO124",
+    "A:SER218",
+    "A:SER87",
+    "A:TYR128"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 22
+}

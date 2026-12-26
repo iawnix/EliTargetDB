@@ -1,0 +1,51 @@
+{
+  "target_id": "ETDB_T0080",
+  "gene_symbol": "apx1",
+  "uniprot_id": "Q43758",
+  "pdb_id": "2VCN",
+  "ligand_ccd": "HEM",
+  "pocket_center": [
+    14.333,
+    55.709,
+    19.49
+  ],
+  "pocket_size": [
+    17.15,
+    21.03,
+    18.53
+  ],
+  "pocket_residues": [
+    "A:ALA134",
+    "A:ALA167",
+    "A:ALA168",
+    "A:ALA41",
+    "A:ARG172",
+    "A:ARG38",
+    "A:ASP133",
+    "A:GLY162",
+    "A:GLY166",
+    "A:GLY174",
+    "A:HIS163",
+    "A:HIS169",
+    "A:ILE165",
+    "A:LEU141",
+    "A:LEU159",
+    "A:LEU205",
+    "A:LEU242",
+    "A:LEU35",
+    "A:LEU37",
+    "A:PHE145",
+    "A:PHE175",
+    "A:PRO132",
+    "A:PRO34",
+    "A:SER160",
+    "A:SER173",
+    "A:SER207",
+    "A:TRP179",
+    "A:TYR235"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 43
+}

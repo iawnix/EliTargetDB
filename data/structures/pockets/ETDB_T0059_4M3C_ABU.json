@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0059",
+  "gene_symbol": "P86353",
+  "uniprot_id": "P86353",
+  "pdb_id": "4M3C",
+  "ligand_ccd": "ABU",
+  "pocket_center": [
+    -14.282,
+    -0.179,
+    -7.822
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA68",
+    "A:ASN2",
+    "A:ASN58",
+    "A:ASP4",
+    "A:ILE57",
+    "A:ILE59",
+    "A:LEU237",
+    "A:LYS236",
+    "A:PRO56",
+    "A:SER235",
+    "A:THR3",
+    "A:TRP207",
+    "D:ASN17",
+    "D:GLN15",
+    "D:PHE6",
+    "D:PHE8",
+    "D:THR7"
+  ],
+  "contact_chains": [
+    "A",
+    "D"
+  ],
+  "n_ligand_atoms": 7
+}

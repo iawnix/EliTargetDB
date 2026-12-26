@@ -1,0 +1,48 @@
+{
+  "target_id": "ETDB_T0189",
+  "gene_symbol": "ABCG25",
+  "uniprot_id": "Q84TH5",
+  "pdb_id": "8I3A",
+  "ligand_ccd": "ATP",
+  "pocket_center": [
+    138.111,
+    130.188,
+    91.995
+  ],
+  "pocket_size": [
+    18.23,
+    16.0,
+    19.88
+  ],
+  "pocket_residues": [
+    "A:ARG81",
+    "A:GLN147",
+    "A:GLN232",
+    "A:GLY104",
+    "A:GLY106",
+    "A:HIS265",
+    "A:ILE83",
+    "A:LYS107",
+    "A:PRO102",
+    "A:SER103",
+    "A:SER105",
+    "A:SER108",
+    "A:THR109",
+    "A:VAL49",
+    "B:ARG205",
+    "B:CYS194",
+    "B:GLU211",
+    "B:GLY206",
+    "B:GLY209",
+    "B:GLY210",
+    "B:GLY236",
+    "B:ILE207",
+    "B:SER208",
+    "B:THR197"
+  ],
+  "contact_chains": [
+    "A",
+    "B"
+  ],
+  "n_ligand_atoms": 31
+}

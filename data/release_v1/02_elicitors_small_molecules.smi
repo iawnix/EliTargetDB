@@ -1,0 +1,218 @@
+C1=CC=C(C(=C1)C(=O)O)O	ETDB_E0001	Salicylic acid
+C1=CC=C(C(=C1)C(=O)O)O	ETDB_E0002	Methyl salicylate
+C1=CC(=C2C(=C1)N=NS2)C(=O)O	ETDB_E0003	Acibenzolar acid
+C1=CC(=C2C(=C1)N=NS2)C(=O)O	ETDB_E0004	Acibenzolar-S-methyl
+C1=C(C=C(N=C1Cl)Cl)C(=O)O	ETDB_E0005	2,6-Dichloroisonicotinic acid
+C1=CC(=CC=C1C(=O)O)O	ETDB_E0006	4-Hydroxybenzoic acid
+C[C@H](CC(=O)O)N	ETDB_E0007	(R)-beta-Aminobutyric acid
+C[C@@H](CC(=O)O)N	ETDB_E0008	(S)-beta-Aminobutyric acid
+C1CCN[C@@H](C1)C(=O)O	ETDB_E0009	L-Pipecolic acid
+C1CCN([C@@H](C1)C(=O)O)O	ETDB_E0010	N-Hydroxypipecolic acid
+CC/C=C\C[C@H]1[C@H](CCC1=O)CC(=O)N[C@H]([C@@H](C)CC)C(=O)O	ETDB_E0011	(+)-7-iso-Jasmonoyl-L-isoleucine
+CC/C=C\C[C@H]1[C@H](CCC1=O)CC(=O)N[C@H]([C@@H](C)CC)C(=O)O	ETDB_E0012	Methyl jasmonate
+CC[C@@H]1C[C@H]2[C@H](CCC2=O)C(=C1)C(=O)N[C@]3(C[C@@H]3CC)C(=O)O	ETDB_E0013	Coronatine
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N	ETDB_E0014	Adenosine 5'-triphosphate
+C1=CC(=C[N+](=C1)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)OP(=O)([O-])OC[C@@H]3[C@H]([C@H]([C@@H](O3)N4C=NC5=C(N=CN=C54)N)O)O)O)O)C(=O)N	ETDB_E0015	Nicotinamide adenine dinucleotide
+C1=CC=C2C(=C1)C=NS2(=O)=O	ETDB_E0016	1,2-Benzisothiazole 1,1-dioxide
+C1=CC=C2C(=C1)C=NS2(=O)=O	ETDB_E0017	Probenazole
+CC1=C(SN=N1)C(=O)O	ETDB_E0018	4-Methyl-1,2,3-thiadiazole-5-carboxylic acid
+CC1=C(SN=N1)C(=O)O	ETDB_E0019	Tiadinil
+C1(=C(SN=C1Cl)C(=O)O)Cl	ETDB_E0020	3,4-Dichloroisothiazole-5-carboxylic acid
+C1(=C(SN=C1Cl)C(=O)O)Cl	ETDB_E0021	Isotianil
+CC(=O)OC1=CC=CC=C1C(=O)O	ETDB_E0022	Acetylsalicylic acid
+CCC(C)C(C(=O)O)O	ETDB_E0023	Isoleucic acid
+CCOP(=O)(C(C1=CC=CC=C1F)NC2=NC3=C(C=CC=C3S2)C)OCC	ETDB_E0024	Dufulin
+C/C(=C\CNC1=NC=NC2=C1NC=N2)/CO	ETDB_E0025	(2E)-2-methyl-4-(9H-purin-6-ylamino)but-2-en-1-ol
+C[C@@]12[C@H](C=C[C@@]3([C@@H]1[C@@H]([C@]45[C@H]3CC[C@](C4)(C(=C)C5)O)C(=O)O)OC2=O)O	ETDB_E0026	GIBBERELLIN A3
+CC(=O)N[C@@H]1[C@H]([C@@H]([C@H](O[C@@H]1O)CO)O)O	ETDB_E0027	2-acetamido-2-deoxy-alpha-D-glucopyranose
+CC/C=C\C[C@@H]1[C@H](CCC1=O)CC(=O)O	ETDB_E0029	{(1R,2R)-3-oxo-2-[(2Z)-pent-2-en-1-yl]cyclopentyl}acetic acid
+CCCCCCCCCCCCCCCCCC(=O)OC[C@H](COP(=O)(O)OCC[N+](C)(C)C)O	ETDB_E0032	(7R)-4,7-DIHYDROXY-N,N,N-TRIMETHYL-10-OXO-3,5,9-TRIOXA-4-PHOSPHAHEPTACOSAN-1-AMINIUM 4-OXIDE
+C[C@@]12CCC[C@@]([C@H]1CC[C@]34[C@H]2CC[C@](C3)(C(=C)C4)O)(C)C(=O)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O	ETDB_E0033	steviol-19-o-glucoside
+CC1=CC(=O)CC([C@]1(/C=C/C(=CC(=O)O)C)O)(C)C	ETDB_E0035	(2Z,4E)-5-[(1S)-1-hydroxy-2,6,6-trimethyl-4-oxocyclohex-2-en-1-yl]-3-methylpenta-2,4-dienoic acid
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)O)O)O)N	ETDB_E0036	ADENOSINE MONOPHOSPHATE
+C1=CC=C(C(=C1)C(=O)O)Br	ETDB_E0037	2-bromobenzoic acid
+C[C@@H](CCO)O	ETDB_E0038	1,3-BUTANEDIOL
+C=C(C(=O)O)O[C@@H]1C=C(C=C[C@H]1O)C(=O)O	ETDB_E0040	(3R,4R)-3-[(1-carboxyethenyl)oxy]-4-hydroxycyclohexa-1,5-diene-1-carboxylic acid
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)O)O)O)N	ETDB_E0041	ADENOSINE-5'-DIPHOSPHATE
+C1=CC=C2C(=C1)C(S[C@H](O2)N)O	ETDB_E0042	2-AMINO-4H-1,3-BENZOXATHIIN-4-OL
+CC/C=C\C[C@@H]1[C@H](CCC1=O)CC(=O)N[C@@H]([C@@H](C)CC)C(=O)O	ETDB_E0043	N-({(1R,2R)-3-oxo-2-[(2Z)-pent-2-en-1-yl]cyclopentyl}acetyl)-L-isoleucine
+C1=CC(=C(C=C1/C=C/C2=CC(=CC(=C2)O)O)O)O	ETDB_E0045	PICEATANNOL
+C1=CC=C2C(=C1)C(=CN2)CC(=O)O	ETDB_E0054	1H-INDOL-3-YLACETIC ACID
+C([C@@H]1[C@H]([C@H]([C@@H](O1)O)O)O)OP(=O)(O)O	ETDB_E0056	5-O-phosphono-beta-D-ribofuranose
+C1COCCO1	ETDB_E0059	1,4-DIETHYLENE DIOXIDE
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OC[C@@H]4[C@H]([C@H]([C@@H](O4)O)O)O)O)O)N	ETDB_E0062	ADENOSINE-5-DIPHOSPHORIBOSE
+C1=CC(=CC=C1/C=C/C2=CC(=CC(=C2)O)O)O	ETDB_E0066	RESVERATROL
+CC(C)(C)OC(=O)NCCCCCC[C@@H](C1=CNC2=CC=CC=C21)C(=O)O	ETDB_E0069	(2S)-8-[(tert-butoxycarbonyl)amino]-2-(1H-indol-3-yl)octanoic acid
+COC1=CC(=CC(=C1)/C=C/C2=CC=C(C=C2)O)OC	ETDB_E0071	Pterostilbene
+CCCC[C@@H](C1=CNC2=CC=CC=C21)C(=O)O	ETDB_E0073	(2S)-2-(1H-indol-3-yl)hexanoic acid
+CCC[C@@H](C1=CNC2=CC=CC=C21)C(=O)O	ETDB_E0074	(2S)-2-(1H-indol-3-yl)pentanoic acid
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(CP(=O)(O)OP(=O)(O)O)O)O)O)N	ETDB_E0076	DIPHOSPHOMETHYLPHOSPHONIC ACID ADENOSYL ESTER
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)O)O)O[C@H]4[C@@H]([C@@H]([C@H](O4)COP(=O)(O)O)O)O)N	ETDB_E0077	[(2R,3R,4R,5R)-5-(6-aminopurin-9-yl)-4-[(2S,3R,4S,5R)-3,4-bis(oxidanyl)-5-(phosphonooxymethyl)oxolan-2-yl]oxy-3-oxidanyl-oxolan-2-yl]methyl phosphono hydrogen phosphate
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OC[C@@H]4[C@H]([C@H]([C@@H](O4)O[C@@H]5[C@@H]([C@H](O[C@H]5N6C=NC7=C(N=CN=C76)N)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)O)O)O)N	ETDB_E0080	[[(2~{R},3~{R},4~{R},5~{R})-5-(6-aminopurin-9-yl)-4-[(2~{S},3~{R},4~{S},5~{R})-5-[[[[(2~{R},3~{S},4~{R},5~{R})-5-(6-aminopurin-9-yl)-3,4-bis(oxidanyl)oxolan-2-yl]methoxy-oxidanyl-phosphoryl]oxy-oxidanyl-phosphoryl]oxymethyl]-3,4-bis(oxidanyl)oxolan-2-yl]oxy-3-oxidanyl-oxolan-2-yl]methoxy-oxidanyl-phosphoryl] phosphono hydrogen phosphate
+C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O	ETDB_E0081	URIDINE-5'-MONOPHOSPHATE
+C1[C@@H]([C@H](O[C@H]1N2C=NC3=C(N=CN=C32)N)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O	ETDB_E0082	2'-DEOXYADENOSINE 5'-TRIPHOSPHATE
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)O)O)O[C@H]4[C@@H]([C@@H]([C@H](O4)COP(=O)(O)O)O)O)N	ETDB_E0083	2'-O-[(5'-PHOSPHO)RIBOSYL]ADENOSINE-5'-MONOPHOSPHATE
+C[C@@H]([C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2COC(=O)[C@@H]4[C@@]3(C[C@H]([C@H](C4)O)O)C)C)[C@H]([C@@H]([C@@H](C)C(C)C)O)O	ETDB_E0084	Brassinolide
+C1=C(C=C(C=C1N=[N+]=[N-])O)C(=O)O	ETDB_E0085	4-Azidosalicylic acid
+CN(C)C(=N)N=C(N)N	ETDB_E0086	Metformin
+C1=CN=CC=C1C(=O)N=N	ETDB_E0088	4-(DIAZENYLCARBONYL)PYRIDINE
+C1=CC=C(C=C1)C(=O)O	ETDB_E0089	BENZOIC ACID
+CC1=C2C=COC=C2OC1=O	ETDB_E0090	3-methyl-2H-furo[2,3-c]pyran-2-one
+CC1=C(C=CC=C1[N+](=O)[O-])NC2=CC=CC=C2C(=O)O	ETDB_E0091	2-(2-methyl-3-nitroanilino)benzoic acid
+C1COCCN1CCCS(=O)(=O)O	ETDB_E0095	3[N-MORPHOLINO]PROPANE SULFONIC ACID
+CC(C)(C)CC(C)(C)C1=CC=C(C=C1)OCCOCCOCCOCCOCCOCCOCCOCCOCCO	ETDB_E0098	2-(2-{2-[2-(2-{2-[2-(2-{2-[4-(1,1,3,3-TETRAMETHYL-BUTYL)-PHENOXY]-ETHOXY}-ETHOXY)-ETHOXY]-ETHOXY}-ETHOXY)-ETHOXY]-ETHOX
+Y}-ETHOXY)-ETHANOL
+C1CCN(C1)C=O	ETDB_E0099	pyrrolidine-1-carbaldehyde
+CCOC1=CC=C(C=C1)CN2CCN(CC2CCO)C/C=C/C3=CC=C(C=C3)OC	ETDB_E0100	2-{(2S)-1-[(4-ethoxyphenyl)methyl]-4-[(2E)-3-(4-methoxyphenyl)prop-2-en-1-yl]piperazin-2-yl}ethan-1-ol
+C1=CC=C(C(=C1)C(=O)NO)O	ETDB_E0101	SALICYLHYDROXAMIC ACID
+C1CN(CCN1C2=CC=CC=C2)C(=O)N3C=CN=N3	ETDB_E0103	(4-phenylpiperazin-1-yl)(1H-1,2,3-triazol-1-yl)methanone
+C1[C@@H]([C@@H]2[C@](O1)(C(C(=O)O2)(O)O)O)O	ETDB_E0104	(3aS,6S,6aR)-3,3,3a,6-tetrahydroxytetrahydrofuro[3,2-b]furan-2(3H)-one (non-preferred name)
+CC(C)C[C@H]1C(=O)N2CCC[C@H]2C(=O)N1	ETDB_E0105	(3~{S},8~{a}~{S})-3-(2-methylpropyl)-2,3,6,7,8,8~{a}-hexahydropyrrolo[1,2-a]pyrazine-1,4-dione
+C(CCO)CO	ETDB_E0107	1,4-BUTANEDIOL
+C1=CC=C2C(=C1)C(=CC=C2Br)S(=O)(=O)NCC3=CC=CC=N3	ETDB_E0109	4-bromo-N-(pyridin-2-ylmethyl)naphthalene-1-sulfonamide
+C1CN(CCN1C2=CC=C(C=C2)C(F)(F)F)C(=O)N3C=CN=N3	ETDB_E0110	(1H-1,2,3-triazol-1-yl){4-[4-(trifluoromethyl)phenyl]piperazin-1-yl}methanone
+C[C@H]([C@H](C=O)O)C(O)O	ETDB_E0111	(2R,3R)-2,4,4-trihydroxy-3-methylbutanal
+C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O)F)O)O)O	ETDB_E0113	2-deoxy-2-fluoro-alpha-D-glucopyranose
+CCCCCCCC	ETDB_E0114	N-OCTANE
+CCCCC[C@H]1[C@H](O1)C/C=C\CCCCCCCC(=O)O	ETDB_E0115	(9Z)-11-[(2R,3S)-3-pentyloxiran-2-yl]undec-9-enoic acid
+C1=CC(=C(C=C1Cl)Cl)OCC(=O)O	ETDB_E0116	(2,4-DICHLOROPHENOXY)ACETIC ACID
+CC/C=C\C[C@@H](/C=C/C=C\CCCCCCCC(=O)O)O	ETDB_E0117	(9Z,11E,13S,15Z)-13-hydroxyoctadeca-9,11,15-trienoic acid
+CCCCC[C@@H](/C=C/C=C\CCCCCCCC(=O)O)O	ETDB_E0118	(9Z,11E,13S)-13-hydroxyoctadeca-9,11-dienoic acid
+CCCNC(=O)O[C@@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O)O)NC(=O)C	ETDB_E0119	2-acetamido-2-deoxy-1-O-(propylcarbamoyl)-alpha-D-glucopyranose
+CC1=CC=C(C=C1)CS(=O)(=O)NC2=CC(=C(C=C2)C#N)C3CC3	ETDB_E0120	N-(4-cyano-3-cyclopropylphenyl)-1-(4-methylphenyl)methanesulfonamide
+C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O	ETDB_E0128	CITRATE ANION
+C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O	ETDB_E0132	3,5,7-TRIHYDROXY-2-(4-HYDROXYPHENYL)-4H-CHROMEN-4-ONE
+C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O	ETDB_E0133	3,5,7,3',4'-PENTAHYDROXYFLAVONE
+C1=CC(=C(C=C1[C@H]2[C@@H](C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O	ETDB_E0134	(2S,3S)-2-(3,4-DIHYDROXYPHENYL)-3,5,7-TRIHYDROXY-2,3-DIHYDRO-4H-CHROMEN-4-ONE
+C1=CC=C(C=C1)NC(=O)NC2=CC(=NC=C2)Cl	ETDB_E0135	1-(2-chloropyridin-4-yl)-3-phenylurea
+C1=CC(=CC=C1CS)[N+](=O)[O-]	ETDB_E0137	(4-nitrophenyl)methanethiol
+C1CCC(CC1)(C(=O)O)NC(=O)CC2=CC(=C(C(=C2)C3CC3)N4C=C(N=N4)CNC(=O)C5=NC6=CC=CC=C6N=C5)C7CC7	ETDB_E0138	1-{2-[3,5-dicyclopropyl-4-(4-{[(quinoxaline-2-carbonyl)amino]methyl}-1H-1,2,3-triazol-1-yl)phenyl]acetamido}cyclohexane-1-carboxylic acid
+C1CCC(CC1)(C(=O)O)NC(=O)CC2=CC(=C(C(=C2)C3CC3)N4C=C(N=N4)CNC(=O)C5=NC6=C(C=C5)C=C(C=C6)F)C7CC7	ETDB_E0142	antabactin
+COC1=CC(=C(C=C1)C(=O)N)NC(=O)NC2=CC(=CC(=C2)Cl)Cl	ETDB_E0144	2-[[3,5-bis(chloranyl)phenyl]carbamoylamino]-4-methoxy-benzamide
+C1=CC=C2C(=C1)C=CC=C2CC(=O)O	ETDB_E0149	NAPHTHALEN-1-YL-ACETIC ACID
+CC1=C(C2=C3N1[C@@H](COC3=CC=C2)CN4CCOCC4)C(=O)C5=CC=CC6=CC=CC=C65	ETDB_E0151	{(3R)-5-methyl-3-[(morpholin-4-yl)methyl]-2,3-dihydro[1,4]oxazino[2,3,4-hi]indol-6-yl}(naphthalen-1-yl)methanone
+C(CNC(CO)(CO)CO)CNC(CO)(CO)CO	ETDB_E0153	2-[3-(2-HYDROXY-1,1-DIHYDROXYMETHYL-ETHYLAMINO)-PROPYLAMINO]-2-HYDROXYMETHYL-PROPANE-1,3-DIOL
+C1=CC=C(C(=C1)CCO)NC(=O)NC2=CC(=CC(=C2)Cl)OC(F)(F)F	ETDB_E0154	1-(3-Chloro-5-trifluoromethoxy-phenyl)-3-[2-(2-hydroxy-ethyl)-phenyl]-urea
+CC1=NC=C(C(=C1O)CNCC(=O)O)COP(=O)(O)O	ETDB_E0155	N-GLYCINE-[3-HYDROXY-2-METHYL-5-PHOSPHONOOXYMETHYL-PYRIDIN-4-YL-METHANE]
+C[C@@]12[C@H](CC[C@@]3([C@@H]1[C@@H]([C@]45[C@H]3CC[C@H](C4)C(=C)C5)C(=O)O)OC2=O)O	ETDB_E0156	GIBBERELLIN A4
+C[C@@]12CCC[C@@]([C@H]1CC[C@]34[C@H]2CC[C@](C3)(C(=C)C4)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO)O)O)O)(C)C(=O)O	ETDB_E0157	Steviolbioside
+CCC1=C(C(=CC(=C1)NS(=O)(=O)CC2=CC=C(C=C2)C)C)C#N	ETDB_E0158	N-(4-cyano-3-ethyl-5-methylphenyl)-1-(4-methylphenyl)methanesulfonamide
+C1=CC=C(C(=C1)C(=O)N)NC(=O)NC2=CC(=CC(=C2)Cl)Cl	ETDB_E0159	2-[[3,5-bis(chloranyl)phenyl]carbamoylamino]benzamide
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)O)OP(=O)(O)O)O)N	ETDB_E0160	ADENOSINE-3'-5'-DIPHOSPHATE
+C1=CC=C2C(=C1)C=CC=C2S(=O)(=O)NCC3=CC=CC=N3	ETDB_E0161	N-(pyridin-2-ylmethyl)naphthalene-1-sulfonamide
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C	ETDB_E0165	Quinabactin
+CCCCCCCCCCO[C@H]1[C@@H]([C@H]([C@@H]([C@H](O1)CO)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O)O	ETDB_E0166	DECYL-BETA-D-MALTOPYRANOSIDE
+C1=CC=C2C(=C1)C(=CN2)C=O	ETDB_E0169	1H-INDOLE-3-CARBALDEHYDE
+C1CCC(CC1)(C2=CSC=C2)C(=O)NS(=O)(=O)CC3=CC=C(C=C3)C#N	ETDB_E0170	N-{[(4-cyanophenyl)methyl]sulfonyl}-1-(thiophen-3-yl)cyclohexane-1-carboxamide
+COC1=C(C=C2C(=C1)C=CC(=O)O2)O	ETDB_E0172	7-hydroxy-6-methoxy-2H-1-benzopyran-2-one
+CC1=CN(C=C1)C2=NC=NC3=C2NC=N3	ETDB_E0175	6-(3-methyl-1H-pyrrol-1-yl)-9H-purine
+C1=CC(=CC(=C1)OC(F)(F)F)NC(=O)NC2=CN=NS2	ETDB_E0176	1-(1,2,3-thiadiazol-5-yl)-3-[3-(trifluoromethoxy)phenyl]urea
+C1=CC(=C(C=C1OC(F)(F)F)NC(=O)NC2=CC(=CC(=C2)Cl)Cl)C(=O)N	ETDB_E0177	2-[[3,5-bis(chloranyl)phenyl]carbamoylamino]-4-(trifluoromethyloxy)benzamide
+C1=CC=C(C(=C1)CCO)NC(=O)NC2=CC(=CC=C2)OC(F)(F)F	ETDB_E0178	1-[2-(2-Hydroxy-ethyl)-phenyl]-3-(3-trifluoromethoxy-phenyl)-urea
+C1=CC=C(C(=C1)CCO)NC(=O)NC2=CN=NS2	ETDB_E0179	1-[2-(2-hydroxyethyl)phenyl]-3-(1,2,3-thiadiazol-5-yl)urea
+C1=CC(=C(C=C1OC(F)(F)F)NC(=O)NC2=C(C(=CC(=C2)Cl)Cl)CCO)C(=O)N	ETDB_E0180	2-[[3,5-bis(chloranyl)-2-(2-hydroxyethyl)phenyl]carbamoylamino]-4-(trifluoromethyloxy)benzamide
+C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O	ETDB_E0184	3,5,7-TRIHYDROXY-2-(3,4,5-TRIHYDROXYPHENYL)-4H-CHROMEN-4-ONE
+COC1=CC(=CC(=C1)O)/C=C/C2=CC=C(C=C2)O	ETDB_E0185	3-[(E)-2-(4-hydroxyphenyl)ethenyl]-5-methoxy-phenol
+C(COCCOCCOCCOCCOCCOCCO)O	ETDB_E0187	3,6,9,12,15,18-HEXAOXAICOSANE-1,20-DIOL
+C[C@@H]([C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC(=O)[C@@H]4[C@@]3(C[C@H]([C@H](C4)O)O)C)C)[C@H]([C@@H]([C@@H](C)C(C)C)O)O	ETDB_E0189	Castasterone
+C(=N)(N)[Se]	ETDB_E0190	selenourea
+CC1=C[C@H]2[C@]([C@@H](C1=O)O)([C@]3(C[C@H]([C@H]([C@@]34CO4)O2)O)C)CO	ETDB_E0192	(3alpha,7alpha)-3,7,15-trihydroxy-12,13-epoxytrichothec-9-en-8-one
+COC1=C(C=CC(=C1)CCNC(=O)[C@H](C2=CC=C(C=C2)Cl)OCC#C)OCC#C	ETDB_E0195	(2S)-2-(4-chlorophenyl)-N-{2-[3-methoxy-4-(prop-2-yn-1-yloxy)phenyl]ethyl}-2-(prop-2-yn-1-yloxy)ethanamide
+C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC2=C(OC3=CC(=CC(=C3C2=O)O)O)C4=CC(=C(C=C4)O)O)O)O)O	ETDB_E0196	2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-4-oxo-4H-chromen-3-yl 6-deoxy-alpha-L-mannopyranoside
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=CC(=C(C=C3)C)F	ETDB_E0197	1-(3-fluoro-4-methylphenyl)-N-(2-oxo-1-propyl-1,2,3,4-tetrahydroquinolin-6-yl)methanesulfonamide
+CCCCCCSC1=C([C@@](C(CC1=O)(C)C)(/C=C/C(=C\C(=O)O)/C)O)C	ETDB_E0199	(2Z,4E)-5-[(1S)-3-(hexylsulfanyl)-1-hydroxy-2,6,6-trimethyl-4-oxocyclohex-2-en-1-yl]-3-methylpenta-2,4-dienoic acid
+c1cc(ccc1S(Nc2c(cc(cc2[N+](=O)[O-])Br)[N+](=O)[O-])(O)O)Br	ETDB_E0200	4-bromo-N-[(4-bromophenyl)di(hydroxy)-lambda~4~-sulfanyl]-2,6-dinitroaniline
+CC1=C[C@@H]2[C@@]3(CO[C@]1([C@H]3O)O)[C@]4(C[C@H]([C@H]([C@]4(CSC[C@@H](C(=O)O)N)O)O2)O)C	ETDB_E0201	Deoxynivalenol-13-cysteine
+C[C@@H](CC(=O)O)/C=C/[C@@]1([C@@]2(CC(=O)C[C@]1(OC2)C)C)O	ETDB_E0204	(3S,4E)-5-[(1R,5R,8S)-8-hydroxy-1,5-dimethyl-3-oxo-6-oxabicyclo[3.2.1]octan-8-yl]-3-methylpent-4-enoic acid
+CC1=C[C@H](OC1=O)O	ETDB_E0207	(5S)-5-hydroxy-3-methylfuran-2(5H)-one
+CC[C@H]([C@H]([C@@H]([C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2COC(=O)[C@@H]4[C@@]3(C[C@H]([C@H](C4)O)O)C)C)O)O)C(C)C	ETDB_E0209	28-Homobrassinolide
+C1CCC(CC1)(C(=O)O)NC(=O)CC2=CC(=C(C=C2)C#N)C3CC3	ETDB_E0210	1-{[(4-cyano-3-cyclopropylphenyl)acetyl]amino}cyclohexane-1-carboxylic acid
+C1[C@]2([C@@H](C3=C(O1)C=C(C=C3)O)OC4=CC5=C(C=C42)OCO5)O	ETDB_E0211	(6AR,12AR)-6H-[1,3]DIOXOLO[5,6][1]BENZOFURO[3,2-C]CHROMENE-3,6A(12AH)-DIOL
+C1=CC(=CC=C1[C@@H]2[C@H](OC3=C(C2=O)C=CC(=C3)O)O)O	ETDB_E0212	(2S,3R)-2,7-DIHYDROXY-3-(4-HYDROXYPHENYL)-2,3-DIHYDRO-4H-CHROMEN-4-ONE
+CC1=CC(=O)CC([C@]1(C#C/C(=C\C(=O)O)/C(F)(F)F)O)(C)C	ETDB_E0213	(~{E})-3-(trifluoromethyl)-5-[(1~{S})-2,6,6-trimethyl-1-oxidanyl-4-oxidanylidene-cyclohex-2-en-1-yl]pent-2-en-4-ynoic acid
+C[C@@H]([C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2COC(=O)[C@@H]4[C@@]3(C[C@H]([C@H](C4)O)O)C)C)[C@H]([C@@H]([C@H](C)C(C)C)O)O	ETDB_E0214	24-epi-brassinolide
+CC1=CC=C(C=C1)C#CCO[C@H]2CC([C@](C(=C2)C)(/C=C/C(=C\C(=O)O)/C)O)(C)C	ETDB_E0216	(2Z,4E)-3-methyl-5-[(1S,4S)-2,6,6-trimethyl-4-[3-(4-methylphenyl)prop-2-ynoxy]-1-oxidanyl-cyclohex-2-en-1-yl]penta-2,4-dienoic acid
+CC1=CC(=O)CC([C@]1(/C=C/C(=C\C(=O)O)/C2CC2)O)(C)C	ETDB_E0217	(2~{Z},4~{E})-3-cyclopropyl-5-[(1~{S})-2,6,6-trimethyl-1-oxidanyl-4-oxidanylidene-cyclohex-2-en-1-yl]penta-2,4-dienoic acid
+C1[C@]2([C@@H](C3=C(O1)C=C(C=C3)CO)OC4=CC5=C(C=C42)OCO5)O	ETDB_E0218	(6AR,12AR)-3-(HYDROXYMETHYL)-6H-[1,3]DIOXOLO[5,6][1]BENZOFURO[3,2-C]CHROMEN-6A(12AH)-OL
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=C(C=C(C=C3)C)F	ETDB_E0221	1-(2-fluoro-4-methylphenyl)-N-(2-oxo-1-propyl-1,2,3,4-tetrahydroquinolin-6-yl)methanesulfonamide
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=C(C(=C(C(=C3F)F)C)F)F	ETDB_E0222	N-(2-oxo-1-propyl-1,2,3,4-tetrahydroquinolin-6-yl)-1-(2,3,5,6-tetrafluoro-4-methylphenyl)methanesulfonamide
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=CC(=C(C=C3)C)Cl	ETDB_E0223	1-(3-chloro-4-methylphenyl)-N-(2-oxo-1-propyl-1,2,3,4-tetrahydroquinolin-6-yl)methanesulfonamide
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=CC(=C(C(=C3)F)C)F	ETDB_E0224	1-(3,5-difluoro-4-methylphenyl)-N-(2-oxo-1-propyl-1,2,3,4-tetrahydroquinolin-6-yl)methanesulfonamide
+C[C@@H]([C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC(=O)[C@@H]4[C@@]3(CC[C@H](C4)O)C)C)[C@H]([C@@H]([C@@H](C)C(C)C)O)O	ETDB_E0225	Typhasterol
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=CC=CC=C3	ETDB_E0226	N-(2-oxo-1-propyl-1,2,3,4-tetrahydroquinolin-6-yl)-1-phenylmethanesulfonamide
+C1=CC=C2C(=C1)C(=CN2)C3=NC=CS3	ETDB_E0229	(2Z)-2-indol-3-ylidene-3H-1,3-thiazole
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=C(C(=C(C=C3)C)F)F	ETDB_E0231	1-(2,3-difluoro-4-methylphenyl)-N-(2-oxo-1-propyl-1,2,3,4-tetrahydroquinolin-6-yl)methanesulfonamide
+CC1=C[C@@H](OC1=O)O/C=C/2\[C@H]3CC4=CC=CC=C4[C@H]3OC2=O	ETDB_E0233	(3E,3aR,8bS)-3-({[(2R)-4-methyl-5-oxo-2,5-dihydrofuran-2-yl]oxy}methylidene)-3,3a,4,8b-tetrahydro-2H-indeno[1,2-b]furan-2-one
+CC1=CC=C(C=C1)CS(=O)(=O)NC2=CC3=C(C=C2)N(C(=O)CC3)C	ETDB_E0237	N-(1-methyl-2-oxo-1,2,3,4-tetrahydroquinolin-6-yl)-1-(4-methylphenyl)methanesulfonamide
+C/C(=C/CO)/CO	ETDB_E0238	(2Z)-2-methylbut-2-ene-1,4-diol
+CN1C(=CC(=N1)Cl)C(=O)O	ETDB_E0240	3-chloro-1-methyl-1H-pyrazole-5-carboxylic acid
+CCOC(=O)C1=C2C(=CC=C1)N=NS2	ETDB_E0241	ethyl 1,2,3-benzothiadiazole-7-carboxylate
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CC4	ETDB_E0275	CHEMBL5985284
+CCCN1C(=O)CCC2=C1C(=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CC4)Cl	ETDB_E0276	CHEMBL5748932
+CCN1C(=O)CC(C2=C1C=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CC4)C	ETDB_E0277	CHEMBL5940474
+CCCN1C(=O)CC(C2=C1C=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CC4)C	ETDB_E0278	CHEMBL5746056
+CCCN1C(=O)CCC2=C1C(=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CC4)F	ETDB_E0279	CHEMBL5835002
+CCN1C(=O)CCC2=C1C(=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CC4)F	ETDB_E0280	CHEMBL6024933
+CCN1C(=O)CC(C2=C1C(=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CC4)F)C	ETDB_E0281	CHEMBL5846904
+CCCN1C(=O)CCC2=C1C=CC(=C2)NS(=O)(=O)CC3=CC=C(C=C3)C4CCCC4	ETDB_E0282	CHEMBL5932960
+COC(=O)CCCCCCCOC(CN1C=NC=N1)C2=CC=C(C=C2)Cl	ETDB_E0285	Methyl 8-[1-(4-chlorophenyl)-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+COC1=CC=CC(=C1)C(CN2C=NC=N2)OCCCCCCCC(=O)OC	ETDB_E0286	Methyl 8-[1-(3-methoxyphenyl)-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+CCCCCCCOC(=O)CCCCCCCOC(CN1C=CN=C1)C2=C(C=C(C=C2)Cl)Cl	ETDB_E0287	Schembl30876190
+COC(=O)CCCCCCCOC(CN1C=NC=N1)C2=CC3=CC=CC=C3C=C2	ETDB_E0288	Methyl 8-[1-naphthalen-2-yl-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+COC(=O)CCCCCCCOC(CN1C=CN=C1)C2=C(C=C(C=C2)Cl)Cl	ETDB_E0289	Methyl 8-[1-(2,4-dichlorophenyl)-2-imidazol-1-ylethoxy]octanoate
+COC(=O)CCCCCCCOC(CN1C=NC=N1)C2=CC(=C(C=C2)Cl)Cl	ETDB_E0290	Methyl 8-[1-(3,4-dichlorophenyl)-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+COC(=O)CCCCCCCOC(CN1C=NC=N1)C2=CC=CC=C2	ETDB_E0291	Methyl 8-[1-phenyl-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+COC(=O)CCCCCCCOC(CN1C=NC=N1)C2=C(C=C(C=C2)Cl)Cl	ETDB_E0292	Methyl 8-[1-(2,4-dichlorophenyl)-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+COC(=O)CCCCCCCOC(CN1C=NC=N1)C2=CC=C(C=C2)F	ETDB_E0293	Methyl 8-[1-(4-fluorophenyl)-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+COC1=CC=C(C=C1)C(CN2C=NC=N2)OCCCCCCCC(=O)OC	ETDB_E0294	Methyl 8-[1-(4-methoxyphenyl)-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+COC(=O)CCCCCCCOC(CN1C=NC=N1)C2=CC=C(C=C2)C3=CC=CC=C3	ETDB_E0295	Methyl 8-[1-(4-phenylphenyl)-2-(1,2,4-triazol-1-yl)ethoxy]octanoate
+C[C@H]1CCCC([C@]1(/C=C/C=C\C(=O)O)O)(C)C	ETDB_E0375	5-((1S,6S)-1-hydroxy-2,2,6-trimethylcyclohexyl)penta-2,4-dienoic acid
+C[C@H]1CCC[C@]([C@]1(/C=C/C=C\C(=O)O)O)(C)C(F)F	ETDB_E0376	(2Z,4E)-5-[(1S,2S,6S)-2-(difluoromethyl)-1-hydroxy-2,6-dimethylcyclohexyl]penta-2,4-dienoic acid
+CC1=CC(=O)C[C@]([C@]1(/C=C/C(=C\C(=O)O)/C)O)(C)C(F)F	ETDB_E0377	(+)-8'',8''-difluoro-ABA
+C[C@H]1CCC[C@@H]([C@]1(/C=C/C=C\C(=O)O)O)O	ETDB_E0378	5-((1S,2S,6S)-1,2-dihydroxy-6-methylcyclohexyl)penta-2,4-dienoic acid
+C1=CC(=CC(=C1)Cl)NC2=NC(=NC3=C2NC=N3)Cl	ETDB_E0410	2-chloro-N-(3-chlorophenyl)-9H-purin-6-amine
+C1=CC(=CC=C1NC2=NC(=NC3=C2NC=N3)Cl)Cl	ETDB_E0411	2-chloro-N-(4-chlorophenyl)-9H-purin-6-amine
+C1=CC(=CC(=C1)F)NC2=NC(=NC3=C2NC=N3)Cl	ETDB_E0412	2-Chloro-6-(3-fluoro-phenyl-amino)-purine
+C1=CC=C(C(=C1)NC2=NC(=NC3=C2NC=N3)Cl)O	ETDB_E0413	2-(2-chloro-9H-purin-6-ylamino)phenol
+C1=CC(=CC(=C1)O)NC2=NC(=NC3=C2NC=N3)Cl	ETDB_E0414	3-(2-chloro-9H-purin-6-ylamino)phenol
+C1=CC(=CC=C1NC2=NC(=NC3=C2NC=N3)Cl)O	ETDB_E0415	4-(2-chloro-9H-purin-6-ylamino)phenol
+COC1=CC=CC(=C1)NC2=NC(=NC3=C2NC=N3)Cl	ETDB_E0416	2-chloro-N-(3-methoxyphenyl)-7H-purin-6-amine
+COC1=CC=CC(=C1)NC2=NC=NC3=C2NC=N3	ETDB_E0417	N-(3-methoxyphenyl)-9H-purin-6-amine
+COC1=CC=CC(=C1)NC2=NC(=NC3=C2NC=N3)F	ETDB_E0418	Anisiflupurin
+C1=CC=C(C=C1)NC(=O)NC2=CN=NS2	ETDB_E0420	THIDIAZURON
+C1=CC=C(C=C1)NC2=NC=NC3=C2NC=N3	ETDB_E0421	N-purin-6-ylaniline
+C1=CC=C(C=C1)NC2=NC(=NC3=C2NC=N3)Cl	ETDB_E0422	2-chloro-N-phenyl-7H-purin-6-amine
+C1=CC(=CC=C1NC2=NC(=NC3=C2NC=N3)Cl)F	ETDB_E0423	2-Chloro-6-(4-fluoro-phenyl-amino)-purine
+COC1=CC=CC=C1NC2=NC(=NC3=C2NC=N3)Cl	ETDB_E0424	2-chloro-N-(2-methoxyphenyl)-9H-purin-6-amine
+COC1=CC=C(C=C1)NC2=NC(=NC3=C2NC=N3)Cl	ETDB_E0425	2-chloro-N-(4-methoxyphenyl)-9H-purin-6-amine
+COC1=CC=CC(=C1)NC2=NC(=NC3=C2NC=N3)[N+](=O)[O-]	ETDB_E0426	2-Nitro-6-(3-methoxyanilino)purine
+COC1=CC=CC(=C1)NC2=NC(=NC3=C2NC=N3)N	ETDB_E0427	2-Amino-6-(3-methoxyanilino)purine
+COC1=CC=CC(=C1)NC2=NC(=NC3=C2NC=N3)SC	ETDB_E0428	2-Methylthio-6-(3-methoxyanilino)purine
+CN1C=NC2=C(N=C(N=C21)Cl)NC3=CC(=CC=C3)OC	ETDB_E0429	2-Chloro-6-(3-methoxyanilino)-9-methylpurine
+CC(C)N1C=NC2=C(N=C(N=C21)Cl)NC3=CC(=CC=C3)OC	ETDB_E0430	2-Chloro-6-(3-methoxyanilino)-9-isopropylpurine
+CCN(CC)C(=O)N1C=NC(=N1)S(=O)(=O)C2=C(C=C(C=C2C)C)C	ETDB_E0482	CAFENSTROLE
+C#CCN(CC#C)C(=O)CCl	ETDB_E0483	ALLIDOCHLOR
+CC(C)N(C1=CC=C(C=C1)F)C(=O)COC2=NN=C(S2)C(F)(F)F	ETDB_E0484	FLUFENACET
+C(CO/C=C/C(C(=O)O)N)N	ETDB_E0527	AMINOETHOXYVINYLGLYCINE
+COC1=CC=C(C=C1)C2CC3=NC(=NC=C3C(=O)C2)NC4=CC=CC=C4	ETDB_E0528	2-Anilino-7-(4-methoxyphenyl)-7,8-dihydro-5(6h)-quinazolinone
+CC1(CC2=NC(=NC=C2C(=O)C1)NC3CCCC3)C	ETDB_E0529	2-(Cyclopentylamino)-7,7-dimethyl-6,7,8-trihydroquinazolin-5-one
+CC1=CC=C(C=C1)C2CC3=NC(=NC=C3C(=O)C2)NC4CCCC4	ETDB_E0530	2-(cyclopentylamino)-7-(4-methylphenyl)-7,8-dihydro-6H-quinazolin-5-one
+N=C(N)NCCC[C@@H](NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)CCNC(=O)[C@H]1OC(n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O)C(=O)O	ETDB_E0608	CHEMBL611122
+N=C(N)NCCC[C@@H](NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)CCCNC(=O)[C@H]1OC(n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O)C(=O)O	ETDB_E0609	CHEMBL611125
+N=C(N)NCCC[C@@H](NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)CCCCCCCCCCNC(=O)[C@H]1OC(n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O)C(=O)O	ETDB_E0610	CHEMBL611121
+C[C@H](C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)N[C@H](CCCNC(=N)N)C(=O)O)N1CCC[C@H]1C(=O)N1CCC[C@@H]1C(=O)[C@H]1OC(n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O	ETDB_E0611	CHEMBL611120
+N=C(N)NCCC[C@@H](NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)CCCCCCCNC(=O)[C@H]1OC(n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O)C(=O)O	ETDB_E0612	CHEMBL610876
+C1=NC(=C2C(=N1)N(C=N2)C3[C@@H]([C@@H]([C@H](O3)C(=O)NCCCCCC(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)O)O)O)N	ETDB_E0613	(2R)-2-[[(2R)-2-[[(2R)-2-[[(2R)-2-[6-[[(2S,3S,4R)-5-(6-aminopurin-9-yl)-3,4-dihydroxyoxolane-2-carbonyl]amino]hexanoylamino]-5-(diaminomethylideneamino)pentanoy
+C(C[C@H](C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)O)N)CN=C(N)N	ETDB_E0614	(R)-2-[(R)-2-(2-{(R)-2-[(R)-2-(2-Amino-5-guanidino-pentanoylamino)-5-guanidino-pentanoylamino]-5-guanidino-pentanoylamino}-5-guanidino-pentanoylamino)-5-guanidi
+CC(=O)NCCCCCC(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)O	ETDB_E0615	(R)-2-{(R)-2-[2-((R)-2-{(R)-2-[2-(6-Acetylamino-hexanoylamino)-5-guanidino-pentanoylamino]-5-guanidino-pentanoylamino}-5-guanidino-pentanoylamino)-5-guanidino-p
+C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N	ETDB_E0616	ADENOSINE
+N=C(N)NCCC[C@@H](NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)CCCCCNC(=O)[C@H]1OC(n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O)C(=O)O	ETDB_E0617	CHEMBL610874
+N=C(N)NCCC[C@@H](NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)[C@@H](CCCNC(=N)N)NC(=O)CNC(=O)[C@H]1OC(n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O)C(=O)O	ETDB_E0618	CHEMBL611123
+C[C@H](C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)O)NC(=O)C(CNC(=O)C(CNC(=O)[C@@H]1[C@H]([C@H](C(O1)N2C=NC3=C(N=CN=C32)N)O)O)C(=O)O)C(=O)O	ETDB_E0619	AdoC(betaAsp)2AlaArg6
+C[C@H](C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)O)NC(=O)CCNC(=O)CCNC(=O)[C@@H]1[C@H]([C@H](C(O1)N2C=NC3=C(N=CN=C32)N)O)O	ETDB_E0620	AdoC(beta-Ala)2AlaArg6
+C1=NC(=C2C(=N1)N(C=N2)C3[C@@H]([C@@H]([C@H](O3)C(=O)NCCCCCC(=O)N[C@H](CCCN=C(N)N)C(=O)N[C@H](CCCN=C(N)N)C(=O)O)O)O)N	ETDB_E0621	(2R)-2-[[(2R)-2-[6-[[(2S,3S,4R)-5-(6-aminopurin-9-yl)-3,4-dihydroxyoxolane-2-carbonyl]amino]hexanoylamino]-5-(diaminomethylideneamino)pentanoyl]amino]-5-(diamin
+C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O)O)O)O)O)O	ETDB_E0651	Trehalose 6-phosphate
+C1=CC=C(C(=C1)C(C2=CC=C(C=C2)Cl)(C3=CN=CN=C3)O)Cl	ETDB_E0652	Fenarimol
+C1=CC(=CC=C1C2=COC3=C(C2=O)C=CC(=C3)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O	ETDB_E0653	Daidzin
+C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@H]([C@@H]([C@H]2O)O)O[C@@H]3[C@H](OC([C@@H]([C@H]3O)O)O)CO)CO)O)O)O)O	ETDB_E0654	Cellotriose
+C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@H]([C@@H]([C@H]2O)O)O[C@@H]3[C@H](O[C@H]([C@@H]([C@H]3O)O)O[C@@H]4[C@H](O[C@H]([C@@H]([C@H]4O)O)O[C@@H]5[C@H](OC([C@@H]([C@H]5O)O)O)CO)CO)CO)CO)O)O)O)O	ETDB_E0655	Cellopentaose

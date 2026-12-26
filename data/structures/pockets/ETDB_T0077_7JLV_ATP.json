@@ -1,0 +1,44 @@
+{
+  "target_id": "ETDB_T0077",
+  "gene_symbol": "ROQ1",
+  "uniprot_id": "A0A290U7C4",
+  "pdb_id": "7JLV",
+  "ligand_ccd": "ATP",
+  "pocket_center": [
+    210.441,
+    247.998,
+    276.979
+  ],
+  "pocket_size": [
+    16.0,
+    22.26,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG329",
+    "A:ASP189",
+    "A:ASP247",
+    "A:ASP300",
+    "A:ASP301",
+    "A:GLY220",
+    "A:GLY221",
+    "A:GLY223",
+    "A:ILE193",
+    "A:LEU190",
+    "A:LEU348",
+    "A:LEU356",
+    "A:LEU387",
+    "A:LYS224",
+    "A:LYS390",
+    "A:PRO386",
+    "A:THR225",
+    "A:THR226",
+    "A:THR422",
+    "A:VAL191",
+    "A:VAL222"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 31
+}

@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0105",
+  "gene_symbol": "Ct3GT-A",
+  "uniprot_id": "A4F1R4",
+  "pdb_id": "4REL",
+  "ligand_ccd": "KMP",
+  "pocket_center": [
+    52.605,
+    -3.898,
+    15.592
+  ],
+  "pocket_size": [
+    17.73,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ASN137",
+    "A:ASP181",
+    "A:ASP367",
+    "A:GLY366",
+    "A:HIS17",
+    "A:LEU196",
+    "A:LEU82",
+    "A:PHE116",
+    "A:PHE12",
+    "A:PHE14",
+    "A:PHE192",
+    "A:PHE365",
+    "A:PRO179",
+    "A:PRO78",
+    "A:SER141",
+    "A:SER16",
+    "A:TYR145",
+    "A:VAL274"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 21
+}

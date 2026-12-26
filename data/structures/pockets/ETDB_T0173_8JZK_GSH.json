@@ -1,0 +1,38 @@
+{
+  "target_id": "ETDB_T0173",
+  "gene_symbol": "A0A5N5L538",
+  "uniprot_id": "A0A5N5L538",
+  "pdb_id": "8JZK",
+  "ligand_ccd": "GSH",
+  "pocket_center": [
+    34.458,
+    12.819,
+    -1.123
+  ],
+  "pocket_size": [
+    17.69,
+    16.08,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG18",
+    "A:CYS65",
+    "A:GLU102",
+    "A:GLU66",
+    "A:ILE54",
+    "A:LEU37",
+    "A:LYS40",
+    "A:LYS52",
+    "A:LYS53",
+    "A:MET68",
+    "A:PHE15",
+    "A:PRO14",
+    "A:PRO55",
+    "A:SER13",
+    "A:SER67"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 35
+}

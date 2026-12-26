@@ -1,0 +1,61 @@
+{
+  "target_id": "ETDB_T0146",
+  "gene_symbol": "cko2",
+  "uniprot_id": "Q709Q5",
+  "pdb_id": "4MLA",
+  "ligand_ccd": "FAD",
+  "pocket_center": [
+    81.467,
+    203.615,
+    85.448
+  ],
+  "pocket_size": [
+    20.97,
+    16.0,
+    24.85
+  ],
+  "pocket_residues": [
+    "A:ALA504",
+    "A:ALA94",
+    "A:ALA95",
+    "A:ARG96",
+    "A:ASN170",
+    "A:ASP158",
+    "A:GLN105",
+    "A:GLN507",
+    "A:GLY135",
+    "A:GLY136",
+    "A:GLY165",
+    "A:GLY166",
+    "A:GLY172",
+    "A:GLY219",
+    "A:GLY222",
+    "A:GLY97",
+    "A:GLY99",
+    "A:HIS100",
+    "A:HIS98",
+    "A:ILE223",
+    "A:ILE224",
+    "A:LEU162",
+    "A:LEU218",
+    "A:LEU470",
+    "A:MET116",
+    "A:PHE55",
+    "A:SER101",
+    "A:SER106",
+    "A:SER169",
+    "A:SER174",
+    "A:THR157",
+    "A:THR163",
+    "A:THR167",
+    "A:TRP367",
+    "A:TRP373",
+    "A:TYR159",
+    "A:TYR469",
+    "A:VAL173"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 53
+}

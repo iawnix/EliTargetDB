@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0074",
+  "gene_symbol": "RPP13L4",
+  "uniprot_id": "Q38834",
+  "pdb_id": "6J5T",
+  "ligand_ccd": "U5P",
+  "pocket_center": [
+    217.478,
+    287.885,
+    199.096
+  ],
+  "pocket_size": [
+    16.0,
+    16.12,
+    16.0
+  ],
+  "pocket_residues": [
+    "H:ASP191",
+    "H:ASP69",
+    "H:GLN147",
+    "H:GLY230",
+    "H:HIS196",
+    "H:LYS193",
+    "H:PHE212",
+    "H:THR231",
+    "H:VAL70",
+    "I:HIS251",
+    "I:SER253",
+    "I:THR250",
+    "I:VAL252"
+  ],
+  "contact_chains": [
+    "H",
+    "I"
+  ],
+  "n_ligand_atoms": 20
+}

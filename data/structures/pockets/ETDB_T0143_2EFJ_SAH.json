@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0143",
+  "gene_symbol": "DXMT",
+  "uniprot_id": "A4GE70",
+  "pdb_id": "2EFJ",
+  "ligand_ccd": "SAH",
+  "pocket_center": [
+    6.784,
+    26.191,
+    48.907
+  ],
+  "pocket_size": [
+    20.07,
+    16.0,
+    16.38
+  ],
+  "pocket_residues": [
+    "A:ALA62",
+    "A:ASN104",
+    "A:ASN66",
+    "A:ASN99",
+    "A:ASP100",
+    "A:ASP58",
+    "A:CYS156",
+    "A:CYS158",
+    "A:CYS61",
+    "A:GLY138",
+    "A:GLY60",
+    "A:HIS8",
+    "A:LEU101",
+    "A:LEU28",
+    "A:LEU7",
+    "A:MET9",
+    "A:PHE140",
+    "A:SER139",
+    "A:SER22",
+    "A:TRP161",
+    "A:TYR141",
+    "A:TYR157",
+    "A:TYR18"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 26
+}

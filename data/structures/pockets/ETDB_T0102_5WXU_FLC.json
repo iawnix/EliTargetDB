@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0102",
+  "gene_symbol": "A0A162EGL7",
+  "uniprot_id": "A0A162EGL7",
+  "pdb_id": "5WXU",
+  "ligand_ccd": "FLC",
+  "pocket_center": [
+    -24.848,
+    13.265,
+    51.648
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG294",
+    "A:GLU297",
+    "A:HIS152",
+    "A:ILE295",
+    "A:LYS150",
+    "A:LYS296",
+    "A:PHE153",
+    "A:VAL293",
+    "F:ALA305",
+    "F:ARG304",
+    "F:ASN301",
+    "F:ASP306",
+    "F:GLU303"
+  ],
+  "contact_chains": [
+    "A",
+    "F"
+  ],
+  "n_ligand_atoms": 13
+}

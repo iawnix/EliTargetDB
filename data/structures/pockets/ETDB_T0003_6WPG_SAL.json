@@ -1,0 +1,37 @@
+{
+  "target_id": "ETDB_T0003",
+  "gene_symbol": "NPR4",
+  "uniprot_id": "Q5ICL9",
+  "pdb_id": "6WPG",
+  "ligand_ccd": "SAL",
+  "pocket_center": [
+    42.188,
+    28.83,
+    58.741
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA423",
+    "A:ALA431",
+    "A:ALA434",
+    "A:ARG419",
+    "A:ARG493",
+    "A:CYS499",
+    "A:GLU430",
+    "A:GLY492",
+    "A:LEU503",
+    "A:PHE496",
+    "A:THR488",
+    "A:TYR500",
+    "A:VAL420",
+    "A:VAL489"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 15
+}

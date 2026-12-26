@@ -1,0 +1,46 @@
+{
+  "target_id": "ETDB_T0179",
+  "gene_symbol": "A0A2Z6NA72",
+  "uniprot_id": "A0A2Z6NA72",
+  "pdb_id": "9KPW",
+  "ligand_ccd": "UDP",
+  "pocket_center": [
+    16.154,
+    -44.267,
+    15.923
+  ],
+  "pocket_size": [
+    18.7,
+    16.06,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ALA15",
+    "A:ARG239",
+    "A:ASN352",
+    "A:GLN333",
+    "A:GLN373",
+    "A:GLU356",
+    "A:GLY16",
+    "A:GLY268",
+    "A:GLY329",
+    "A:GLY350",
+    "A:HIS348",
+    "A:ILE19",
+    "A:MET270",
+    "A:MET334",
+    "A:PRO332",
+    "A:SER266",
+    "A:SER331",
+    "A:SER353",
+    "A:THR269",
+    "A:TRP330",
+    "A:TRP351",
+    "A:TYR264",
+    "A:VAL295"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 25
+}

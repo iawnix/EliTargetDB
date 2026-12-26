@@ -1,0 +1,41 @@
+{
+  "target_id": "ETDB_T0018",
+  "gene_symbol": "CSBP",
+  "uniprot_id": "A0A1S3THR8",
+  "pdb_id": "2FLH",
+  "ligand_ccd": "ZEA",
+  "pocket_center": [
+    29.709,
+    -15.646,
+    -0.131
+  ],
+  "pocket_size": [
+    16.0,
+    17.51,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:GLN67",
+    "A:GLU69",
+    "A:LEU22",
+    "A:LEU54",
+    "A:LEU83",
+    "A:PHE102",
+    "A:PHE26",
+    "A:PHE56",
+    "A:SER138",
+    "A:SER23",
+    "A:THR100",
+    "A:THR139",
+    "A:TYR142",
+    "A:TYR90",
+    "A:TYR98",
+    "A:VAL21",
+    "A:VAL30",
+    "A:VAL85"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 16
+}

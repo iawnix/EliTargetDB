@@ -1,0 +1,25 @@
+{
+  "target_id": "ETDB_T0192",
+  "gene_symbol": "VP14",
+  "uniprot_id": "O24592",
+  "pdb_id": "3NPE",
+  "ligand_ccd": "DIO",
+  "pocket_center": [
+    11.756,
+    54.731,
+    61.164
+  ],
+  "pocket_size": [
+    16.0,
+    16.0,
+    16.0
+  ],
+  "pocket_residues": [
+    "A:ARG193",
+    "A:PRO134"
+  ],
+  "contact_chains": [
+    "A"
+  ],
+  "n_ligand_atoms": 6
+}
