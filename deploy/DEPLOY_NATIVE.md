@@ -7,8 +7,12 @@
 假设部署目录为 `/opt/EliTargetDB`（也可以直接用你当前的项目目录）：
 
 ```bash
+git clone https://github.com/iawnix/EliTargetDB.git /opt/EliTargetDB
 cd /opt/EliTargetDB
-chmod +x deploy/start_native.sh
+chmod +x deploy/start_native.sh deploy/fetch_release_assets.sh deploy/uninstall_native.sh
+
+# 一键下载并 SHA-256 校验 GitHub Release 中的 SQLite 主库、完整 release_v1 数据包与 315 个 PDB 受体结构
+./deploy/fetch_release_assets.sh
 
 # 首次创建 .venv 并安装 4 个轻量依赖（fastapi, uvicorn, pydantic, pyyaml, requests）
 python3 -m venv .venv

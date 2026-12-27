@@ -57,7 +57,9 @@ python3 pipelines/09_build_web_portal.py
 python3 pipelines/12_build_search_indexes.py
 
 # Option A (Recommended, No Docker): Native Linux deployment via systemd + Caddy/Nginx
-# See deploy/DEPLOY_NATIVE.md for full 3-minute production HTTPS setup
+# 1. Fetch verified SQLite FTS5 DB, full Layer 0 bundle & PDB structures from GitHub Releases
+./deploy/fetch_release_assets.sh
+# 2. Launch full-stack FastAPI + Web Portal (see deploy/DEPLOY_NATIVE.md for systemd + HTTPS)
 ./deploy/start_native.sh
 # Web Portal: http://localhost:8000/web/  |  Swagger API Docs: http://localhost:8000/docs
 
