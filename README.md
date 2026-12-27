@@ -56,11 +56,14 @@ python3 pipelines/08_enrich_annotations_and_release.py --export-only
 python3 pipelines/09_build_web_portal.py
 python3 pipelines/12_build_search_indexes.py
 
-# Option A (Recommended, No Docker): Native Linux deployment via systemd + Caddy/Nginx
-# 1. Fetch verified SQLite FTS5 DB, full Layer 0 bundle & PDB structures from GitHub Releases
-./deploy/fetch_release_assets.sh
-# 2. Launch full-stack FastAPI + Web Portal (see deploy/DEPLOY_NATIVE.md for systemd + HTTPS)
-./deploy/start_native.sh
+# Option A (Recommended, No Docker): Unified Native Linux Install / Status / Uninstall
+# All settings live in deploy/config.env (from deploy/config.env.example)
+./deploy/install.sh                                          # Local setup (assets + .venv + config.env)
+./deploy/start_native.sh                                     # Launch foreground server
+# Or production systemd + Caddy/Nginx auto-HTTPS:
+./deploy/install.sh --mode systemd --proxy caddy --domain elitargetdb.example.org
+./deploy/status.sh                                           # Check service & /api/v1/health
+./deploy/uninstall.sh                                        # Clean symmetric uninstall (zero leftovers)
 # Web Portal: http://localhost:8000/web/  |  Swagger API Docs: http://localhost:8000/docs
 
 # Option B (Optional): Docker / Podman Compose
